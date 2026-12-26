@@ -1,0 +1,372 @@
+{
+ "Mathematics|Divisibility, Primes and Factorisation|Apply divisibility tests": {
+  "topicId": "MATH-T003",
+  "competencyId": "MATH-C0014",
+  "confidence": 0.8
+ },
+ "Mathematics|Divisibility, Primes and Factorisation|Apply the division algorithm": {
+  "topicId": "MATH-T003",
+  "competencyId": "MATH-C0011",
+  "confidence": 0.8
+ },
+ "Mathematics|Rational Expressions and Conditional Identities|Use conditional identities": {
+  "topicId": "MATH-T012",
+  "competencyId": "MATH-C0044",
+  "confidence": 0.8
+ },
+ "Mathematics|Divisibility, Primes and Factorisation|Test for primality": {
+  "topicId": "MATH-T003",
+  "competencyId": "MATH-C0013",
+  "confidence": 0.8
+ },
+ "Mathematics|Permutations and Combinations|Fundamental counting principles": {
+  "topicId": "MATH-T031",
+  "competencyId": "MATH-C0104",
+  "confidence": 0.8
+ },
+ "Mathematics|Ratio, Proportion and Variation|Solve proportions": {
+  "topicId": "MATH-T005",
+  "competencyId": "MATH-C0020",
+  "confidence": 0.8
+ },
+ "Mathematics|Rational Expressions and Conditional Identities|Simplify rational expressions": {
+  "topicId": "MATH-T012",
+  "competencyId": "MATH-C0043",
+  "confidence": 0.8
+ },
+ "Mathematics|Simultaneous Linear Equations|Solve simultaneous linear equations": {
+  "topicId": "MATH-T014",
+  "competencyId": "MATH-C0049",
+  "confidence": 0.8
+ },
+ "Mathematics|Polynomials|Find HCF and LCM of polynomials": {
+  "topicId": "MATH-T011",
+  "competencyId": "MATH-C0042",
+  "confidence": 0.8
+ },
+ "Mathematics|Ratio, Proportion and Variation|Model inverse and joint variation": {
+  "topicId": "MATH-T005",
+  "competencyId": "MATH-C0022",
+  "confidence": 0.8
+ },
+ "Mathematics|Algebraic Operations and Factorisation|Factorise expressions": {
+  "topicId": "MATH-T010",
+  "competencyId": "MATH-C0039",
+  "confidence": 0.8
+ },
+ "Mathematics|Quadratic Equations|Decide the nature of real roots": {
+  "topicId": "MATH-T013",
+  "competencyId": "MATH-C0046",
+  "confidence": 0.8
+ },
+ "Mathematics|Quadratic Equations|Relate roots and coefficients": {
+  "topicId": "MATH-T013",
+  "competencyId": "MATH-C0047",
+  "confidence": 0.8
+ },
+ "Mathematics|Polynomials|Apply remainder and factor theorems": {
+  "topicId": "MATH-T011",
+  "competencyId": "MATH-C0041",
+  "confidence": 0.8
+ },
+ "Mathematics|Number Systems|Represent and compare real numbers": {
+  "topicId": "MATH-T001",
+  "competencyId": "MATH-C0003",
+  "confidence": 0.8
+ },
+ "Mathematics|Measures of Central Tendency|Compute and interpret the mean": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0088",
+  "confidence": 0.8
+ },
+ "Mathematics|Ratio, Proportion and Variation|Simplify ratios and divide quantities": {
+  "topicId": "MATH-T005",
+  "competencyId": "MATH-C0019",
+  "confidence": 0.8
+ },
+ "Mathematics|Unitary Method and Rate Problems|Solve uniform and average speed problems": {
+  "topicId": "MATH-T006",
+  "competencyId": "MATH-C0024",
+  "confidence": 0.8
+ },
+ "Mathematics|Sequences and Series|Special finite sums and sigma notation": {
+  "topicId": "MATH-T030",
+  "competencyId": "MATH-C0103",
+  "confidence": 0.8
+ },
+ "Mathematics|Percentages|Solve successive percentage changes": {
+  "topicId": "MATH-T007",
+  "competencyId": "MATH-C0029",
+  "confidence": 0.8
+ },
+ "Mathematics|Interest, Profit and Loss|Compute simple interest": {
+  "topicId": "MATH-T008",
+  "competencyId": "MATH-C0030",
+  "confidence": 0.8
+ },
+ "Mathematics|Interest, Profit and Loss|Compute compound interest": {
+  "topicId": "MATH-T008",
+  "competencyId": "MATH-C0031",
+  "confidence": 0.8
+ },
+ "Mathematics|Interest, Profit and Loss|Solve profit, loss and discount problems": {
+  "topicId": "MATH-T008",
+  "competencyId": "MATH-C0032",
+  "confidence": 0.8
+ },
+ "Mathematics|Percentages|Calculate percentage change and reverse percentages": {
+  "topicId": "MATH-T007",
+  "competencyId": "MATH-C0028",
+  "confidence": 0.8
+ },
+ "Mathematics|Unitary Method and Rate Problems|Solve time and work problems": {
+  "topicId": "MATH-T006",
+  "competencyId": "MATH-C0026",
+  "confidence": 0.8
+ },
+ "Mathematics|Indices and Logarithms|Apply laws of logarithms": {
+  "topicId": "MATH-T009",
+  "competencyId": "MATH-C0035",
+  "confidence": 0.8
+ },
+ "Mathematics|Operations, Roots and Decimals|Find square roots": {
+  "topicId": "MATH-T002",
+  "competencyId": "MATH-C0007",
+  "confidence": 0.8
+ },
+ "Mathematics|Quadratic Equations|Model with quadratic equations": {
+  "topicId": "MATH-T013",
+  "competencyId": "MATH-C0048",
+  "confidence": 0.8
+ },
+ "Mathematics|Divisibility, Primes and Factorisation|Determine factors and multiples": {
+  "topicId": "MATH-T003",
+  "competencyId": "MATH-C0012",
+  "confidence": 0.8
+ },
+ "Mathematics|Trigonometric Ratios and Identities|Prove and use simple identities": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0059",
+  "confidence": 0.8
+ },
+ "Mathematics|Trigonometric Ratios and Identities|Compound-angle and double-angle identities": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0112",
+  "confidence": 0.8
+ },
+ "Mathematics|Trigonometric Ratios and Identities|Trigonometric equations and general solutions": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0113",
+  "confidence": 0.8
+ },
+ "Mathematics|Trigonometric Ratios and Identities|Determine trigonometric ratios": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0057",
+  "confidence": 0.8
+ },
+ "Mathematics|Heights and Distances|Solve elevation and depression problems": {
+  "topicId": "MATH-T018",
+  "competencyId": "MATH-C0061",
+  "confidence": 0.8
+ },
+ "Mathematics|Heights and Distances|Solve two-observation problems": {
+  "topicId": "MATH-T018",
+  "competencyId": "MATH-C0062",
+  "confidence": 0.8
+ },
+ "Mathematics|Mensuration of Solids|Solve combined-solid and conversion problems": {
+  "topicId": "MATH-T025",
+  "competencyId": "MATH-C0082",
+  "confidence": 0.8
+ },
+ "Mathematics|Mensuration of Solids|Measure cylinders and cones": {
+  "topicId": "MATH-T025",
+  "competencyId": "MATH-C0083",
+  "confidence": 0.8
+ },
+ "Mathematics|Mensuration of Solids|Measure spheres": {
+  "topicId": "MATH-T025",
+  "competencyId": "MATH-C0084",
+  "confidence": 0.8
+ },
+ "Mathematics|Mensuration of Plane Figures|Find circle area and circumference": {
+  "topicId": "MATH-T024",
+  "competencyId": "MATH-C0078",
+  "confidence": 0.8
+ },
+ "Mathematics|Triangles|Use similarity of triangles": {
+  "topicId": "MATH-T020",
+  "competencyId": "MATH-C0069",
+  "confidence": 0.8
+ },
+ "Mathematics|Triangles|Apply the Pythagorean relation": {
+  "topicId": "MATH-T020",
+  "competencyId": "MATH-C0067",
+  "confidence": 0.8
+ },
+ "Mathematics|Circles|Apply circle theorems": {
+  "topicId": "MATH-T022",
+  "competencyId": "MATH-C0073",
+  "confidence": 0.8
+ },
+ "Mathematics|Circles|Use tangents and normals": {
+  "topicId": "MATH-T022",
+  "competencyId": "MATH-C0074",
+  "confidence": 0.8
+ },
+ "Mathematics|Mensuration of Plane Figures|Find areas of triangles": {
+  "topicId": "MATH-T024",
+  "competencyId": "MATH-C0077",
+  "confidence": 0.8
+ },
+ "Mathematics|Statistical Data and Graphs|Collect and tabulate data": {
+  "topicId": "MATH-T026",
+  "competencyId": "MATH-C0085",
+  "confidence": 0.8
+ },
+ "Mathematics|Measures of Central Tendency|Compute and interpret the median": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0090",
+  "confidence": 0.8
+ },
+ "Mathematics|Lines, Angles and Plane Figures|Classify plane figures and find polygon angles": {
+  "topicId": "MATH-T019",
+  "competencyId": "MATH-C0065",
+  "confidence": 0.8
+ },
+ "Mathematics|Indices and Logarithms|Apply laws of indices": {
+  "topicId": "MATH-T009",
+  "competencyId": "MATH-C0033",
+  "confidence": 0.8
+ },
+ "Mathematics|HCF and LCM of Integers|Compute and apply LCM": {
+  "topicId": "MATH-T004",
+  "competencyId": "MATH-C0017",
+  "confidence": 0.8
+ },
+ "Mathematics|Trigonometric Ratios and Identities|Evaluate standard angle expressions": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0058",
+  "confidence": 0.8
+ },
+ "Mathematics|Divisibility, Primes and Factorisation|Factorise integers into primes": {
+  "topicId": "MATH-T003",
+  "competencyId": "MATH-C0015",
+  "confidence": 0.8
+ },
+ "Mathematics|HCF and LCM of Integers|Use the Euclidean algorithm": {
+  "topicId": "MATH-T004",
+  "competencyId": "MATH-C0018",
+  "confidence": 0.8
+ },
+ "Mathematics|Mensuration of Plane Figures|Find areas of composite figures": {
+  "topicId": "MATH-T024",
+  "competencyId": "MATH-C0079",
+  "confidence": 0.8
+ },
+ "Mathematics|Unitary Method and Rate Problems|Solve by the unitary method": {
+  "topicId": "MATH-T006",
+  "competencyId": "MATH-C0023",
+  "confidence": 0.8
+ },
+ "Mathematics|Linear Inequations in Two Variables|One-variable linear inequalities and interval solutions": {
+  "topicId": "MATH-T015",
+  "competencyId": "MATH-C0163",
+  "confidence": 0.8
+ },
+ "Mathematics|Mensuration of Plane Figures|Find areas of rectangles, squares and parallelograms": {
+  "topicId": "MATH-T024",
+  "competencyId": "MATH-C0076",
+  "confidence": 0.8
+ },
+ "Mathematics|Parallelograms, Rectangles and Squares|Apply parallelogram properties": {
+  "topicId": "MATH-T021",
+  "competencyId": "MATH-C0071",
+  "confidence": 0.8
+ },
+ "Mathematics|Triangles|Use concurrence of medians and altitudes": {
+  "topicId": "MATH-T020",
+  "competencyId": "MATH-C0070",
+  "confidence": 0.8
+ },
+ "Mathematics|Triangles|Prove triangle congruence": {
+  "topicId": "MATH-T020",
+  "competencyId": "MATH-C0068",
+  "confidence": 0.8
+ },
+ "Mathematics|Triangles|Apply triangle side and angle properties": {
+  "topicId": "MATH-T020",
+  "competencyId": "MATH-C0066",
+  "confidence": 0.8
+ },
+ "Mathematics|Mensuration of Solids|Measure cuboids": {
+  "topicId": "MATH-T025",
+  "competencyId": "MATH-C0081",
+  "confidence": 0.8
+ },
+ "Mathematics|Statistical Data and Graphs|Construct and read bar and pie charts": {
+  "topicId": "MATH-T026",
+  "competencyId": "MATH-C0086",
+  "confidence": 0.8
+ },
+ "Mathematics|Sets|Interpret set relations and operations": {
+  "topicId": "MATH-T016",
+  "competencyId": "MATH-C0056",
+  "confidence": 0.8
+ },
+ "Mathematics|Simultaneous Linear Equations|Model with two linear equations": {
+  "topicId": "MATH-T014",
+  "competencyId": "MATH-C0051",
+  "confidence": 0.8
+ },
+ "Mathematics|Quadratic Equations|Solve quadratic equations": {
+  "topicId": "MATH-T013",
+  "competencyId": "MATH-C0045",
+  "confidence": 0.8
+ },
+ "Mathematics|Indices and Logarithms|Interpret common logarithms": {
+  "topicId": "MATH-T009",
+  "competencyId": "MATH-C0034",
+  "confidence": 0.8
+ },
+ "Mathematics|Ratio, Proportion and Variation|Model direct variation": {
+  "topicId": "MATH-T005",
+  "competencyId": "MATH-C0021",
+  "confidence": 0.8
+ },
+ "Mathematics|Measures of Central Tendency|Grouped frequency statistics and approximations": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0147",
+  "confidence": 0.8
+ },
+ "Mathematics|Trigonometric Ratios and Identities|Radian measure and circular angle": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0110",
+  "confidence": 0.8
+ },
+ "Mathematics|Unitary Method and Rate Problems|Solve relative-motion problems": {
+  "topicId": "MATH-T006",
+  "competencyId": "MATH-C0025",
+  "confidence": 0.8
+ },
+ "Mathematics|HCF and LCM of Integers|Compute and apply HCF": {
+  "topicId": "MATH-T004",
+  "competencyId": "MATH-C0016",
+  "confidence": 0.8
+ },
+ "Mathematics|Percentages|Convert and calculate percentages": {
+  "topicId": "MATH-T007",
+  "competencyId": "MATH-C0027",
+  "confidence": 0.8
+ },
+ "Mathematics|Lines, Angles and Plane Figures|Use angle relations at a point": {
+  "topicId": "MATH-T019",
+  "competencyId": "MATH-C0063",
+  "confidence": 0.8
+ },
+ "Mathematics|Measures of Central Tendency|Select a measure of central tendency": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0089",
+  "confidence": 0.8
+ }
+}

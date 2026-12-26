@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "id": "sbi-po-prelims",
+ "authority": "Bank Exams",
+ "exam": "SBI PO",
+ "stage": "Prelims",
+ "title": "SBI PO Prelims",
+ "examId": "sbi-po-prelims",
+ "runner": "sectional",
+ "marking": {
+  "correct": [
+   1,
+   1
+  ],
+  "wrong": [
+   1,
+   4
+  ],
+  "label": "+1 / −0.25"
+ },
+ "sections": [
+  {
+   "id": "english",
+   "name": "English Language",
+   "subjectId": "english",
+   "questions": 40,
+   "marks": 40,
+   "minutes": 20
+  },
+  {
+   "id": "quantitative",
+   "name": "Quantitative Aptitude",
+   "subjectId": "mathematics",
+   "questions": 30,
+   "marks": 30,
+   "minutes": 20
+  },
+  {
+   "id": "reasoning",
+   "name": "Reasoning Ability",
+   "subjectId": "reasoning",
+   "questions": 30,
+   "marks": 30,
+   "minutes": 20
+  }
+ ],
+ "verification": "Memory-based reconstruction, not an official paper. Answers are not officially verified.",
+ "papers": [
+  {
+   "id": "SBI_PO_PRE_2025_03_08_S1",
+   "title": "SBI PO Prelims · 8 March 2025 · Shift 1",
+   "year": 2025,
+   "date": "2025-03-08",
+   "shift": "1"
+  },
+  {
+   "id": "SBI_PO_PRE_2026_08_01_S1",
+   "title": "SBI PO Prelims · 1 August 2026 · Shift 1",
+   "year": 2026,
+   "date": "2026-08-01",
+   "shift": "1"
+  },
+  {
+   "id": "SBI_PO_PRE_2026_08_01_S2",
+   "title": "SBI PO Prelims · 1 August 2026 · Shift 2",
+   "year": 2026,
+   "date": "2026-08-01",
+   "shift": "2"
+  }
+ ],
+ "bank": [
+  "mathematics"
+ ]
+}

@@ -1,0 +1,214 @@
+[
+ {
+  "id": "apsc-prelims",
+  "version": 1,
+  "examId": "apsc-cce-prelims",
+  "name": "APSC Prelims",
+  "rulesVerified": false,
+  "totalQuestions": 100,
+  "durationSec": 7200,
+  "positiveMarks": 2,
+  "negativeMarks": 0.5,
+  "sections": [],
+  "quotas": [
+   {
+    "filter": {
+     "regions": [
+      "assam"
+     ]
+    },
+    "share": 0.33,
+    "tolerance": 0
+   }
+  ],
+  "difficultyMix": {
+   "easy": {
+    "easy": 0.7,
+    "medium": 0.2,
+    "hard": 0.1
+   },
+   "medium": {
+    "easy": 0.5,
+    "medium": 0.3,
+    "hard": 0.2
+   },
+   "hard": {
+    "easy": 0.3,
+    "medium": 0.4,
+    "hard": 0.3
+   }
+  },
+  "minVerification": [
+   "official",
+   "owner_verified",
+   "provisional",
+   "secondary",
+   "unrecorded"
+  ],
+  "submission": {
+   "confirm": true,
+   "showAnswersDuring": false
+  },
+  "excludeSubjectIds": [
+   "aptitude",
+   "mathematics",
+   "english",
+   "reasoning"
+  ],
+  "marking": "apsc",
+  "defaultPolicyId": "all-sources"
+ },
+ {
+  "id": "upsc-prelims",
+  "version": 1,
+  "examId": "upsc-cse-prelims-gs1",
+  "name": "UPSC Prelims",
+  "rulesVerified": false,
+  "totalQuestions": 100,
+  "durationSec": 7200,
+  "positiveMarks": 2,
+  "negativeMarks": 0.6666666666666666,
+  "sections": [],
+  "quotas": [],
+  "difficultyMix": {
+   "easy": {
+    "easy": 0.7,
+    "medium": 0.2,
+    "hard": 0.1
+   },
+   "medium": {
+    "easy": 0.5,
+    "medium": 0.3,
+    "hard": 0.2
+   },
+   "hard": {
+    "easy": 0.3,
+    "medium": 0.4,
+    "hard": 0.3
+   }
+  },
+  "minVerification": [
+   "official",
+   "owner_verified",
+   "provisional",
+   "secondary",
+   "unrecorded"
+  ],
+  "submission": {
+   "confirm": true,
+   "showAnswersDuring": false
+  },
+  "excludeSubjectIds": [
+   "aptitude",
+   "mathematics",
+   "english",
+   "reasoning"
+  ],
+  "marking": "upsc",
+  "defaultPolicyId": "upsc-only"
+ },
+ {
+  "id": "cds-gk",
+  "version": 1,
+  "examId": "upsc-cds-gk",
+  "name": "CDS GK",
+  "rulesVerified": false,
+  "totalQuestions": 120,
+  "durationSec": 7200,
+  "positiveMarks": 0.8333333333333334,
+  "negativeMarks": 0.2777777777777778,
+  "sections": [],
+  "quotas": [],
+  "difficultyMix": {
+   "easy": {
+    "easy": 0.7,
+    "medium": 0.2,
+    "hard": 0.1
+   },
+   "medium": {
+    "easy": 0.5,
+    "medium": 0.3,
+    "hard": 0.2
+   },
+   "hard": {
+    "easy": 0.3,
+    "medium": 0.4,
+    "hard": 0.3
+   }
+  },
+  "minVerification": [
+   "official",
+   "owner_verified",
+   "provisional",
+   "secondary",
+   "unrecorded"
+  ],
+  "submission": {
+   "confirm": true,
+   "showAnswersDuring": false
+  },
+  "excludeSubjectIds": [
+   "aptitude",
+   "mathematics",
+   "english",
+   "reasoning"
+  ],
+  "marking": "cds",
+  "defaultPolicyId": "upsc-only"
+ },
+ {
+  "id": "sbi-po-maths",
+  "version": 1,
+  "examId": "sbi-po-prelims",
+  "name": "SBI PO Maths",
+  "rulesVerified": false,
+  "totalQuestions": 30,
+  "durationSec": 1200,
+  "positiveMarks": 1,
+  "negativeMarks": 0.25,
+  "sections": [],
+  "quotas": [],
+  "difficultyMix": {
+   "easy": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "medium": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "hard": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   }
+  },
+  "minVerification": [
+   "official",
+   "owner_verified",
+   "provisional",
+   "secondary",
+   "unrecorded"
+  ],
+  "submission": {
+   "confirm": true,
+   "showAnswersDuring": false
+  },
+  "excludeSubjectIds": [
+   "polity",
+   "economy",
+   "geography",
+   "environment",
+   "science",
+   "history",
+   "current",
+   "aptitude",
+   "english",
+   "reasoning"
+  ],
+  "marking": "sbi",
+  "defaultPolicyId": "sbi-po-maths"
+ }
+]

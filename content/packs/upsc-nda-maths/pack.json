@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "id": "upsc-nda-maths",
+ "authority": "UPSC",
+ "exam": "NDA & NA",
+ "subject": "Mathematics",
+ "title": "UPSC NDA & NA Mathematics",
+ "examId": "upsc-nda-maths",
+ "runner": "focused",
+ "marking": {
+  "correct": [
+   5,
+   2
+  ],
+  "wrong": [
+   5,
+   6
+  ],
+  "label": "+2.5 / −0.83"
+ },
+ "sections": [
+  {
+   "id": "mathematics",
+   "name": "Mathematics (Paper I)",
+   "subjectId": "mathematics",
+   "questions": 120,
+   "marks": 300,
+   "minutes": 150
+  }
+ ],
+ "verification": "Answers are independently derived, not an official UPSC key.",
+ "papers": [
+  {
+   "id": "UPSC_NDA_2026_I_MATH_A",
+   "title": "NDA & NA (I) 2026 · Mathematics · Booklet A",
+   "year": 2026,
+   "session": "I",
+   "booklet": "A"
+  },
+  {
+   "id": "UPSC_NDA_2026_II_MATH_A",
+   "title": "NDA & NA (II) 2026 · Mathematics · Booklet A",
+   "year": 2026,
+   "session": "II",
+   "booklet": "A"
+  }
+ ]
+}

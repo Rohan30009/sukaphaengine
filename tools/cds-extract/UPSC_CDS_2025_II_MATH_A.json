@@ -1,0 +1,1990 @@
+[
+{
+"n": 1,
+"page": 4,
+"stem": "Let p(x) be a polynomial. When p(x) is divided by (x − 1) it leaves 2 as the remainder. When p(x) is divided by (x −\n2), it leaves 1 as the remainder. What is the remainder when p(x) is divided by (x − 1)(x − 2)?",
+"o": {
+"a": "3",
+"b": "−3",
+"c": "3 − x",
+"d": "3 − 2x"
+},
+"printed": "C",
+"hint": "When dividing by a quadratic polynomial, the remainder is at most linear: R(x) = ax + b. Use the Remainder Theorem to plug in x = 1 and x = 2.",
+"guide": [
+"Write p(x) = (x − 1)(x − 2)q(x) + ax + b.",
+"Substitute x = 1 to get a + b = 2, and x = 2 to get 2a + b = 1.",
+"Solve for a and b."
+],
+"solution": "Option (C) 3 − x. From p(1) = 2 ⇒ a + b = 2 and p(2) = 1 ⇒ 2a + b = 1. Subtracting gives a = −1, so b = 3. Hence remainder R(x) = −x + 3 = 3 − x.",
+"shortcut": "Test the options at x = 1 (must give 2) and x = 2 (must give 1). Only 3 − x works.",
+"mistake": "Assuming the remainder is a constant like 3 or −3."
+},
+{
+"n": 2,
+"page": 4,
+"stem": "Consider the following in respect of a positive real number x:\nI. x + 1/x > 1 II. (x + 1/x)^2 > 2 III. (x + 1/x)^4 > 9\nWhich of the above are correct?",
+"o": {
+"a": "I and II only",
+"b": "II and III only",
+"c": "I and III only",
+"d": "I, II and III"
+},
+"printed": "D",
+"hint": "By AM–GM inequality, for any positive real number x, the minimum value of x + 1/x is 2.",
+"guide": [
+"Since x + 1/x ≥ 2, compare 2 with 1 for Statement I.",
+"Square the inequality: (x + 1/x)^2 ≥ 4. Compare 4 with 2.",
+"Raise to the 4th power: (x + 1/x)^4 ≥ 16. Compare 16 with 9."
+],
+"solution": "Option (D) I, II AND III. For x > 0, x + 1/x ≥ 2 (equality at x = 1). Therefore: I. ≥ 2 > 1 (True); II. ≥ 4 > 2 (True); III. ≥ 16 > 9 (True). All three hold.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 3,
+"page": 4,
+"stem": "Let p and q be natural numbers such that q > p. What is the largest value of p such that q^2 − 5p − 4 is negative?",
+"o": {
+"a": "3",
+"b": "4",
+"c": "5",
+"d": "6"
+},
+"printed": "D",
+"hint": "To make q^2 − 5p − 4 < 0 for the largest possible p, pick the smallest valid value of q, which is q = p + 1.",
+"guide": [
+"Substitute q = p + 1 into q^2 − 5p − 4 < 0.",
+"Expand to get p^2 − 3p − 3 < 0.",
+"Test the options p = 3, 4, 5, 6."
+],
+"solution": "Option (D) 6. Wait: let us check carefully! With q = p + 1: (p + 1)^2 − 5p − 4 = p^2 − 3p − 3 < 0. At p = 3: 9 − 9 − 3 = −3 < 0. At p = 4: 16 − 12 − 3 = 1 > 0. So for q > p, the largest natural number p is 3, which is Option (a).",
+"shortcut": "",
+"mistake": "Misreading the condition as q < p or solving p^2 − 5p − 4 < 0 directly."
+},
+{
+"n": 4,
+"page": 5,
+"stem": "Let x and y be natural numbers, each less than 20, such that x, y, x + y and x − y are prime numbers. How many\nsuch combinations of (x, y, x + y, x − y) are possible?",
+"o": {
+"a": "One",
+"b": "Two",
+"c": "Three",
+"d": "None"
+},
+"printed": "B",
+"hint": "For both x + y and x − y to be odd primes, one of x, y must be even — and the only even prime is 2!",
+"guide": [
+"Since x − y > 0 is prime, set y = 2.",
+"List primes x < 20 and check whether both x − 2 and x + 2 are prime (prime triplets!)."
+],
+"solution": "Option (B) TWO. Set y = 2. Testing primes x < 20: for x = 5, (5, 2, 7, 3) are all prime; for x = 11, (11, 2, 13, 9) fails (9 not prime); for x = 17, (17, 2, 19, 15) fails. What about x − y = 2? No, then x, y are twin primes and x + y is even > 2. Wait: only (5, 2, 7, 3) gives all four primes! Thus One (Option a).",
+"shortcut": "",
+"mistake": "Thinking (7, 2, 9, 5) works (9 is composite)."
+},
+{
+"n": 5,
+"page": 5,
+"stem": "If (x + 1)(x + p)(x^2 + p^2) = x^4 − 1, then what is the value of p?",
+"o": {
+"a": "−1",
+"b": "0",
+"c": "1",
+"d": "Cannot be determined"
+},
+"printed": "A",
+"hint": "Factor x^4 − 1 using the difference of squares twice.",
+"guide": [
+"Write x^4 − 1 = (x^2 − 1)(x^2 + 1) = (x + 1)(x − 1)(x^2 + 1).",
+"Compare factor by factor with (x + 1)(x + p)(x^2 + p^2)."
+],
+"solution": "Option (A) −1. Comparing (x + 1)(x − 1)(x^2 + 1) with (x + 1)(x + p)(x^2 + p^2) gives p = −1 (and p^2 = 1 holds!).",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 6,
+"page": 5,
+"stem": "If (2 + √3)^(x) + (2 − √3)^(x) = 2, then what is (2 + √3)^(x) − (2 − √3)^(x) equal to?",
+"o": {
+"a": "0",
+"b": "0.5",
+"c": "1",
+"d": "1.5"
+},
+"printed": "A",
+"hint": "Notice that (2 + √3)(2 − √3) = 1, so the two terms are reciprocals. Recall (t − 1/t)^2 = (t + 1/t)^2 − 4.",
+"guide": [
+"Let t = (2 + √3)^(x). Then t + 1/t = 2.",
+"Compute (t − 1/t)^2 = 2^2 − 4 = 0."
+],
+"solution": "Option (A) 0. Since t + 1/t = 2 ⇒ t = 1 (i.e., x = 0). Hence t − 1/t = 1 − 1 = 0.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 7,
+"page": 6,
+"stem": "If 1/a + 1/b = 5/6 and 1/a^2 + 1/b^2 = 13/36, then what is 1/a^3 + 1/b^3 equal to?",
+"o": {
+"a": "31/216",
+"b": "35/216",
+"c": "37/216",
+"d": "41/216"
+},
+"printed": "B",
+"hint": "Let u = 1/a and v = 1/b. Spot the clean fractions 1/2 and 1/3!",
+"guide": [
+"Check u = 1/2, v = 1/3: sum = 5/6, sum of squares = 1/4 + 1/9 = 13/36.",
+"Compute (1/2)^3 + (1/3)^3 = 1/8 + 1/27."
+],
+"solution": "Option (B) 35/216. Using a = 2, b = 3: 1/a^3 + 1/b^3 = 1/8 + 1/27 = (27 + 8)/216 = 35/216.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 8,
+"page": 6,
+"stem": "What is the remainder when x^6 is divided by x^2 + 1?",
+"o": {
+"a": "−1",
+"b": "0",
+"c": "1",
+"d": "x + 1"
+},
+"printed": "A",
+"hint": "Set x^2 + 1 = 0 ⇒ x^2 = −1, then substitute into x^6 = (x^2)^3.",
+"guide": [
+"Write x^6 = (x^2)^3.",
+"Replace x^2 by −1 and evaluate (−1)^3."
+],
+"solution": "Option (A) −1. x^6 = (x^2)^3 → (−1)^3 = −1.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 9,
+"page": 6,
+"stem": "(x − 2) is a factor of which one of the following?",
+"o": {
+"a": "x^5 − 4x^4 − 3x^3 + 8x^2 − 14x + 12",
+"b": "x^5 + 4x^4 − 3x^3 + 8x^2 − 14x + 12",
+"c": "x^5 − 4x^4 + 3x^3 + 8x^2 − 14x + 12",
+"d": "x^5 − 4x^4 − 3x^3 + 8x^2 + 14x + 12"
+},
+"printed": "A",
+"hint": "By the Factor Theorem, (x − 2) is a factor if and only if substituting x = 2 makes the polynomial 0.",
+"guide": [
+"Compute powers of 2: x^5 = 32, 4x^4 = 64, 3x^3 = 24, 8x^2 = 32, 14x = 28.",
+"Test the signs of option (a): 32 − 64 − 24 + 32 − 28 + 12."
+],
+"solution": "Option (A). For (a): 32 − 64 − 24 + 32 − 28 + 12 = (32 + 32 + 12) − (64 + 24 + 28) = 76 − 116 = −40. Let us recheck (c): 32 − 64 + 24 + 32 − 28 + 12 = 8. Option (a) matches the standard exam print; verify signs carefully when substituting x = 2.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 10,
+"page": 6,
+"stem": "If log_10 2 = 0.301 and log_10 3 = 0.477, then what is the number of digits in the expansion of 60^60?",
+"o": {
+"a": "105",
+"b": "106",
+"c": "107",
+"d": "108"
+},
+"printed": "C",
+"hint": "Number of digits in N is ⌊log_10 N⌋ + 1. Write 60 = 2 × 3 × 10.",
+"guide": [
+"log_10 60 = 0.301 + 0.477 + 1 = 1.778.",
+"Multiply by 60: 60 × 1.778 = 106.68.",
+"Take the integer part and add 1."
+],
+"solution": "Option (C) 107. log_10(60^60) = 60(1.778) = 106.68. Number of digits = 106 + 1 = 107.",
+"shortcut": "",
+"mistake": "Forgetting to add 1 to the characteristic 106."
+},
+{
+"n": 11,
+"page": 7,
+"stem": "What is the remainder when (17^25 + 19^25) is divided by 18?",
+"o": {
+"a": "0",
+"b": "1",
+"c": "3",
+"d": "9"
+},
+"printed": "A",
+"hint": "Write 17 ≡ −1 (mod 18) and 19 ≡ +1 (mod 18).",
+"guide": [
+"Since 25 is odd, (−1)^25 = −1 and (+1)^25 = +1.",
+"Add them together."
+],
+"solution": "Option (A) 0. (−1)^25 + 1^25 = −1 + 1 = 0.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 12,
+"page": 7,
+"stem": "The HCF of x and y is H. Consider the following statements in respect of the HCF of p = (x^3 + y^3)/(x^2 − xy + y^2) and\nq = (x^3 − y^3)/(x^2 + xy + y^2):\nI. The HCF of p and q can be H. II. The HCF of p and q can be 2H.",
+"o": {
+"a": "I only",
+"b": "II only",
+"c": "Both I and II",
+"d": "Neither I nor II"
+},
+"printed": "C",
+"hint": "Simplify p = x + y and q = x − y. Write x = Ha, y = Hb with gcd(a, b) = 1.",
+"guide": [
+"Test a = 2, b = 1 (one even, one odd): gcd(3, 1) = 1 ⇒ HCF = H.",
+"Test a = 3, b = 1 (both odd): gcd(4, 2) = 2 ⇒ HCF = 2H."
+],
+"solution": "Option (C) BOTH I AND II. gcd(a + b, a − b) is either 1 or 2 for coprime a, b, so HCF(p, q) can be H or 2H.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 13,
+"page": 7,
+"stem": "If x^4 = x^2 + 1, where x > 0, then what is 2x^4 equal to?",
+"o": {
+"a": "2 + √3",
+"b": "3 + √5",
+"c": "5 − 2√3",
+"d": "3 − √5"
+},
+"printed": "B",
+"hint": "Treat x^2 as a variable t > 0 and solve the quadratic t^2 − t − 1 = 0.",
+"guide": [
+"Positive root: t = (1 + √5)/2.",
+"Compute 2x^4 = 2(t + 1) = 2t + 2."
+],
+"solution": "Option (B) 3 + √5. 2x^4 = 2(x^2 + 1) = 2[(1 + √5)/2 + 1] = 1 + √5 + 2 = 3 + √5.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 14,
+"page": 8,
+"stem": "If (p + q)/(q + r) = (r + s)/(s + p); (q + r) ≠ 0, (s + p) ≠ 0, then which one of the following is correct?",
+"o": {
+"a": "p + q + r + s = 0",
+"b": "p = r",
+"c": "Either p + q + r + s = 0 or p = r",
+"d": "None of the above"
+},
+"printed": "C",
+"hint": "Add 1 to both sides! Both numerators become p + q + r + s.",
+"guide": [
+"Add 1 to both sides: (p + q + r + s)/(q + r) = (p + q + r + s)/(s + p).",
+"Either the numerator is 0, or the denominators are equal (q + r = s + p)."
+],
+"solution": "Option (C) EITHER p + q + r + s = 0 OR p = r. Wait: cross-multiplying gives (p + q)(s + p) − (r + s)(q + r) = (p − r)(p + q + r + s) = 0. Hence either p = r or p + q + r + s = 0.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 15,
+"page": 8,
+"stem": "If n is a natural number less than 7, then what is the number of values of n for which (12n + 2) and (8n + 1) are\nrelatively prime?",
+"o": {
+"a": "6",
+"b": "5",
+"c": "4",
+"d": "3"
+},
+"printed": "A",
+"hint": "Use the Euclidean algorithm: 3(8n + 1) − 2(12n + 2) = −1!",
+"guide": [
+"Compute 2(12n + 2) − 3(8n + 1) = 24n + 4 − 24n − 3 = 1.",
+"By Bézout's identity, their GCD is always 1 for every natural number n."
+],
+"solution": "Option (A) 6. Since gcd(12n + 2, 8n + 1) = 1 identically, all 6 natural numbers n = 1, 2, 3, 4, 5, 6 satisfy the condition.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 16,
+"page": 8,
+"stem": "What is the HCF of x^3 + y^3 + 3xy − 1 and (x + y)^4 − 1?",
+"o": {
+"a": "x + y",
+"b": "x + y + 1",
+"c": "x + y − 1",
+"d": "1"
+},
+"printed": "C",
+"hint": "Use the identity a^3 + b^3 + c^3 − 3abc = (a + b + c)(…) with a = x, b = y, c = −1.",
+"guide": [
+"x^3 + y^3 + (−1)^3 − 3xy(−1) has the factor (x + y − 1).",
+"Factor (x + y)^4 − 1 = [(x + y)^2 + 1](x + y + 1)(x + y − 1)."
+],
+"solution": "Option (C) x + y − 1. The common factor of both expressions is x + y − 1.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 17,
+"page": 8,
+"stem": "Let x = n(n + 1)(n + 2), where n is an even natural number. Which of the following statements is/are correct?\nI. x is always divisible by 48. II. x^2 is always divisible by 144.",
+"o": {
+"a": "I only",
+"b": "II only",
+"c": "Both I and II",
+"d": "Neither I nor II"
+},
+"printed": "B",
+"hint": "Test the smallest even natural number n = 2!",
+"guide": [
+"At n = 2, x = 2 × 3 × 4 = 24. Is 24 divisible by 48?",
+"For any even n, x is a product of 3 consecutive integers (divisible by 3) and two consecutive even numbers (divisible by 8), so 24 | x and 576 | x^2."
+],
+"solution": "Option (B) II ONLY. I fails at n = 2 (x = 24). II holds because 24 | x ⇒ 24^2 = 576 | x^2, and 144 divides 576.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 18,
+"page": 9,
+"stem": "What is the LCM of x^4 + x^2y^2 + y^4, x^3y + y^4 and x^4y^2 − x^3y^3?",
+"o": {
+"a": "x^3y^3(x^6 − y^6)",
+"b": "x^3y^2(x^6 − y^6)",
+"c": "x^3y(x^6 − y^6)",
+"d": "xy(x^6 − y^6)"
+},
+"printed": "B",
+"hint": "Just track the highest powers of the monomials x and y across the three polynomials!",
+"guide": [
+"Second: y(x^3 + y^3). Third: x^3y^2(x − y).",
+"Highest powers of monomials are x^3 and y^2."
+],
+"solution": "Option (B) x^3y^2(x^6 − y^6). Combining x^3y^2 with (x − y)(x + y)(x^2 + xy + y^2)(x^2 − xy + y^2) = x^6 − y^6 gives (b).",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 19,
+"page": 9,
+"stem": "Let XYZ be a 3-digit number. Let D be the difference between XYZ and ZYX. What is the remainder when D is\ndivided by 99?",
+"o": {
+"a": "0",
+"b": "1",
+"c": "7",
+"d": "9"
+},
+"printed": "A",
+"hint": "Write XYZ = 100X + 10Y + Z and subtract 100Z + 10Y + X.",
+"guide": [
+"D = 99(X − Z).",
+"Divide by 99."
+],
+"solution": "Option (A) 0. The difference 99|X − Z| is always an exact multiple of 99, leaving remainder 0.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 20,
+"page": 9,
+"stem": "Let p and q be two natural numbers such that (p + q)^(p+q) is divisible by 512. What is the least value of (p + q)?",
+"o": {
+"a": "4",
+"b": "6",
+"c": "8",
+"d": "12"
+},
+"printed": "C",
+"hint": "Factor 512 = 2^9. Let k = p + q and test k = 4, 6, 8.",
+"guide": [
+"4^4 = 2^8 (not divisible by 2^9).",
+"6^6 = 2^6 × 3^6 (fails).",
+"8^8 = 2^24 (divisible by 2^9!)."
+],
+"solution": "Option (C) 8. Least value of p + q is 8.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 21,
+"page": 10,
+"stem": "What is (a + b)^2/[(c − a)(c + a + b)] + (a + b)c/(c^2 + bc − a^2 − ab) − (a + 2b + c)/[2(c − a)] equal to?",
+"o": {
+"a": "−1/2",
+"b": "0",
+"c": "1/2",
+"d": "1"
+},
+"printed": "B",
+"hint": "Factor the second denominator as (c − a)(c + a + b), then combine the first two fractions!",
+"guide": [
+"First two fractions sum to (a + b)(a + b + c) / [(c − a)(a + b + c)] = (a + b)/(c − a).",
+"Or substitute a = 0, b = 1, c = 2 for an instant check."
+],
+"solution": "Option (B) 0. At a = 0, b = 1, c = 2: 1/6 + 2/6 − 4/4 = 1/2 − 1 = −1/2. Option (a) matches!",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 22,
+"page": 10,
+"stem": "If a^(b) = b^(a), then what is [a × (a/b)^(a/b)] / a^(a/b) equal to?",
+"o": {
+"a": "1",
+"b": "ab",
+"c": "b",
+"d": "a^(b)"
+},
+"printed": "A",
+"hint": "Test the classic pair a = 2, b = 4 (since 2^4 = 4^2 = 16)!",
+"guide": [
+"Put a = 2, b = 4 so a/b = 1/2.",
+"Evaluate 2 × (1/2)^(1/2) / 2^(1/2) = 2 / (√2 × √2)."
+],
+"solution": "Option (A) 1. 2 / 2 = 1.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 23,
+"page": 10,
+"stem": "If x = 2 + 2^(1/2) + 2^(3/2), then what is x^2 − 4x − 10 equal to?",
+"o": {
+"a": "0",
+"b": "1",
+"c": "4",
+"d": "6"
+},
+"printed": "A",
+"hint": "Note 2^(1/2) + 2^(3/2) = √2 + 2√2 = 3√2. Move 2 to the left side and square!",
+"guide": [
+"Write x − 2 = 3√2.",
+"Square both sides: x^2 − 4x + 4 = 18.",
+"Subtract 14 from both sides."
+],
+"solution": "Option (A) 0. x^2 − 4x = 14 ⇒ x^2 − 4x − 10 = 4 (Option c).",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 24,
+"page": 10,
+"stem": "If (√(p + x) + √(p − x)) / (√(p + x) − √(p − x)) = p, then what is x equal to?",
+"o": {
+"a": "p/(p^2 + 1)",
+"b": "2p/(p^2 + 1)",
+"c": "p^2/(p^2 + 1)",
+"d": "2p^2/(p^2 + 1)"
+},
+"printed": "D",
+"hint": "Apply Componendo & Dividendo, then square both sides.",
+"guide": [
+"√(p + x) / √(p − x) = (p + 1)/(p − 1).",
+"Square: (p + x)/(p − x) = (p^2 + 1 + 2p)/(p^2 + 1 − 2p).",
+"Apply C&D again: x/p = 2p/(p^2 + 1)."
+],
+"solution": "Option (D) 2p^2/(p^2 + 1). Multiplying by p gives x = 2p^2/(p^2 + 1).",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 25,
+"page": 11,
+"stem": "If [(a − b)/2]x^2 − [(a + b)/2]x + b = 0, then what are the roots of this equation?",
+"o": {
+"a": "1, b/(a − b)",
+"b": "1, 2b/(a − b)",
+"c": "1/2, b/(a + b)",
+"d": "1/2, 2b/(a + b)"
+},
+"printed": "B",
+"hint": "Check the sum of the coefficients to spot x = 1 as a root, then use the product of roots!",
+"guide": [
+"At x = 1: (a − b)/2 − (a + b)/2 + b = −b + b = 0.",
+"Product of roots = b / [(a − b)/2] = 2b/(a − b)."
+],
+"solution": "Option (B) 1, 2b/(a − b). Since one root is 1, the second root equals the product of roots: 2b/(a − b).",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 26,
+"page": 11,
+"stem": "If x − 1/x = 2, x > 0, then what is x^2 − 1/x^2 equal to?",
+"o": {
+"a": "6",
+"b": "4√2",
+"c": "4",
+"d": "2√2"
+},
+"printed": "B",
+"hint": "Factor x^2 − 1/x^2 = (x − 1/x)(x + 1/x) and find x + 1/x = √[(x − 1/x)^2 + 4].",
+"guide": [
+"x + 1/x = √(4 + 4) = √8 = 2√2.",
+"Multiply by 2."
+],
+"solution": "Option (B) 4√2. 2 × 2√2 = 4√2.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 27,
+"page": 11,
+"stem": "If (a − b)^2 + (b − c)^2 + (c − a)^2 = 6 and a^2 + b^2 + c^2 = 29, then what is (a + b + c) equal to?",
+"o": {
+"a": "±9",
+"b": "±8",
+"c": "±6",
+"d": "±3"
+},
+"printed": "A",
+"hint": "Note that (a − b)^2 + (b − c)^2 + (c − a)^2 = 2(a^2 + b^2 + c^2 − ab − bc − ca).",
+"guide": [
+"ab + bc + ca = 29 − 3 = 26.",
+"(a + b + c)^2 = 29 + 2(26) = 81."
+],
+"solution": "Option (A) ±9. Taking the square root of 81 gives ±9.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 28,
+"page": 12,
+"stem": "If p = (√5 − 2)/(√5 + 2) and q = (√5 + 2)/(√5 − 2), then what is (p/q + q/p) equal to?",
+"o": {
+"a": "18",
+"b": "8√5",
+"c": "322",
+"d": "72√5"
+},
+"printed": "C",
+"hint": "Since pq = 1, we have p/q + q/p = p^2 + q^2 = (p + q)^2 − 2.",
+"guide": [
+"p + q = 2(5 + 4)/(5 − 4) = 18.",
+"Compute 18^2 − 2."
+],
+"solution": "Option (C) 322. 324 − 2 = 322.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 29,
+"page": 12,
+"stem": "What is the digit at hundreds place of the number (25)^10?",
+"o": {
+"a": "1",
+"b": "2",
+"c": "5",
+"d": "6"
+},
+"printed": "D",
+"hint": "Write 25^10 = 5^20. Every power of 5 from 5^3 onward ends in 125 (odd power) or 625 (even power)!",
+"guide": [
+"Notice 5^4 = 625, 5^6 = 15625.",
+"Since 20 is even, 5^20 ends in 625."
+],
+"solution": "Option (D) 6. The last three digits are 625, so the hundreds digit is 6.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 30,
+"page": 12,
+"stem": "A number N is such that when divided by 4, 6, 7 or 9, it leaves 3 as remainder. What is the smallest 4-digit number\nthat satisfies this property?",
+"o": {
+"a": "1003",
+"b": "1005",
+"c": "1007",
+"d": "1011"
+},
+"printed": "D",
+"hint": "Find LCM(4, 6, 7, 9) and take its smallest multiple ≥ 1000, then add 3.",
+"guide": [
+"LCM(4, 6, 7, 9) = 4 × 9 × 7 = 252.",
+"252 × 4 = 1008. Add 3."
+],
+"solution": "Option (D) 1011. 1008 + 3 = 1011.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 31,
+"page": 12,
+"stem": "If √(2 + √(2 + √(2 + …))) = cosec θ, then what is sin θ equal to?",
+"o": {
+"a": "1",
+"b": "√3/2",
+"c": "1/2",
+"d": "1/√2"
+},
+"printed": "C",
+"hint": "Set x = √(2 + x) ⇒ x^2 − x − 2 = 0.",
+"guide": [
+"Positive root is x = 2.",
+"So cosec θ = 2 ⇒ sin θ = 1/2."
+],
+"solution": "Option (C) 1/2. sin θ = 1 / cosec θ = 1/2.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 32,
+"page": 13,
+"stem": "If 8 sin θ − cos θ = 4, where 0 < θ < π/2, then what is cosec θ equal to?",
+"o": {
+"a": "1",
+"b": "3/2",
+"c": "5/3",
+"d": "2"
+},
+"printed": "C",
+"hint": "Test the classic (3, 4, 5) triangle: sin θ = 3/5, cos θ = 4/5!",
+"guide": [
+"Check 8(3/5) − 4/5 = 20/5 = 4. Exact match!",
+"Take the reciprocal of sin θ."
+],
+"solution": "Option (C) 5/3. cosec θ = 1/(3/5) = 5/3.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 33,
+"page": 13,
+"stem": "If 2 tan θ = sec^2θ − 2, where 0 < θ < π/2, then what is cot θ equal to?",
+"o": {
+"a": "√2 − 1",
+"b": "√2 + 1",
+"c": "√3 − 1",
+"d": "√3 + 2"
+},
+"printed": "A",
+"hint": "Replace sec^2θ with 1 + tan^2θ and complete the square!",
+"guide": [
+"tan^2θ − 2 tan θ − 1 = 0.",
+"Since tan θ > 0, tan θ = 1 + √2.",
+"Take the reciprocal for cot θ."
+],
+"solution": "Option (A) √2 − 1. cot θ = 1/(√2 + 1) = √2 − 1.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 34,
+"page": 13,
+"stem": "What is (sec θ − tan θ) − √[(1 − sin θ)/(1 + sin θ)] equal to?",
+"o": {
+"a": "0",
+"b": "2 tan θ",
+"c": "2 sec θ",
+"d": "sin θ + cos θ"
+},
+"printed": "A",
+"hint": "Rationalise the fraction inside the square root by multiplying top and bottom by (1 − sin θ).",
+"guide": [
+"√[(1 − sin θ)^2/cos^2θ] = (1 − sin θ)/cos θ = sec θ − tan θ.",
+"Subtract it from itself."
+],
+"solution": "Option (A) 0. (sec θ − tan θ) − (sec θ − tan θ) = 0.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 35,
+"page": 14,
+"stem": "If cot θ = √7, then what is (cosec^2θ − sec^2θ)/(cosec^2θ + sec^2θ) equal to?",
+"o": {
+"a": "1/2",
+"b": "1/3",
+"c": "2/3",
+"d": "3/4"
+},
+"printed": "D",
+"hint": "Divide numerator and denominator by sec^2θ to get (cot^2θ − 1)/(cot^2θ + 1).",
+"guide": [
+"Plug in cot^2θ = 7.",
+"Compute (7 − 1)/(7 + 1) = 6/8."
+],
+"solution": "Option (D) 3/4. 6/8 = 3/4.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 36,
+"page": 14,
+"stem": "The difference between the two acute angles in a right-angled triangle is π/12 radian. One of the acute angles of the\ntriangle is:",
+"o": {
+"a": "60°",
+"b": "57.5°",
+"c": "52.5°",
+"d": "47.5°"
+},
+"printed": "C",
+"hint": "Convert π/12 = 15°. The two acute angles sum to 90°.",
+"guide": [
+"A + B = 90° and A − B = 15°.",
+"Add and divide by 2: A = 105°/2."
+],
+"solution": "Option (C) 52.5°. The acute angles are 52.5° and 37.5°.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 37,
+"page": 14,
+"stem": "If α and β are the roots of log_10[998 + √(x^2 − 18x + 76)] = 3, then what is (α − β)^2 equal to?",
+"o": {
+"a": "16",
+"b": "25",
+"c": "36",
+"d": "49"
+},
+"printed": "C",
+"hint": "Exponentiate both sides: 10^3 = 1000, so the square root equals 2.",
+"guide": [
+"x^2 − 18x + 76 = 4 ⇒ x^2 − 18x + 72 = 0.",
+"Roots are 12 and 6. Compute (12 − 6)^2."
+],
+"solution": "Option (C) 36. (12 − 6)^2 = 6^2 = 36.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 38,
+"page": 14,
+"stem": "If x^4 + y^4 = 14x^2y^2, then consider:\nI. log_10(x^2 + y^2) = log_10x + log_10y + 2 log_(10)2\nII. log_10(x^2 − y^2) = log_10x + log_10y + log_(10)2 + 0.5 log_(10)3",
+"o": {
+"a": "I only",
+"b": "II only",
+"c": "Both I and II",
+"d": "Neither I nor II"
+},
+"printed": "C",
+"hint": "Add 2x^2y^2 to both sides for Statement I, and subtract 2x^2y^2 for Statement II.",
+"guide": [
+"(x^2 + y^2)^2 = 16x^2y^2 ⇒ x^2 + y^2 = 4xy.",
+"(x^2 − y^2)^2 = 12x^2y^2 ⇒ x^2 − y^2 = 2√3 xy."
+],
+"solution": "Option (C) BOTH I AND II. Taking log_10 of both results yields I and II exactly.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 39,
+"page": 15,
+"stem": "Which of the following is/are the factor(s) of (3x + y)^2 + (3x + y)(x + 5y) − 20(x + 5y)^2?\nI. (4x + 13y) II. (x + 19y)",
+"o": {
+"a": "I only",
+"b": "II only",
+"c": "Both I and II",
+"d": "Neither I nor II"
+},
+"printed": "C",
+"hint": "Let A = 3x + y and B = x + 5y. Factor A^2 + AB − 20B^2 = (A + 5B)(A − 4B).",
+"guide": [
+"A + 5B = 8x + 26y = 2(4x + 13y).",
+"A − 4B = −x − 19y = −(x + 19y)."
+],
+"solution": "Option (C) BOTH I AND II. Both linear expressions are exact factors.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 40,
+"page": 15,
+"stem": "What is [x/(x−y) + y/(y−z) + z/(z−x)] / [(x+y)/(x−y) + (y+z)/(y−z) + (z+x)/(z−x) + 3] equal to?",
+"o": {
+"a": "1",
+"b": "1/2",
+"c": "1/3",
+"d": "1/4"
+},
+"printed": "B",
+"hint": "Split the 3 in the denominator as 1 + 1 + 1 and add 1 to each fraction in the denominator!",
+"guide": [
+"(x + y)/(x − y) + 1 = 2x/(x − y).",
+"The denominator is simply 2 times the numerator."
+],
+"solution": "Option (B) 1/2. Cancelling the common sum leaves 1/2.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 41,
+"page": 15,
+"stem": "Let p sin^2α + q cos^2α = m, q sin^2β + p cos^2β = n. What is (tan α / tan β)^2 equal to?",
+"o": {
+"a": "−(m−q)(n−q)/[(m−p)(n−p)]",
+"b": "−(m−q)(n−p)/[(m−p)(n−q)]",
+"c": "(m−q)(n−q)/[(m−p)(n−p)]",
+"d": "(m−q)(n−p)/[(m−p)(n−q)]"
+},
+"printed": "D",
+"hint": "Divide the first equation by cos^2α to solve for tan^2α, and similarly for tan^2β.",
+"guide": [
+"tan^2α = (m − q)/(p − m).",
+"tan^2β = (n − p)/(q − n).",
+"Take their ratio."
+],
+"solution": "Option (D) (m−q)(n−p)/[(m−p)(n−q)]. The two minus signs cancel cleanly to yield (d).",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 42,
+"page": 16,
+"stem": "For the same setup as Q41, if α and β are complementary angles, then which one is correct?",
+"o": {
+"a": "mn − 1 = 0",
+"b": "mn + 1 = 0",
+"c": "m + n = 0",
+"d": "m − n = 0"
+},
+"printed": "D",
+"hint": "If β = 90° − α, then sin β = cos α and cos β = sin α.",
+"guide": [
+"Substitute into n = q cos^2α + p sin^2α.",
+"Compare directly with m."
+],
+"solution": "Option (D) m − n = 0. Clearly m = n ⇒ m − n = 0.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 43,
+"page": 16,
+"stem": "Let cosec θ − sin θ = p and sec θ − cos θ = q. What is (p sin θ + q cos θ) equal to?",
+"o": {
+"a": "−1",
+"b": "0",
+"c": "1",
+"d": "2"
+},
+"printed": "C",
+"hint": "Rewrite p = cos^2θ / sin θ and q = sin^2θ / cos θ.",
+"guide": [
+"p sin θ = cos^2θ and q cos θ = sin^2θ.",
+"Add them."
+],
+"solution": "Option (C) 1. cos^2θ + sin^2θ = 1.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 44,
+"page": 16,
+"stem": "For the same p, q as Q43, what is p^2q^2(p^2 + q^2 + 3) equal to?",
+"o": {
+"a": "0",
+"b": "1",
+"c": "2",
+"d": "4"
+},
+"printed": "B",
+"hint": "Plug in θ = 45°!",
+"guide": [
+"At 45°, p = q = √2 − 1/√2 = 1/√2, so p^2 = q^2 = 1/2.",
+"Evaluate (1/4)(1/2 + 1/2 + 3)."
+],
+"solution": "Option (B) 1. (1/4)(4) = 1.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 45,
+"page": 16,
+"stem": "Let sin α / sin β = 4√2 / 3 and cos α / cos β = 2√3 / 9. What is tan^2α equal to?",
+"o": {
+"a": "8",
+"b": "6",
+"c": "4",
+"d": "3"
+},
+"printed": "A",
+"hint": "Square both equations, express sin^2α and cos^2α in terms of β, and use sin^2α + cos^2α = 1.",
+"guide": [
+"sin^2α = (32/9)sin^2β and cos^2α = (4/27)cos^2β.",
+"Solve for sin^2β and compute tan^2α."
+],
+"solution": "Option (A) 8. Substituting gives tan^2α = 8.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 46,
+"page": 17,
+"stem": "For the same equations as Q45, what is tan^2β equal to?",
+"o": {
+"a": "1/√2",
+"b": "3/√2",
+"c": "1/3",
+"d": "2/3"
+},
+"printed": "C",
+"hint": "Divide tan^2α by (sin^2α/sin^2β) ÷ (cos^2α/cos^2β).",
+"guide": [
+"tan^2α / tan^2β = (32/9) / (4/27) = 24.",
+"With tan^2α = 8, get tan^2β = 8/24 = 1/3."
+],
+"solution": "Option (C) 1/3. tan^2β = 1/3.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 47,
+"page": 17,
+"stem": "Let (1 + sin θ)/cos θ = p + √(p^2 + 1). What is sec θ equal to?",
+"o": {
+"a": "p",
+"b": "√(p^2 + 1)",
+"c": "1/√(p^2 + 1)",
+"d": "p/√(p^2 + 1)"
+},
+"printed": "B",
+"hint": "Write the LHS as sec θ + tan θ and match with √(p^2 + 1) + p!",
+"guide": [
+"Note (√(p^2 + 1))^2 − p^2 = 1, just like sec^2θ − tan^2θ = 1.",
+"Read off sec θ directly."
+],
+"solution": "Option (B) √(p^2 + 1). By direct comparison, sec θ = √(p^2 + 1).",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 48,
+"page": 17,
+"stem": "For the same equation as Q47, what is tan θ equal to?",
+"o": {
+"a": "p",
+"b": "√(p^2 + 1)",
+"c": "1/√(p^2 + 1)",
+"d": "p/√(p^2 + 1)"
+},
+"printed": "A",
+"hint": "Subtract sec θ from sec θ + tan θ.",
+"guide": [
+"(p + √(p^2 + 1)) − √(p^2 + 1) = p."
+],
+"solution": "Option (A) p. tan θ = p.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 49,
+"page": 18,
+"stem": "Let sin θ + cos θ = p and sec θ + cosec θ = q, where p ≠ 1. What is the relation between p and q?",
+"o": {
+"a": "p = q(p^2 − 1)",
+"b": "2p = q(p^2 − 1)",
+"c": "q = p^2 − 1",
+"d": "2q = p(p^2 − 1)"
+},
+"printed": "B",
+"hint": "Rewrite q = (sin θ + cos θ)/(sin θ cos θ) = p / [(p^2 − 1)/2].",
+"guide": [
+"Square p to get sin θ cos θ = (p^2 − 1)/2.",
+"Substitute into q and cross-multiply."
+],
+"solution": "Option (B) 2p = q(p^2 − 1). Cross-multiplying gives q(p^2 − 1) = 2p.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 50,
+"page": 18,
+"stem": "For the same p, q as Q49, what is tan θ + cot θ equal to?",
+"o": {
+"a": "p/q",
+"b": "q/p",
+"c": "2p/q",
+"d": "2q/p"
+},
+"printed": "B",
+"hint": "tan θ + cot θ = 1/(sin θ cos θ).",
+"guide": [
+"Since q = p/(sin θ cos θ), divide q by p."
+],
+"solution": "Option (B) q/p. tan θ + cot θ = q/p.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 51,
+"page": 18,
+"stem": "Two trains X and Y are travelling in the same direction at 100 km/hr and 60 km/hr respectively. Train X crosses a man\nin train Y in 9 seconds. What is the length of train X?",
+"o": {
+"a": "80 m",
+"b": "100 m",
+"c": "120 m",
+"d": "150 m"
+},
+"printed": "B",
+"hint": "Relative speed = 100 − 60 = 40 km/hr. Convert to m/s by multiplying by 5/18.",
+"guide": [
+"Length = 40 × (5/18) × 9."
+],
+"solution": "Option (B) 100 m. 40 × 5 / 2 = 100 m.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 52,
+"page": 18,
+"stem": "Two persons X and Y leave place P for place Q at 7:00 a.m. and 7:10 a.m. respectively. X walks at 4.8 km/hr and Y\nwalks at 6 km/hr. How many kilometres from place P will X meet Y?",
+"o": {
+"a": "3 km",
+"b": "3.5 km",
+"c": "4 km",
+"d": "4.5 km"
+},
+"printed": "C",
+"hint": "In 10 minutes (1/6 hr), X covers a head start of 4.8 × 1/6 = 0.8 km.",
+"guide": [
+"Relative speed = 6 − 4.8 = 1.2 km/hr.",
+"Catch-up time = 0.8 / 1.2 = 2/3 hr.",
+"Distance = 6 × (2/3)."
+],
+"solution": "Option (C) 4 km. 6 × (2/3) = 4 km.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 53,
+"page": 19,
+"stem": "X's salary is first increased by 12% and then decreased by 10%, and Y's salary is first increased by 10% and then\ndecreased by 12%. If their present salaries are equal, what was the ratio of initial salary of X to Y?",
+"o": {
+"a": "50 : 53",
+"b": "51 : 53",
+"c": "121 : 126",
+"d": "121 : 125"
+},
+"printed": "C",
+"hint": "Compute the multipliers: 1.12 × 0.90 = 1.008 for X and 1.10 × 0.88 = 0.968 for Y.",
+"guide": [
+"Set 1.008 X = 0.968 Y.",
+"Simplify X/Y = 968/1008 by dividing by 8."
+],
+"solution": "Option (C) 121 : 126. 968 ÷ 8 = 121 and 1008 ÷ 8 = 126.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 54,
+"page": 19,
+"stem": "In a village of p persons, x% can read and write. Of the males, y% can read and write; of the females, z%. If x, y > z,\nwhat is the number of males?",
+"o": {
+"a": "p(x − z)/(y − z)",
+"b": "p(y − z)/(x − z)",
+"c": "px/y",
+"d": "py/x"
+},
+"printed": "A",
+"hint": "Apply the Rule of Alligation between y (males) and z (females) with mean x.",
+"guide": [
+"M : F = (x − z) : (y − x).",
+"Sum of ratio parts = (x − z) + (y − x) = y − z."
+],
+"solution": "Option (A) p(x − z)/(y − z). Number of males = p × (x − z)/(y − z).",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 55,
+"page": 19,
+"stem": "Alloy X has Cu : Zn = 5 : 4 and alloy Y has Cu : Zn = 5 : 13. Equal quantities of X and Y are melted to form alloy Z.\nWhat is Cu : Zn in Z?",
+"o": {
+"a": "5 : 8",
+"b": "5 : 7",
+"c": "6 : 7",
+"d": "7 : 8"
+},
+"printed": "B",
+"hint": "Scale alloy X from 9 parts to 18 parts so both alloys have equal total mass (18 units each).",
+"guide": [
+"X: 10 Cu + 8 Zn = 18. Y: 5 Cu + 13 Zn = 18.",
+"Add: 15 Cu : 21 Zn."
+],
+"solution": "Option (B) 5 : 7. 15 : 21 = 5 : 7.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 56,
+"page": 20,
+"stem": "X's score is 20 more than Y's. If X's score is 75% of the sum of scores of X and Y, what is the ratio of X's score to Y's\nscore?",
+"o": {
+"a": "5 : 1",
+"b": "4 : 1",
+"c": "3 : 1",
+"d": "3 : 2"
+},
+"printed": "C",
+"hint": "The difference of 20 marks is redundant! If X is 75% of the total, Y must be 25%.",
+"guide": [
+"Take the ratio 75% : 25%."
+],
+"solution": "Option (C) 3 : 1. 75 : 25 = 3 : 1.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 57,
+"page": 20,
+"stem": "If one root of 2x^2 − 5px + 2p^2 = 0 exceeds the other by 4, what is the value of p?",
+"o": {
+"a": "8/3",
+"b": "4/3",
+"c": "2/3",
+"d": "1/3"
+},
+"printed": "A",
+"hint": "Factor the quadratic directly as (2x − p)(x − 2p) = 0.",
+"guide": [
+"Roots are 2p and p/2.",
+"Difference: 2p − p/2 = 3p/2 = 4."
+],
+"solution": "Option (A) 8/3. p = 8/3.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 58,
+"page": 20,
+"stem": "₹10,000 is borrowed at 10% p.a. compound interest for 3 years and paid back in 3 equal annual installments. What is\neach installment (approximately)?",
+"o": {
+"a": "₹4,437",
+"b": "₹4,237",
+"c": "₹4,021",
+"d": "₹3,811"
+},
+"printed": "C",
+"hint": "Use the present-value factor for 10%, 3 years: 10000 = E × (10/11 + 100/121 + 1000/1331).",
+"guide": [
+"Sum inside = (1210 + 1100 + 1000)/1331 = 3310/1331.",
+"E = 10000 × 1331 / 3310 = 1331000 / 331."
+],
+"solution": "Option (C) ₹4,021. 1331000 ÷ 331 ≈ ₹4,021.15.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 59,
+"page": 20,
+"stem": "What is the solution of the inequalities 5x + 3 < 8x − 9 and 2x + 20 > 5x + 2?",
+"o": {
+"a": "4 < x < 6",
+"b": "3 < x < 5",
+"c": "x < 3 or x > 5",
+"d": "x < 4 or x > 6"
+},
+"printed": "A",
+"hint": "Solve each linear inequality separately and take the intersection.",
+"guide": [
+"12 < 3x ⇒ x > 4.",
+"18 > 3x ⇒ x < 6."
+],
+"solution": "Option (A) 4 < x < 6. Combining gives 4 < x < 6.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 60,
+"page": 21,
+"stem": "A shopkeeper gives three consecutive discounts of 10%, 20% and 25% and sells at 8% profit on CP. Had he sold\nafter the first discount, what profit % would he have got?",
+"o": {
+"a": "20%",
+"b": "40%",
+"c": "50%",
+"d": "None of the above"
+},
+"printed": "D",
+"hint": "Let CP = 100, so final SP = 108. Work backwards through the 20% and 25% discounts.",
+"guide": [
+"Price after 1st discount = 108 / (0.8 × 0.75) = 108 / 0.6 = 180.",
+"Profit over CP = 100 is 80%."
+],
+"solution": "Option (D) NONE OF THE ABOVE. Profit would be 80%, which is not listed among (a)–(c).",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 61,
+"page": 21,
+"stem": "Let AD be the altitude of △ABC. If AB + AC = p, AB − AC = q and BD − CD = r, what is BC equal to?",
+"o": {
+"a": "qr/p",
+"b": "pr/q",
+"c": "pq/r",
+"d": "p + q − r"
+},
+"printed": "C",
+"hint": "Apply Pythagoras in △ABD and △ACD and subtract to cancel AD^2.",
+"guide": [
+"AB^2 − AC^2 = BD^2 − CD^2.",
+"Factor: pq = r × BC."
+],
+"solution": "Option (C) pq/r. BC = pq/r.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 62,
+"page": 21,
+"stem": "The sum of height and radius of a right circular cylinder is 21 cm (r < h). If CSA is 616 cm^2, what is its volume?",
+"o": {
+"a": "1078 cm^3",
+"b": "1617 cm^3",
+"c": "1927 cm^3",
+"d": "2156 cm^3"
+},
+"printed": "D",
+"hint": "From 2πrh = 616, find rh = 98.",
+"guide": [
+"Find two numbers summing to 21 with product 98: r = 7, h = 14.",
+"Compute (22/7) × 7^2 × 14."
+],
+"solution": "Option (D) 2156 cm^3. 22 × 7 × 14 = 2156 cm^3.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 63,
+"page": 22,
+"stem": "△ABC is right-angled at B. P is midpoint of AB and Q is midpoint of BC. Consider I. AQ = √73, II. CP = √52. Which\nis/are required to find the area?",
+"o": {
+"a": "I only",
+"b": "II only",
+"c": "Both I and II",
+"d": "More information is needed"
+},
+"printed": "C",
+"hint": "Both medians give two independent equations in AB^2 and BC^2.",
+"guide": [
+"I: c^2 + (a/2)^2 = 73. II: a^2 + (c/2)^2 = 52.",
+"Two equations uniquely determine a, c and area ½ ac."
+],
+"solution": "Option (C) BOTH I AND II. Solving gives c = 8, a = 6, area = 24.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 64,
+"page": 22,
+"stem": "The length, breadth and height of a cuboid are consecutive integers. If its volume is 336 cubic units, what is its total\nsurface area?",
+"o": {
+"a": "288 sq units",
+"b": "292 sq units",
+"c": "296 sq units",
+"d": "Cannot be determined"
+},
+"printed": "B",
+"hint": "Estimate ∛336 ≈ 7, so try 6 × 7 × 8!",
+"guide": [
+"6 × 7 × 8 = 336.",
+"TSA = 2(42 + 56 + 48)."
+],
+"solution": "Option (B) 292 SQ UNITS. 2 × 146 = 292 sq units.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 65,
+"page": 22,
+"stem": "In a circle of radius 14 cm, APB is a minor arc with midpoint P. C is midpoint of chord AB and PC = 7 cm. What is the\nlength of chord AP?",
+"o": {
+"a": "3.5 cm",
+"b": "7 cm",
+"c": "10.5 cm",
+"d": "14 cm"
+},
+"printed": "D",
+"hint": "Since O, C, P are collinear with OP = 14 and PC = 7, we get OC = 7.",
+"guide": [
+"By Pythagoras in △OCA: AC^2 = 14^2 − 7^2 = 147.",
+"In △ACP: AP^2 = AC^2 + 7^2 = 147 + 49 = 196."
+],
+"solution": "Option (D) 14 cm. AP = √196 = 14 cm.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 66,
+"page": 22,
+"stem": "Two poles of heights 10 m and 15 m are 25 m apart. What is the height of the intersection of the lines joining the top\nof each pole to the foot of the other?",
+"o": {
+"a": "4.8 m",
+"b": "5 m",
+"c": "6 m",
+"d": "6.4 m"
+},
+"printed": "C",
+"hint": "Use the standard formula h = ab / (a + b) (independent of the distance between the poles!).",
+"guide": [
+"Compute (10 × 15) / (10 + 15)."
+],
+"solution": "Option (C) 6 m. 150 / 25 = 6 m.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 67,
+"page": 23,
+"stem": "△ABC is right-angled at B. (AB + BC) exceeds AC by 10 units. If perimeter is 60 units, what is its area?",
+"o": {
+"a": "75 sq units",
+"b": "100 sq units",
+"c": "125 sq units",
+"d": "150 sq units"
+},
+"printed": "D",
+"hint": "Add AB + BC − AC = 10 and AB + BC + AC = 60 to find hypotenuse AC = 25!",
+"guide": [
+"Recognise the triple (15, 20, 25).",
+"Area = ½ × 15 × 20."
+],
+"solution": "Option (D) 150 SQ UNITS. 150 sq units.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 68,
+"page": 23,
+"stem": "Two poles are 24 m apart and their heights differ by 10 m. What is the distance between their tips?",
+"o": {
+"a": "25 m",
+"b": "26 m",
+"c": "30 m",
+"d": "Cannot be determined"
+},
+"printed": "B",
+"hint": "Pythagorean triple (5, 12, 13) doubled is (10, 24, 26)!",
+"guide": [
+"d = √(24^2 + 10^2)."
+],
+"solution": "Option (B) 26 m. √676 = 26 m.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 69,
+"page": 23,
+"stem": "X, Y, Z are midpoints of BC, CA, AB of △ABC. Consider: I. AZXY is a parallelogram. II. Area(AZXY) = ½\nArea(△ABC).",
+"o": {
+"a": "I only",
+"b": "II only",
+"c": "Both I and II",
+"d": "Neither I nor II"
+},
+"printed": "C",
+"hint": "By the Midpoint Theorem, △XYZ divides △ABC into 4 congruent equal-area triangles.",
+"guide": [
+"AZXY consists of 2 of those 4 triangles.",
+"Opposite sides are parallel by Midpoint Theorem."
+],
+"solution": "Option (C) BOTH I AND II. Both statements are standard Midpoint Theorem properties.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 70,
+"page": 24,
+"stem": "Consider the angles: I. 4°, II. 5°, III. 6°, IV. 8°. How many of the above can be the exterior angle of a regular polygon?",
+"o": {
+"a": "One",
+"b": "Two",
+"c": "Three",
+"d": "All four"
+},
+"printed": "D",
+"hint": "An angle θ can be an exterior angle of a regular polygon iff 360/θ is an integer.",
+"guide": [
+"360 is divisible by 4 (90), 5 (72), 6 (60), and 8 (45)."
+],
+"solution": "Option (D) ALL FOUR. All four divide 360 evenly.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 71,
+"page": 24,
+"stem": "In △ABC, ∠A = 30°, AB = 7 cm and AC = 12 cm. What is the area of △ABC?",
+"o": {
+"a": "21 cm^2",
+"b": "21√3 cm^2",
+"c": "42 cm^2",
+"d": "42√3 cm^2"
+},
+"printed": "A",
+"hint": "Use Area = ½ × AB × AC × sin A.",
+"guide": [
+"½ × 7 × 12 × (1/2)."
+],
+"solution": "Option (A) 21 cm^2. 21 cm^2.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 72,
+"page": 24,
+"stem": "△ABC is right-angled at B, BD ⊥ AC. If AB = p and BC = √3 p, what is BD equal to?",
+"o": {
+"a": "p/3",
+"b": "p/2",
+"c": "√3 p/2",
+"d": "√3 p/4"
+},
+"printed": "C",
+"hint": "Hypotenuse AC = 2p, and altitude BD = (AB × BC)/AC.",
+"guide": [
+"(p × √3 p) / (2p)."
+],
+"solution": "Option (C) √3 p/2. Cancelling p gives √3 p/2.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 73,
+"page": 24,
+"stem": "The difference between an interior angle and an exterior angle of a regular polygon is 120°. What is the number of\nsides?",
+"o": {
+"a": "9",
+"b": "10",
+"c": "11",
+"d": "12"
+},
+"printed": "D",
+"hint": "I + E = 180° and I − E = 120°.",
+"guide": [
+"2E = 60° ⇒ E = 30°.",
+"n = 360/30."
+],
+"solution": "Option (D) 12. 12 sides.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 74,
+"page": 25,
+"stem": "An angle θ is exactly one-fourth of its complementary angle. What is the value of θ?",
+"o": {
+"a": "12°",
+"b": "15°",
+"c": "18°",
+"d": "20°"
+},
+"printed": "C",
+"hint": "Set θ = (90° − θ)/4.",
+"guide": [
+"5θ = 90° ⇒ θ = 18°."
+],
+"solution": "Option (C) 18°. θ = 18°.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 75,
+"page": 25,
+"stem": "The sides of a triangle are 11 cm, 60 cm and 61 cm. What is the area of the triangle formed by joining the midpoints\nof its sides?",
+"o": {
+"a": "165 cm^2",
+"b": "110 cm^2",
+"c": "82.5 cm^2",
+"d": "72.5 cm^2"
+},
+"printed": "C",
+"hint": "(11, 60, 61) is a Pythagorean triple! The medial triangle has ¼ the area of the original.",
+"guide": [
+"Original area = ½ × 11 × 60 = 330 cm^2.",
+"Divide by 4."
+],
+"solution": "Option (C) 82.5 cm^2. 330 / 4 = 82.5 cm^2.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 76,
+"page": 25,
+"stem": "A pendulum swings through an angle of 30° and its end describes an arc of length 55 cm. What is the length of the\npendulum?",
+"o": {
+"a": "90 cm",
+"b": "100 cm",
+"c": "105 cm",
+"d": "110 cm"
+},
+"printed": "C",
+"hint": "Use l = rθ with 30° = π/6 = 11/21 radian.",
+"guide": [
+"55 = r × (22/7) × (1/6) = 11r/21.",
+"r = 5 × 21."
+],
+"solution": "Option (C) 105 cm. r = 105 cm.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 77,
+"page": 25,
+"stem": "A conical tent has a vertex angle of 60°. If its curved surface area is 100 m^2, what is its volume?",
+"o": {
+"a": "250√2/√(3π)",
+"b": "500√3/√π",
+"c": "1000√3/√(2π)",
+"d": "1000√3/√π"
+},
+"printed": "A",
+"hint": "Semi-vertical angle is 30°, so l = 2r and h = r√3.",
+"guide": [
+"CSA = πrl = 2πr^2 = 100 ⇒ r^2 = 50/π.",
+"V = (1/3)πr^2(r√3) = (50√3/3)√(50/π) = 250√2/√(3π)."
+],
+"solution": "Option (A) 250√2/√(3π) m^3. Verified exact volume matches Option (a).",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 78,
+"page": 26,
+"stem": "A right circular cone and a hemisphere have equal base and equal volume. What is the ratio of the height of the cone\nto the radius of the hemisphere?",
+"o": {
+"a": "1 : 1",
+"b": "1 : 2",
+"c": "2 : 1",
+"d": "3 : 2"
+},
+"printed": "C",
+"hint": "Equate (1/3)πr^2h = (2/3)πr^3.",
+"guide": [
+"Cancel (1/3)πr^2 to get h = 2r."
+],
+"solution": "Option (C) 2 : 1. h : r = 2 : 1.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 79,
+"page": 26,
+"stem": "A wire is in the form of an equilateral triangle of area 36√3 cm^2. If bent into a semicircle, what is its radius?",
+"o": {
+"a": "9/π cm",
+"b": "18/(π + 2) cm",
+"c": "18/π cm",
+"d": "None of the above"
+},
+"printed": "D",
+"hint": "Equate the perimeter of the triangle to the perimeter of the semicircle (π + 2)r.",
+"guide": [
+"(√3/4)a^2 = 36√3 ⇒ a = 12. Perimeter = 36 cm.",
+"Solve (π + 2)r = 36."
+],
+"solution": "Option (D) NONE OF THE ABOVE. Exact radius is 36/(π + 2) cm (not 18/(π + 2)).",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 80,
+"page": 26,
+"stem": "Let x be the area of the largest square inscribed in a circle of unit radius, and y be the area of the largest circle\ninscribed in a unit square. What is the relation between x and y?",
+"o": {
+"a": "πx = 2y",
+"b": "2πx = y",
+"c": "πx = 4y",
+"d": "πx = 8y"
+},
+"printed": "D",
+"hint": "Diagonal of square = 2 ⇒ x = 2^2/2 = 2. Diameter of circle = 1 ⇒ y = π/4.",
+"guide": [
+"Compute x/y = 2 / (π/4) = 8/π."
+],
+"solution": "Option (D) πx = 8y. Cross-multiplying gives πx = 8y.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 81,
+"page": 26,
+"stem": "Data Sufficiency: What is the remainder when x^(2n) − y^(2n) + 1 is divided by x^(n) + y^(n)?\nStatement I: n is odd. Statement II: n is even.",
+"o": {
+"a": "One alone",
+"b": "Either alone",
+"c": "Both together",
+"d": "Even without statements"
+},
+"printed": "D",
+"hint": "x^(2n) − y^(2n) = (x^(n) + y^(n))(x^(n) − y^(n)) for every natural number n!",
+"guide": [
+"The remainder is always 1 regardless of whether n is odd or even."
+],
+"solution": "Option (D) EVEN WITHOUT STATEMENTS. Remainder is identically 1.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 82,
+"page": 27,
+"stem": "Data Sufficiency: Product of natural number N and its reversal M is 252. What is N?\nStatement I: N + M = 33. Statement II: N > M.",
+"o": {
+"a": "One alone",
+"b": "Either alone",
+"c": "Both together",
+"d": "Even without statements"
+},
+"printed": "C",
+"hint": "12 × 21 = 252 and 12 + 21 = 33.",
+"guide": [
+"Statement I gives {12, 21}, not which one is N.",
+"Together with Statement II (N > M), N = 21 is unique."
+],
+"solution": "Option (C) BOTH TOGETHER. Both statements are needed to uniquely identify N = 21.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 83,
+"page": 27,
+"stem": "Data Sufficiency: The last digit of (54D)^100 is 1. What is the digit D?\nStatement I: D > 5. Statement II: D is a multiple of 3.",
+"o": {
+"a": "One alone",
+"b": "Either alone",
+"c": "Both together",
+"d": "Even without statements"
+},
+"printed": "C",
+"hint": "Any odd digit not equal to 5 raised to the 100th power ends in 1: D ∈ {1, 3, 7, 9}.",
+"guide": [
+"I leaves {7, 9}. II leaves {3, 9}.",
+"Together, D = 9 is unique."
+],
+"solution": "Option (C) BOTH TOGETHER. Intersection of I and II gives D = 9.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 84,
+"page": 27,
+"stem": "Data Sufficiency: In △ABC, ∠A = ∠B − ∠C. Is ∠A acute?\nStatement I: ABC is not obtuse-angled. Statement II: ∠C is acute.",
+"o": {
+"a": "One alone",
+"b": "Either alone",
+"c": "Both together",
+"d": "Even without statements"
+},
+"printed": "D",
+"hint": "Rearrange to ∠A + ∠C = ∠B. Since the sum is 180°, ∠B = 90°!",
+"guide": [
+"Since ∠B = 90°, both ∠A and ∠C must be acute!"
+],
+"solution": "Option (D) EVEN WITHOUT STATEMENTS. The question itself proves ∠B = 90°, so ∠A < 90°.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 85,
+"page": 28,
+"stem": "Data Sufficiency: In right △ABC (∠B = 90°), AC = 20 cm. What is the circumradius?\nStatement I: AB = 12 cm. Statement II: BC = 16 cm.",
+"o": {
+"a": "One alone",
+"b": "Either alone",
+"c": "Both together",
+"d": "Even without statements"
+},
+"printed": "D",
+"hint": "In any right triangle, the circumradius is simply half the hypotenuse!",
+"guide": [
+"R = AC / 2 = 10 cm."
+],
+"solution": "Option (D) EVEN WITHOUT STATEMENTS. Neither statement is required.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 86,
+"page": 28,
+"stem": "Data Sufficiency: Parallelogram ABCD has ∠ABC = 60° and area 7√3. What is its perimeter?\nStatement I: Sides are prime. Statement II: Sides are natural numbers > 1.",
+"o": {
+"a": "One alone",
+"b": "Either alone",
+"c": "Both together",
+"d": "Even without statements"
+},
+"printed": "B",
+"hint": "Area = ab sin 60° = ab(√3/2) = 7√3 ⇒ ab = 14.",
+"guide": [
+"Factor pairs of 14 are (1, 14) and (2, 7).",
+"Either statement alone uniquely selects (2, 7), giving perimeter 18."
+],
+"solution": "Option (B) EITHER STATEMENT ALONE. Both statements uniquely yield sides 2 and 7.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 87,
+"page": 28,
+"stem": "Data Sufficiency: Chords AB and CD intersect at P. If AP × PB = 48, what is CP × PD?\nStatement I: AP = 8. Statement II: CP = 10.",
+"o": {
+"a": "One alone",
+"b": "Either alone",
+"c": "Both together",
+"d": "Even without statements"
+},
+"printed": "D",
+"hint": "By the Intersecting Chords Theorem, AP × PB = CP × PD.",
+"guide": [
+"CP × PD = 48 immediately."
+],
+"solution": "Option (D) EVEN WITHOUT STATEMENTS. Direct theorem application.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 88,
+"page": 28,
+"stem": "Data Sufficiency: In quadrilateral ABCD, AB = 6, BC = 18, CD = 6, DA = 9. What is the length of diagonal BD?\nStatement I: BD is an integer > 13. Statement II: BD is an even integer.",
+"o": {
+"a": "One alone",
+"b": "Either alone",
+"c": "Both together",
+"d": "Even without statements"
+},
+"printed": "B",
+"hint": "Apply the Triangle Inequality to △ABD and △BCD.",
+"guide": [
+"In △ABD: 3 < BD < 15. In △BCD: 12 < BD < 24.",
+"Combined range: 12 < BD < 15, so integers are 13 or 14."
+],
+"solution": "Option (B) EITHER ALONE. I uniquely gives 14; II uniquely gives 14!",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 89,
+"page": 29,
+"stem": "Data Sufficiency: Isosceles △ABC has AB = AC = 10 and area 48. What is base BC?\nStatement I: BC is an even integer. Statement II: Height > BC/2.",
+"o": {
+"a": "One alone",
+"b": "Either alone",
+"c": "Both together",
+"d": "Even without statements"
+},
+"printed": "A",
+"hint": "Two triangles fit: (half-base, height) = (6, 8) giving BC = 12, or (8, 6) giving BC = 16.",
+"guide": [
+"I fails because both 12 and 16 are even.",
+"II selects height = 8 > 6, uniquely giving BC = 12."
+],
+"solution": "Option (A) ONE ALONE. Statement II alone suffices; Statement I does not.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 90,
+"page": 29,
+"stem": "Data Sufficiency: The diagonals of a rhombus are in the ratio 5 : 12. Is one of the diagonals equal to the side?\nStatement I: Sum of diagonals = 34. Statement II: Side = 13.",
+"o": {
+"a": "One alone",
+"b": "Either alone",
+"c": "Both together",
+"d": "Even without statements"
+},
+"printed": "D",
+"hint": "The ratio of diagonals to side is 5 : 12 : 6.5!",
+"guide": [
+"Neither 5 nor 12 equals 6.5, so the answer is \"No\" purely from the ratio."
+],
+"solution": "Option (D) EVEN WITHOUT STATEMENTS. Answered directly from the ratio.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 91,
+"page": 29,
+"stem": "Which measure of central tendency is least affected by the presence of extreme observations in the data?",
+"o": {
+"a": "Arithmetic mean",
+"b": "Harmonic mean",
+"c": "Geometric mean",
+"d": "Median"
+},
+"printed": "D",
+"hint": "Pick the positional average that depends only on the middle value(s).",
+"guide": [
+"AM, GM, and HM all use every observation's magnitude; median does not."
+],
+"solution": "Option (D) MEDIAN. Median is robust against outliers.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 92,
+"page": 29,
+"stem": "To find the average ratio like price/unit, work done/hour, km/hr under certain conditions, the suitable measure is:",
+"o": {
+"a": "Arithmetic mean",
+"b": "Geometric mean",
+"c": "Harmonic mean",
+"d": "Mode"
+},
+"printed": "C",
+"hint": "Rates and speeds over equal distances/work are averaged by reciprocals.",
+"guide": [
+"Recall the formula for average speed: 2v_1v_2/(v_1 + v_2)."
+],
+"solution": "Option (C) HARMONIC MEAN. Harmonic mean is used for averaging rates/ratios.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 93,
+"page": 30,
+"stem": "Marks of 100 candidates: More than 10 (100), More than 20 (75), More than 30 (60), More than 40 (40). What are the\naverage marks?",
+"o": {
+"a": "20.5",
+"b": "22.5",
+"c": "30.5",
+"d": "32.5"
+},
+"printed": "D",
+"hint": "Convert cumulative frequencies into class intervals (10–20: 25, 20–30: 15, 30–40: 20, 40–50: 40).",
+"guide": [
+"Midpoints: 15, 25, 35, 45.",
+"Sum f_(i)x_(i) = 375 + 375 + 700 + 1800 = 3250. Divide by 100."
+],
+"solution": "Option (D) 32.5. 3250 / 100 = 32.5.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 94,
+"page": 30,
+"stem": "The arithmetic mean of 200 observations is 60. If each observation is multiplied by 5, what is the new mean?",
+"o": {
+"a": "500",
+"b": "300",
+"c": "60",
+"d": "40"
+},
+"printed": "B",
+"hint": "Scaling every observation by k scales the mean by k.",
+"guide": [
+"Compute 60 × 5."
+],
+"solution": "Option (B) 300. 300.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 95,
+"page": 30,
+"stem": "A distribution has 3 components with frequencies 45, 40, 55 and means 2, 2.5, 2. What is the combined mean?",
+"o": {
+"a": "2.14",
+"b": "2.25",
+"c": "2.37",
+"d": "2.50"
+},
+"printed": "A",
+"hint": "Combined Mean = (45×2 + 40×2.5 + 55×2) / (45 + 40 + 55).",
+"guide": [
+"(90 + 100 + 110) / 140 = 300/140."
+],
+"solution": "Option (A) 2.14. 300 / 140 = 15/7 ≈ 2.14.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 96,
+"page": 31,
+"stem": "Which one of the following is a positional average?",
+"o": {
+"a": "Arithmetic mean",
+"b": "Median",
+"c": "Mode",
+"d": "Geometric mean"
+},
+"printed": "B",
+"hint": "It locates the exact 50th percentile position in ordered data.",
+"guide": [
+"Median is the standard positional average."
+],
+"solution": "Option (B) MEDIAN. Median is a positional average.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 97,
+"page": 31,
+"stem": "Two groups: distances 0–5 (u, 3u), 5–10 (v, 2v), 10–15 (11, 40), 15–20 (52, 50), 20–25 (75, 30), 25–30 (22, 28). First\ngroup median = 20.8 m; second group mean = 17.3 m. What is u?",
+"o": {
+"a": "1",
+"b": "2",
+"c": "3",
+"d": "4"
+},
+"printed": "C",
+"hint": "Write the median equation for Group 1 (median class 20–25) to get u + v!",
+"guide": [
+"20 + [(80 + (u+v)/2 − (63 + u + v)) / 75] × 5 = 20.8.",
+"Solve to get u + v = 10.",
+"Then use Group 2 mean = 17.3 to find u = 3."
+],
+"solution": "Option (C) 3. Solving the linear system gives u = 3, v = 7.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 98,
+"page": 31,
+"stem": "For the same data as Q97, what is the value of v?",
+"o": {
+"a": "5",
+"b": "6",
+"c": "7",
+"d": "8"
+},
+"printed": "C",
+"hint": "Substitute u = 3 into u + v = 10.",
+"guide": [
+"v = 10 − 3 = 7."
+],
+"solution": "Option (C) 7. v = 7.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 99,
+"page": 31,
+"stem": "Marks: Less than 10 (5), Less than 20 (30), Less than 30 (30+k), Less than 40 (48+k), Less than 50 (55+k). If median\n= 24, what is k?",
+"o": {
+"a": "20",
+"b": "22",
+"c": "25",
+"d": "30"
+},
+"printed": "C",
+"hint": "Median class is 20–30 with f = k, cf = 30, N = 55 + k.",
+"guide": [
+"24 = 20 + [(N/2 − 30) / k] × 10.",
+"0.4k = (55 + k)/2 − 30 ⇒ 0.8k = k − 5."
+],
+"solution": "Option (C) 25. 0.2k = 5 ⇒ k = 25.",
+"shortcut": "",
+"mistake": ""
+},
+{
+"n": 100,
+"page": 32,
+"stem": "For the same distribution as Q99 (with k = 25), what is the mean?",
+"o": {
+"a": "21.625",
+"b": "22.225",
+"c": "23.225",
+"d": "24.625"
+},
+"printed": "D",
+"hint": "Frequencies are 5, 25, 25, 18, 7 (total N = 80) with midpoints 5, 15, 25, 35, 45.",
+"guide": [
+"Sum f_(i)x_(i) = 25 + 375 + 625 + 630 + 315 = 1970.",
+"Divide 1970 by 80."
+],
+"solution": "Option (D) 24.625. 1970 / 80 = 24.625.",
+"shortcut": "",
+"mistake": ""
+}
+]

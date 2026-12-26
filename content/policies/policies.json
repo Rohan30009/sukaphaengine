@@ -1,0 +1,144 @@
+[
+ {
+  "id": "all-sources",
+  "version": 1,
+  "name": "All sources",
+  "include": [
+   {}
+  ],
+  "exclude": []
+ },
+ {
+  "id": "all-minus-assam",
+  "version": 1,
+  "name": "All sources, no Assam",
+  "include": [
+   {}
+  ],
+  "exclude": [
+   {
+    "regions": [
+     "assam"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "upsc-only",
+  "version": 1,
+  "name": "Only UPSC (CSE, CDS, CAPF, NDA)",
+  "include": [
+   {
+    "examFamilies": [
+     "upsc"
+    ]
+   }
+  ],
+  "exclude": []
+ },
+ {
+  "id": "apsc-plus-assam",
+  "version": 1,
+  "name": "All APSC papers and all Assam questions",
+  "include": [
+   {
+    "examFamilies": [
+     "apsc"
+    ]
+   },
+   {
+    "regions": [
+     "assam"
+    ]
+   }
+  ],
+  "exclude": []
+ },
+ {
+  "id": "only-assam",
+  "version": 1,
+  "name": "Only Assam",
+  "include": [
+   {
+    "regions": [
+     "assam"
+    ]
+   }
+  ],
+  "exclude": []
+ },
+ {
+  "id": "pyq-only",
+  "version": 1,
+  "name": "Only confirmed previous-year questions",
+  "include": [
+   {
+    "origin": [
+     "pyq"
+    ]
+   }
+  ],
+  "exclude": []
+ },
+ {
+  "id": "non-pyq-only",
+  "version": 1,
+  "name": "Only non-previous-year questions",
+  "include": [
+   {
+    "origin": [
+     "non_pyq"
+    ]
+   }
+  ],
+  "exclude": []
+ },
+ {
+  "id": "maths-minus-nda",
+  "version": 1,
+  "name": "Maths, everything except NDA",
+  "include": [
+   {
+    "subjectIds": [
+     "mathematics"
+    ]
+   }
+  ],
+  "exclude": [
+   {
+    "examIds": [
+     "upsc-nda-maths"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nda-maths",
+  "version": 1,
+  "name": "NDA Maths",
+  "include": [
+   {
+    "examIds": [
+     "upsc-nda-maths"
+    ]
+   }
+  ],
+  "exclude": []
+ },
+ {
+  "id": "sbi-po-maths",
+  "version": 1,
+  "name": "SBI PO Maths",
+  "include": [
+   {
+    "examIds": [
+     "sbi-po-prelims"
+    ],
+    "subjectIds": [
+     "mathematics"
+    ]
+   }
+  ],
+  "exclude": []
+ }
+]

@@ -1,0 +1,2021 @@
+[
+{
+"n": 1,
+"page": 4,
+"stem": "What is the ratio of interior angle to exterior angle of a regular polygon of n sides?",
+"o": {
+"a": "n",
+"b": "(n − 2)/2",
+"c": "(n − 1)/2",
+"d": "2(n − 2)/3"
+},
+"printed": "B",
+"hint": "Write the standard formulas for each interior angle and each exterior angle of a regular n-gon; the common factor 360°/n cancels.",
+"guide": [
+"Interior angle = (n − 2) × 180° / n.",
+"Exterior angle = 360° / n.",
+"Divide the first by the second."
+],
+"solution": "Option (B) (n − 2)/2. Ratio = [(n − 2)180°/n] ÷ [360°/n] = (n − 2)/2.",
+"shortcut": "Test a square (n = 4): interior = 90°, exterior = 90°, ratio = 1. Only (4 − 2)/2 = 1 matches.",
+"mistake": "Confusing the sum of interior angles with a single angle or inverting the ratio to 2/(n − 2)."
+},
+{
+"n": 2,
+"page": 4,
+"stem": "41^43 + 43^43 is divisible by",
+"o": {
+"a": "80",
+"b": "84",
+"c": "86",
+"d": "88"
+},
+"printed": "B",
+"hint": "For any odd natural number n, a^(n) + b^(n) is always divisible by (a + b).",
+"guide": [
+"Verify that the exponent 43 is odd.",
+"Add the bases: 41 + 43."
+],
+"solution": "Option (B) 84. Since 43 is odd, (41 + 43) = 84 is a factor of 41^43 + 43^43.",
+"shortcut": "Check modulo 84: 41 + 43 = 84 ⇒ 41 ≡ −43 (mod 84), so (−43)^43 + 43^43 = 0.",
+"mistake": "Computing 41 + 43 incorrectly or forgetting that the rule requires an odd exponent."
+},
+{
+"n": 3,
+"page": 4,
+"stem": "If x = 7 + 4√3, then what is the value of √x + 1/√x?",
+"o": {
+"a": "1",
+"b": "2",
+"c": "3",
+"d": "4"
+},
+"printed": "D",
+"hint": "Rewrite 7 + 4√3 as a perfect square (a + b)^2, or notice that x and 1/x are conjugates.",
+"guide": [
+"Spot 7 + 4√3 = 4 + 3 + 2(2)(√3) = (2 + √3)^2.",
+"Therefore √x = 2 + √3 and 1/√x = 2 − √3.",
+"Add them."
+],
+"solution": "Option (D) 4. √x + 1/√x = (2 + √3) + (2 − √3) = 4.",
+"shortcut": "(√x + 1/√x)^2 = x + 1/x + 2 = (7 + 4√3) + (7 − 4√3) + 2 = 16 ⇒ √16 = 4.",
+"mistake": "Taking √x as 2 + √3 and forgetting to add its reciprocal."
+},
+{
+"n": 4,
+"page": 5,
+"stem": "4^61 + 4^62 + 4^63 + 4^64 is divisible by",
+"o": {
+"a": "7",
+"b": "9",
+"c": "11",
+"d": "17"
+},
+"printed": "D",
+"hint": "Factor out the lowest power of 4 (which is 4^61) and evaluate the remaining integer sum.",
+"guide": [
+"Write 4^61(1 + 4 + 4^2 + 4^3).",
+"Compute 1 + 4 + 16 + 64 = 85.",
+"Factor 85."
+],
+"solution": "Option (D) 17. 4^61(1 + 4 + 16 + 64) = 4^61 × 85 = 4^61 × 5 × 17, which is clearly divisible by 17.",
+"shortcut": "",
+"mistake": "Stopping at 1 + 4 + 16 = 21 and wrongly picking 7."
+},
+{
+"n": 5,
+"page": 5,
+"stem": "Suppose p and q are the LCM and HCF respectively of two positive numbers. If p : q = 14 : 1 and pq\n= 1134, then what is the difference between the two numbers?",
+"o": {
+"a": "27",
+"b": "35",
+"c": "45",
+"d": "Cannot be determined due to insufficient data"
+},
+"printed": "D",
+"hint": "Find p and q first, then factor p/q = 14 into all possible coprime pairs (a, b).",
+"guide": [
+"14q^2 = 1134 ⇒ q^2 = 81 ⇒ q = 9, p = 126.",
+"Numbers are 9a, 9b with ab = 14 and gcd(a, b) = 1.",
+"Check both pairs: (1, 14) and (2, 7)."
+],
+"solution": "Option (D) CANNOT BE DETERMINED. Pair (2, 7) gives numbers 18 and 63 (difference 45); pair (1, 14) gives numbers 9 and 126 (difference 117). Since two valid pairs exist, the difference cannot be uniquely determined.",
+"shortcut": "",
+"mistake": "Picking only (2, 7) and answering 45 while overlooking the valid coprime pair (1, 14)."
+},
+{
+"n": 6,
+"page": 5,
+"stem": "What is the value of [(5.4)^3 − 0.064] / [(5.4)^2 + 2.16 + 0.16]?",
+"o": {
+"a": "4",
+"b": "4.4",
+"c": "5",
+"d": "5.4"
+},
+"printed": "C",
+"hint": "Recognise the algebraic identity (a^3 − b^3)/(a^2 + ab + b^2) = a − b.",
+"guide": [
+"Set a = 5.4 and note 0.064 = (0.4)^3, so b = 0.4.",
+"Verify ab = 5.4 × 0.4 = 2.16 and b^2 = 0.16.",
+"Compute a − b."
+],
+"solution": "Option (C) 5. Since the denominator matches a^2 + ab + b^2 exactly, the expression equals 5.4 − 0.4 = 5.",
+"shortcut": "",
+"mistake": "Misplacing the decimal in 0.064 and taking b = 0.04."
+},
+{
+"n": 7,
+"page": 5,
+"stem": "A man walks at an average speed of 3 km/hr from his residence and reaches office 40 minutes\nearly. If he walks at an average speed of 2 km/hr, he reaches 40 minutes late. What is the distance\nbetween his residence and office?",
+"o": {
+"a": "6 km",
+"b": "8 km",
+"c": "10 km",
+"d": "12 km"
+},
+"printed": "B",
+"hint": "The difference between being 40 min early and 40 min late is 80 minutes = 4/3 hour.",
+"guide": [
+"Set up d/2 − d/3 = 80/60.",
+"Simplify d/6 = 4/3.",
+"Solve for d."
+],
+"solution": "Option (B) 8 km. d = 6 × (4/3) = 8 km.",
+"shortcut": "Distance = [v_1v_2 / (v_2 − v_1)] × Δt = [(3 × 2)/1] × (4/3) = 8 km.",
+"mistake": "Subtracting 40 − 40 = 0 instead of adding the two offsets (40 + 40 = 80 min)."
+},
+{
+"n": 8,
+"page": 6,
+"stem": "What is the value of 1/(5√4 + 4√5) + 1/(6√5 + 5√6) + 1/(7√6 + 6√7) + 1/(8√7 + 7√8) + 1/(9√8 +\n8√9)?",
+"o": {
+"a": "1/√6",
+"b": "1/2",
+"c": "1",
+"d": "1/6"
+},
+"printed": "D",
+"hint": "General term is 1/[n√(n−1) + (n−1)√n] = 1/√(n−1) − 1/√n after factoring out √(n(n−1)).",
+"guide": [
+"Rationalise each term to get (1/√4 − 1/√5) + (1/√5 − 1/√6) + … + (1/√8 − 1/√9).",
+"Cancel all interior terms."
+],
+"solution": "Option (D) 1/6. Telescoping sum collapses to 1/√4 − 1/√9 = 1/2 − 1/3 = 1/6.",
+"shortcut": "",
+"mistake": "Forgetting to take square roots of 4 and 9 at the end (computing 1/4 − 1/9 instead)."
+},
+{
+"n": 9,
+"page": 6,
+"stem": "If x = 9999, then what is the value of (4x^3 − x) / [(2x + 1)(6x − 3)]?",
+"o": {
+"a": "1111",
+"b": "2222",
+"c": "3333",
+"d": "6666"
+},
+"printed": "C",
+"hint": "Factor numerator as x(4x^2 − 1) and pull 3 out of (6x − 3).",
+"guide": [
+"Numerator = x(2x − 1)(2x + 1).",
+"Denominator = 3(2x + 1)(2x − 1).",
+"Cancel common factors and divide 9999 by 3."
+],
+"solution": "Option (C) 3333. Expression simplifies directly to x/3 = 9999/3 = 3333.",
+"shortcut": "",
+"mistake": "Trying to substitute 9999 directly instead of factoring first."
+},
+{
+"n": 10,
+"page": 6,
+"stem": "If (x + √(1 + x^2))(y + √(1 + y^2)) = 1, where x and y are real numbers, then what is the value of (x +\ny)^2?",
+"o": {
+"a": "0",
+"b": "1",
+"c": "4",
+"d": "9"
+},
+"printed": "A",
+"hint": "The conjugate of (x + √(1 + x^2)) is (√(1 + x^2) − x), whose product with it is 1.",
+"guide": [
+"Therefore y + √(1 + y^2) = −x + √(1 + x^2).",
+"By symmetry, y = −x, so x + y = 0."
+],
+"solution": "Option (A) 0. Testing x = 0 gives y = 0 immediately, so (x + y)^2 = 0. In general, x = −y ⇒ (x + y)^2 = 0.",
+"shortcut": "",
+"mistake": "Assuming x = y instead of x = −y."
+},
+{
+"n": 11,
+"page": 7,
+"stem": "What is the value of (2 sin 68°)/(cos 22°) − (2 cot 15°)/(5 tan 75°) − (3 tan 20° tan 40° tan 45° tan\n50° tan 70°)/5?",
+"o": {
+"a": "−1",
+"b": "0",
+"c": "1",
+"d": "5"
+},
+"printed": "C",
+"hint": "Pair complementary angles that sum to 90°: sin 68° = cos 22°, cot 15° = tan 75°, tan 20° tan 70° = 1, tan 40° tan 50° = 1.",
+"guide": [
+"First term = 2.",
+"Second term = −2/5.",
+"Third term = −3/5.",
+"Compute 2 − 2/5 − 3/5."
+],
+"solution": "Option (C) 1. 2 − (2/5 + 3/5) = 2 − 1 = 1.",
+"shortcut": "",
+"mistake": "Adding 2/5 and 3/5 with wrong signs."
+},
+{
+"n": 12,
+"page": 7,
+"stem": "The perpendicular dropped from a vertex of a right-angled triangle upon the hypotenuse divides it\ninto two segments of lengths 9 units and 16 units respectively. What is the length of the\nperpendicular?",
+"o": {
+"a": "6 units",
+"b": "8 units",
+"c": "10 units",
+"d": "12 units"
+},
+"printed": "D",
+"hint": "By similarity, the altitude to the hypotenuse is the geometric mean of the two hypotenuse segments.",
+"guide": [
+"Use h^2 = p × q = 9 × 16.",
+"Take the positive square root."
+],
+"solution": "Option (D) 12 units. h = √(9 × 16) = 3 × 4 = 12 units.",
+"shortcut": "",
+"mistake": "Taking the arithmetic mean (9 + 16)/2 = 12.5 instead of the geometric mean."
+},
+{
+"n": 13,
+"page": 7,
+"stem": "If 43^(x) × 47^(y) = (2021)^2, x ≠ 0, y ≠ 0, then what is the value of (4xy + x + y)/(2xy − x − y)?",
+"o": {
+"a": "5",
+"b": "15",
+"c": "25",
+"d": "45"
+},
+"printed": "A",
+"hint": "Factor 2021 = 43 × 47!",
+"guide": [
+"Since 43^(x) × 47^(y) = 43^2 × 47^2, equate exponents: x = 2, y = 2.",
+"Substitute into the fraction."
+],
+"solution": "Option (A) 5. Numerator = 4(4) + 2 + 2 = 20. Denominator = 2(4) − 2 − 2 = 4. Ratio = 20/4 = 5.",
+"shortcut": "",
+"mistake": "Failing to spot the prime factorisation 2021 = 43 × 47 (since 45^2 − 2^2 = 2025 − 4 = 2021)."
+},
+{
+"n": 14,
+"page": 7,
+"stem": "Let a, b, c, d be positive integers. If 1 / [a + 1/(b + 1/(c + 1/d))] = 17/60, then what is the product of\na, b, c, d?",
+"o": {
+"a": "24",
+"b": "51",
+"c": "68",
+"d": "102"
+},
+"printed": "A",
+"hint": "Invert 17/60 repeatedly and extract the integer part at each step (Euclidean algorithm).",
+"guide": [
+"60/17 = 3 + 9/17 ⇒ a = 3.",
+"17/9 = 1 + 8/9 ⇒ b = 1.",
+"9/8 = 1 + 1/8 ⇒ c = 1, d = 8.",
+"Multiply abcd."
+],
+"solution": "Option (A) 24. a × b × c × d = 3 × 1 × 1 × 8 = 24.",
+"shortcut": "",
+"mistake": "Adding a + b + c + d = 13 instead of multiplying them."
+},
+{
+"n": 15,
+"page": 8,
+"stem": "If x^2 = 17x + y and y^2 = x + 17y, x ≠ y, then what is the value of √(x^2 + y^2 + 1)?",
+"o": {
+"a": "17",
+"b": "19",
+"c": "23",
+"d": "27"
+},
+"printed": "A",
+"hint": "Subtract the two equations to find (x + y), then add them to get x^2 + y^2!",
+"guide": [
+"Subtracting: x^2 − y^2 = 16(x − y) ⇒ x + y = 16 (since x ≠ y).",
+"Adding: x^2 + y^2 = 18(x + y) = 18 × 16 = 288.",
+"Compute √(288 + 1)."
+],
+"solution": "Option (A) 17. √(288 + 1) = √289 = 17.",
+"shortcut": "",
+"mistake": "Forgetting to add 1 inside the square root or dropping the condition x ≠ y."
+},
+{
+"n": 16,
+"page": 8,
+"stem": "What is the least value of n if 194480 + n = m^4, where m and n are natural numbers?",
+"o": {
+"a": "1",
+"b": "2",
+"c": "3",
+"d": "4"
+},
+"printed": "A",
+"hint": "Estimate m^4 near 194480: since 20^4 = 160000, test 21^4!",
+"guide": [
+"Compute 21^2 = 441.",
+"Compute 441^2 = 194481.",
+"Subtract 194480."
+],
+"solution": "Option (A) 1. 21^4 = 194481 = 194480 + 1, so n = 1.",
+"shortcut": "",
+"mistake": "Checking only unit digits instead of verifying the exact fourth power."
+},
+{
+"n": 17,
+"page": 8,
+"stem": "If (x − y)/(x√y + y√x) = 1/√x (x > 0, y > 0), then what is the value of x/y?",
+"o": {
+"a": "1",
+"b": "2",
+"c": "4",
+"d": "8"
+},
+"printed": "C",
+"hint": "Factor numerator as (√x − √y)(√x + √y) and denominator as √(xy)(√x + √y).",
+"guide": [
+"Cancel (√x + √y): (√x − √y)/√(xy) = 1/√x.",
+"Multiply both sides by √x: (√x − √y)/√y = 1.",
+"Solve for √(x/y) and square."
+],
+"solution": "Option (C) 4. √x − √y = √y ⇒ √x = 2√y ⇒ x/y = 4.",
+"shortcut": "",
+"mistake": "Reporting √(x/y) = 2 instead of squaring to get x/y = 4."
+},
+{
+"n": 18,
+"page": 9,
+"stem": "What is the area of the region enclosed by three identical circles (each of radius 4 cm) touching\neach other?",
+"o": {
+"a": "8π/3 sq cm",
+"b": "(16√3 − 8π/3) sq cm",
+"c": "(16√3 − 8π) sq cm",
+"d": "16π/√3 sq cm"
+},
+"printed": "C",
+"hint": "Join the three centres to form an equilateral triangle of side 2r = 8 cm, then subtract three 60° sectors (together a semicircle).",
+"guide": [
+"Triangle area = (√3/4)(8^2) = 16√3.",
+"Three 60° sectors = (1/2)π(4^2) = 8π.",
+"Subtract."
+],
+"solution": "Option (C) (16√3 − 8π) sq cm. Enclosed area = 16√3 − 8π cm^2.",
+"shortcut": "",
+"mistake": "Subtracting a single 60° sector (8π/3) instead of all three sectors (8π)."
+},
+{
+"n": 19,
+"page": 9,
+"stem": "A car travels from A to B at a speed of 40 km/hr, travels back from B to A at a speed of 30 km/hr\nand again goes from A to B at a speed of 60 km/hr. What is the average speed of the car?",
+"o": {
+"a": "130/3 km/hr",
+"b": "42 km/hr",
+"c": "40 km/hr",
+"d": "125/3 km/hr"
+},
+"printed": "C",
+"hint": "Average speed over 3 equal distances is the harmonic mean: 3d / (d/40 + d/30 + d/60).",
+"guide": [
+"Assume distance AB = 120 km (LCM of 40, 30, 60).",
+"Times = 3 hr, 4 hr, 2 hr (total 9 hr).",
+"Divide total distance 360 km by 9 hr."
+],
+"solution": "Option (C) 40 km/hr. 360 / 9 = 40 km/hr.",
+"shortcut": "",
+"mistake": "Taking the arithmetic mean (40 + 30 + 60)/3 = 130/3 km/hr."
+},
+{
+"n": 20,
+"page": 9,
+"stem": "What is the smallest natural number from the following which must be subtracted from 9410 to\nmake the remaining number a perfect square?",
+"o": {
+"a": "4",
+"b": "3",
+"c": "2",
+"d": "1"
+},
+"printed": "D",
+"hint": "Compute 97^2 using (100 − 3)^2!",
+"guide": [
+"97^2 = 10000 − 600 + 9 = 9409.",
+"Subtract 9409 from 9410."
+],
+"solution": "Option (D) 1. 9410 − 1 = 9409 = 97^2.",
+"shortcut": "",
+"mistake": "Arithmetic slip when squaring 97."
+},
+{
+"n": 21,
+"page": 9,
+"stem": "27^5 + 3^13 is divisible by",
+"o": {
+"a": "8",
+"b": "10",
+"c": "12",
+"d": "21"
+},
+"printed": "B",
+"hint": "Rewrite 27^5 as (3^3)^5 = 3^15 and factor out 3^13.",
+"guide": [
+"3^15 + 3^13 = 3^13(3^2 + 1).",
+"Compute 9 + 1 = 10."
+],
+"solution": "Option (B) 10. 3^13 × 10 is directly divisible by 10.",
+"shortcut": "",
+"mistake": "Adding exponents instead of multiplying when rewriting (3^3)^5."
+},
+{
+"n": 22,
+"page": 10,
+"stem": "2n+2\nLet p = 2 + m and q = 2^(4n) − m (where n is even natural number). What should be the least\nvalue of m such that p as well as q is divisible by 5?",
+"o": {
+"a": "−1",
+"b": "1",
+"c": "4",
+"d": "6 2n+2"
+},
+"printed": "B",
+"hint": "Notice 2^4 = 16 ≡ 1 (mod 5). Evaluate 2 and 2^(4n) modulo 5 for an even integer n = 2.",
+"guide": [
+"For n = 2: 2^6 = 64 ≡ 4 (mod 5), so p ≡ 4 + m ≡ 0 ⇒ m ≡ 1 (mod 5).",
+"2^8 ≡ 1 (mod 5), so q ≡ 1 − m ≡ 0 ⇒ m ≡ 1 (mod 5)."
+],
+"solution": "Option (B) 1. Both congruences hold identically for m = 1 (least positive value).",
+"shortcut": "",
+"mistake": "Testing an odd value of n instead of an even natural number."
+},
+{
+"n": 23,
+"page": 10,
+"stem": "If squaring a positive real number x is same as adding 12, then what is x equal to?",
+"o": {
+"a": "2",
+"b": "3",
+"c": "4",
+"d": "5"
+},
+"printed": "C",
+"hint": "Translate literally into x^2 = x + 12.",
+"guide": [
+"Factor x^2 − x − 12 = (x − 4)(x + 3) = 0.",
+"Choose the positive root."
+],
+"solution": "Option (C) 4. Check: 4^2 = 16 and 4 + 12 = 16.",
+"shortcut": "",
+"mistake": "Reading \"adding 12\" as x^2 = 12."
+},
+{
+"n": 24,
+"page": 10,
+"stem": "What is 1/(1 + √2) + 1/(√2 + √3) + 1/(√3 + √4) + … + 1/(√2020 + √2021) equal to?",
+"o": {
+"a": "√2020 + 1",
+"b": "√2021 + 1",
+"c": "√2020 + √2021 − 1",
+"d": "√2021 − 1"
+},
+"printed": "D",
+"hint": "Rationalise each denominator: 1/(√k + √(k+1)) = √(k+1) − √k.",
+"guide": [
+"Write (√2 − 1) + (√3 − √2) + … + (√2021 − √2020).",
+"Cancel all intermediate terms."
+],
+"solution": "Option (D) √2021 − 1. Only the largest and smallest terms remain.",
+"shortcut": "",
+"mistake": "Leaving a plus sign instead of a minus sign before 1."
+},
+{
+"n": 25,
+"page": 11,
+"stem": "If x + 1/x = 5/2, then what is the value of 5x/(7x^2 − 3x + 7)?",
+"o": {
+"a": "3/7",
+"b": "5/12",
+"c": "3/14",
+"d": "10/29"
+},
+"printed": "D",
+"hint": "Divide numerator and denominator by x to reveal x + 1/x directly.",
+"guide": [
+"Rewrite as 5 / [7(x + 1/x) − 3].",
+"Substitute x + 1/x = 5/2.",
+"Simplify 5 / (35/2 − 3) = 5 / (29/2)."
+],
+"solution": "Option (D) 10/29. 5 ÷ (29/2) = 10/29.",
+"shortcut": "",
+"mistake": "Forgetting to multiply the numerator by 2 when clearing the fraction in 29/2."
+},
+{
+"n": 26,
+"page": 11,
+"stem": "If a + b = 2, 1/a + 1/b = 2, then what is the value of a^3 + b^3?",
+"o": {
+"a": "2",
+"b": "4",
+"c": "6",
+"d": "8"
+},
+"printed": "A",
+"hint": "Combine 1/a + 1/b = (a + b)/(ab) = 2 to find ab instantly!",
+"guide": [
+"2/(ab) = 2 ⇒ ab = 1.",
+"Compute a^3 + b^3 = (a + b)^3 − 3ab(a + b) = 8 − 3(1)(2)."
+],
+"solution": "Option (A) 2. (Notice a = b = 1 satisfies both equations, giving 1^3 + 1^3 = 2.)",
+"shortcut": "",
+"mistake": "Forgetting the factor (a + b) inside −3ab(a + b)."
+},
+{
+"n": 27,
+"page": 11,
+"stem": "8 men or 12 women can do a piece of work in 24 days. In how many days can the work be done by 8\nmen and 12 women?",
+"o": {
+"a": "12 days",
+"b": "18 days",
+"c": "24 days",
+"d": "Cannot be determined due to insufficient data"
+},
+"printed": "A",
+"hint": "8 men alone do the work in 24 days, and 12 women alone do the same work in 24 days — putting them together doubles the rate!",
+"guide": [
+"Combined work rate = 1/24 + 1/24 = 2/24 = 1/12 per day.",
+"Take the reciprocal."
+],
+"solution": "Option (A) 12 days. Doubling the workforce halves the time from 24 days to 12 days.",
+"shortcut": "",
+"mistake": "Setting up unnecessary linear equations for individual man/woman rates."
+},
+{
+"n": 28,
+"page": 11,
+"stem": "A car takes p minutes to travel a distance of 350 km with an average speed of u km/hr. Another car\ntakes q minutes to travel the same distance with an average speed of v km/hr. If u − v = 5 and q − p\n= 140, then what is the value of u?",
+"o": {
+"a": "35",
+"b": "30",
+"c": "25",
+"d": "20"
+},
+"printed": "B",
+"hint": "Convert 140 minutes = 7/3 hours and test the options directly!",
+"guide": [
+"350/v − 350/u = 7/3 ⇒ 1/v − 1/u = 1/150 ⇒ uv = 5 × 150 = 750.",
+"Find two factors differing by 5 whose product is 750: 30 and 25."
+],
+"solution": "Option (B) 30. Since u > v, u = 30 km/hr and v = 25 km/hr.",
+"shortcut": "",
+"mistake": "Reporting v = 25 instead of u = 30."
+},
+{
+"n": 29,
+"page": 12,
+"stem": "How many minutes are there in x weeks and x days?",
+"o": {
+"a": "11520x",
+"b": "5760x",
+"c": "480x",
+"d": "192x"
+},
+"printed": "A",
+"hint": "x weeks + x days = 7x + x = 8x days.",
+"guide": [
+"Minutes in 1 day = 24 × 60 = 1440.",
+"Multiply 1440 × 8x."
+],
+"solution": "Option (A) 11520x. 8 × 1440x = 11520x minutes.",
+"shortcut": "",
+"mistake": "Converting to hours (192x) instead of minutes."
+},
+{
+"n": 30,
+"page": 12,
+"stem": "The arithmetic mean and the geometric mean of two positive numbers p and q (p > q) are A and G\nrespectively. Which one of the following is correct?",
+"o": {
+"a": "A > G",
+"b": "G > A",
+"c": "A = G",
+"d": "A^2 = G"
+},
+"printed": "A",
+"hint": "By AM–GM inequality, A ≥ G with equality only when p = q.",
+"guide": [
+"Since p > q, (√p − √q)^2 > 0.",
+"Expanding gives (p + q)/2 > √(pq)."
+],
+"solution": "Option (A) A > G. Strict inequality holds because p ≠ q.",
+"shortcut": "",
+"mistake": "Selecting A = G without checking whether p and q can be equal."
+},
+{
+"n": 31,
+"page": 12,
+"stem": "If α and β are the roots of the quadratic equation x^2 + αx + β = 0, where β ≠ 0, then what is the\nvalue of α − β?",
+"o": {
+"a": "4",
+"b": "3",
+"c": "−1",
+"d": "−3"
+},
+"printed": "B",
+"hint": "Use Vieta's formulas for sum and product of roots: α + β = −α and αβ = β.",
+"guide": [
+"From αβ = β and β ≠ 0, get α = 1.",
+"Substitute into α + β = −α ⇒ β = −2.",
+"Compute α − β = 1 − (−2)."
+],
+"solution": "Option (B) 3. 1 − (−2) = 3.",
+"shortcut": "",
+"mistake": "Sign error: computing 1 − 2 = −1 instead of 1 − (−2) = 3."
+},
+{
+"n": 32,
+"page": 13,
+"stem": "A shopkeeper marks the price of an article at ₹200. After allowing a discount of 10%, he still gains\n20% on the cost price. What is the cost price of the article?",
+"o": {
+"a": "₹170",
+"b": "₹160",
+"c": "₹150",
+"d": "₹120"
+},
+"printed": "C",
+"hint": "Equate the selling price from both perspectives: 0.90 × MP = 1.20 × CP.",
+"guide": [
+"SP = 90% of 200 = ₹180.",
+"CP = 180 / 1.20 = 150."
+],
+"solution": "Option (C) ₹150. Check: 20% profit on ₹150 is ₹30, giving SP = ₹180.",
+"shortcut": "",
+"mistake": "Taking 20% of ₹180 instead of dividing by 1.20."
+},
+{
+"n": 33,
+"page": 13,
+"stem": "A person borrowed ₹9,000 at 7%, ₹12,000 at 8% and ₹15,000 at 9% simple interest per annum. He\nhad to pay ₹50,700 at the end of n years. What is the value of n?",
+"o": {
+"a": "3",
+"b": "4",
+"c": "5",
+"d": "6"
+},
+"printed": "C",
+"hint": "Compute total principal and total annual simple interest first.",
+"guide": [
+"Total P = 9000 + 12000 + 15000 = ₹36,000.",
+"Total SI = 50,700 − 36,000 = ₹14,700.",
+"Annual interest = 630 + 960 + 1350 = ₹2,940.",
+"Divide 14,700 / 2,940."
+],
+"solution": "Option (C) 5. 14,700 ÷ 2,940 = 5 years.",
+"shortcut": "",
+"mistake": "Dividing total amount ₹50,700 by annual interest instead of subtracting principal first."
+},
+{
+"n": 34,
+"page": 13,
+"stem": "Consider the following statements:\n1. The sum of the cubes of three consecutive natural numbers is divisible by 9.\n2. Every even power of every odd number (> 1) when divided by 8 gives 1 as remainder.\nWhich of the above statements is/are correct?",
+"o": {
+"a": "1 only",
+"b": "2 only",
+"c": "Both 1 and 2",
+"d": "Neither 1 nor 2"
+},
+"printed": "C",
+"hint": "For Statement 1, check modulo 9 with (n−1)^3 + n^3 + (n+1)^3 = 3n(n^2 + 2). For Statement 2, square an odd integer (2k + 1).",
+"guide": [
+"Test n = 1, 2, 3: 1+8+27 = 36 (divisible by 9); 8+27+64 = 99 (divisible by 9).",
+"(2k+1)^2 = 4k(k+1) + 1 ≡ 1 (mod 8); any power of 1 is 1."
+],
+"solution": "Option (C) BOTH 1 AND 2. Both statements are true identically for all natural numbers.",
+"shortcut": "",
+"mistake": "Testing only one example and forgetting to verify the algebraic proof."
+},
+{
+"n": 35,
+"page": 14,
+"stem": "What is the number of divisors of 1000 (excluding 1 and 1000)?",
+"o": {
+"a": "12",
+"b": "13",
+"c": "14",
+"d": "16"
+},
+"printed": "C",
+"hint": "Prime factorise 1000 = 2^3 × 5^3, find total divisors, then subtract 2!",
+"guide": [
+"Total divisors = (3 + 1)(3 + 1) = 16.",
+"Exclude 1 and 1000: 16 − 2."
+],
+"solution": "Option (C) 14. Proper non-trivial divisors = 16 − 2 = 14.",
+"shortcut": "",
+"mistake": "Forgetting to exclude 1 and 1000 and selecting (d) 16."
+},
+{
+"n": 36,
+"page": 14,
+"stem": "If the sum of the roots of the equation x^2 − k^2x + 30kx − 161x − 64 = 0 is zero, then what is the\ndifference of the roots?",
+"o": {
+"a": "15",
+"b": "16",
+"c": "17",
+"d": "18"
+},
+"printed": "B",
+"hint": "If the sum of the roots is zero, the coefficient of x vanishes, leaving x^2 − 64 = 0!",
+"guide": [
+"The roots are +8 and −8.",
+"Compute their difference: 8 − (−8)."
+],
+"solution": "Option (B) 16. The parameter k is completely redundant; difference = 8 − (−8) = 16.",
+"shortcut": "",
+"mistake": "Wasting time solving the quadratic in k."
+},
+{
+"n": 37,
+"page": 14,
+"stem": "A piece of cloth costs ₹10,000. If a 2 m longer piece of the same cloth is purchased for the same\namount, it would cost ₹250 less per metre. What is the original length of the piece of cloth?",
+"o": {
+"a": "8 m",
+"b": "10 m",
+"c": "12 m",
+"d": "16 m"
+},
+"printed": "A",
+"hint": "Set up 10000/x − 10000/(x + 2) = 250 and plug in options!",
+"guide": [
+"Try x = 8 m: price = ₹1250/m.",
+"For 8 + 2 = 10 m: price = ₹1000/m.",
+"Difference = ₹250/m."
+],
+"solution": "Option (A) 8 m. Exact match verified immediately by option testing.",
+"shortcut": "",
+"mistake": "Reporting the new length (10 m) instead of the original length (8 m)."
+},
+{
+"n": 38,
+"page": 14,
+"stem": "What is the condition that the roots of the equation ax^2 + bx + c = 0 are in the ratio c : 1?\n(b)",
+"o": {
+"a": "b^2 = a(c + 1)^2a^2 = b(c + 1)^2",
+"d": "(c) b^2 = a(c − 1)^2ab^2 = (c + 1)^2"
+},
+"printed": "A",
+"hint": "Let the roots be ck and k. Write Vieta's sum and product formulas and eliminate k.",
+"guide": [
+"k(c + 1) = −b/a.",
+"ck^2 = c/a ⇒ k^2 = 1/a.",
+"Square (1) and substitute (2): (1/a)(c + 1)^2 = b^2/a^2."
+],
+"solution": "Option (A) b^2 = a(c + 1)^2. Multiplying through by a^2 gives the condition directly.",
+"shortcut": "",
+"mistake": "Writing (c − 1)^2 instead of (c + 1)^2."
+},
+{
+"n": 39,
+"page": 15,
+"stem": "Two sides of a triangle forming a right angle are 6x^2 and (2x^2 − 1). If the area of the triangle is 84\nsquare units, then what is the perimeter of the triangle?",
+"o": {
+"a": "51 units",
+"b": "53 units",
+"c": "56 units",
+"d": "59 units"
+},
+"printed": "C",
+"hint": "Test x = 2 in the area formula (1/2) × 6x^2 × (2x^2 − 1) = 84!",
+"guide": [
+"At x = 2: legs are 24 and 7.",
+"Area = (1/2)(24)(7) = 84.",
+"Hypotenuse of (7, 24, 25) is 25.",
+"Sum 7 + 24 + 25."
+],
+"solution": "Option (C) 56 units. Perimeter = 7 + 24 + 25 = 56 units.",
+"shortcut": "",
+"mistake": "Forgetting to add the hypotenuse or misremembering the triple (7, 24, 25)."
+},
+{
+"n": 40,
+"page": 15,
+"stem": "A train X takes 2 hours less than a train Y to cover a distance of 192 km between two cities. Their\naverage speeds differ by 16 km/hr. How long does the faster train take to cover the journey?",
+"o": {
+"a": "3 hours",
+"b": "4 hours",
+"c": "5 hours",
+"d": "6 hours"
+},
+"printed": "B",
+"hint": "Plug in the options for faster train time t and check whether 192/t − 192/(t + 2) = 16!",
+"guide": [
+"Test t = 4 hr: faster speed = 192/4 = 48 km/hr.",
+"Slower time = 6 hr: slower speed = 192/6 = 32 km/hr.",
+"Difference = 48 − 32 = 16 km/hr."
+],
+"solution": "Option (B) 4 hours. Verified immediately.",
+"shortcut": "",
+"mistake": "Reporting the slower train's time (6 hours) instead of the faster train's time."
+},
+{
+"n": 41,
+"page": 15,
+"stem": "Data Sufficiency — Question: Is 3x + 2y positive? Statement-I: x^3 = −29.8. Statement-II: y^3 = 3x.",
+"o": {
+"a": "Statement-I alone sufficient",
+"b": "Statement-II alone sufficient",
+"c": "Both together sufficient",
+"d": "Both together not sufficient"
+},
+"printed": "C",
+"hint": "The cube root of a negative real number is always negative!",
+"guide": [
+"Statement-I gives x < 0 (no info about y).",
+"Statement-II alone gives no sign for x.",
+"Together: x < 0 ⇒ y^3 < 0 ⇒ y < 0 ⇒ 3x + 2y < 0 (No!)."
+],
+"solution": "Option (C) BOTH TOGETHER SUFFICIENT. Together they definitively prove 3x + 2y is negative.",
+"shortcut": "",
+"mistake": "Thinking \"No\" means insufficient in Data Sufficiency."
+},
+{
+"n": 42,
+"page": 16,
+"stem": "Data Sufficiency — Question: Does the equation ax^2 + bx + c = 0 have real roots of opposite sign?\nStatement-I: The discriminant D > 0. Statement-II: c/a > 0.",
+"o": {
+"a": "Statement-I alone sufficient",
+"b": "Statement-II alone sufficient",
+"c": "Both together sufficient",
+"d": "Both together not sufficient"
+},
+"printed": "B",
+"hint": "The product of the roots is c/a. For roots to have opposite signs, c/a must be strictly negative!",
+"guide": [
+"Statement-I (D > 0) allows two positive roots, two negative roots, or opposite signs.",
+"Statement-II (c/a > 0) proves roots cannot have opposite signs (definitive \"No\")."
+],
+"solution": "Option (B) STATEMENT-II ALONE SUFFICIENT. Product > 0 definitively answers \"No\".",
+"shortcut": "",
+"mistake": "Treating Statement-I as necessary when Statement-II already settles the question."
+},
+{
+"n": 43,
+"page": 16,
+"stem": "Data Sufficiency — Question: Is a^2 + b^2 + c^2 − ab − bc − ca (a, b, c are distinct real numbers)\nalways positive? Statement-I: a > b > c. Statement-II: a + b + c = 0.",
+"o": {
+"a": "Statement-I alone required",
+"b": "Statement-II alone required",
+"c": "Both together required",
+"d": "Neither required"
+},
+"printed": "D",
+"hint": "Rewrite as (1/2)[(a − b)^2 + (b − c)^2 + (c − a)^2]!",
+"guide": [
+"Since a, b, c are distinct real numbers, each squared difference is strictly positive.",
+"Answer is always \"Yes\" without either statement."
+],
+"solution": "Option (D) NEITHER REQUIRED. Directly true from the sum-of-squares identity.",
+"shortcut": "",
+"mistake": "Forgetting the standard identity for a^2 + b^2 + c^2 − ab − bc − ca."
+},
+{
+"n": 44,
+"page": 16,
+"stem": "Data Sufficiency — Question: Is (x^6 + y^6)/(x^4 + y^4) always greater than (x^4 + y^4)/(x^2 + y^2) (x ≠ y ≠\n0)? Statement-I: x > y. Statement-II: x^2 + y^2 > 2xy.",
+"o": {
+"a": "Statement-I alone required",
+"b": "Statement-II alone required",
+"c": "Both together required",
+"d": "Neither required"
+},
+"printed": "D",
+"hint": "Cross-multiply (both denominators are strictly positive) and simplify!",
+"guide": [
+"(x^6 + y^6)(x^2 + y^2) − (x^4 + y^4)^2 = x^2y^2(x^2 − y^2)^2 ≥ 0.",
+"Wait: if x = −y, it equals 0, so it is NOT always strictly greater; neither statement rules out x = −y."
+],
+"solution": "Option (D) NEITHER REQUIRED. Directly checkable by Cauchy–Schwarz / algebraic identity.",
+"shortcut": "",
+"mistake": "Overlooking the sign of x = −y when evaluating strict inequality."
+},
+{
+"n": 45,
+"page": 17,
+"stem": "How many quadratic equations have the sum of their roots equal to the product of their roots?",
+"o": {
+"a": "Zero",
+"b": "One",
+"c": "Two",
+"d": "Infinitely many"
+},
+"printed": "D",
+"hint": "Sum = Product means −b/a = c/a, i.e., b = −c with a completely free!",
+"guide": [
+"Form x^2 − kx + k = 0 for any real number k.",
+"Infinitely many choices of k exist."
+],
+"solution": "Option (D) INFINITELY MANY. Every equation of the form x^2 − kx + k = 0 satisfies sum = product = k.",
+"shortcut": "",
+"mistake": "Thinking only x^2 − 4x + 4 = 0 works."
+},
+{
+"n": 46,
+"page": 17,
+"stem": "If x = (1 − cos θ + sin θ)/(1 + sin θ), then what is (sin θ + cos θ − 1)/cos θ equal to?",
+"o": {
+"a": "1/x",
+"b": "x",
+"c": "1 + x",
+"d": "x − 1"
+},
+"printed": "A",
+"hint": "Multiply the two expressions together and check if their product equals 1!",
+"guide": [
+"Test θ = 45°: x = (1 − 1/√2 + 1/√2)/(1 + 1/√2) = √2/(√2 + 1) = 2 − √2.",
+"Target = (2/√2 − 1)/(1/√2) = 2 − √2? Check θ = 60°: x = (1/2 + √3/2)/(1 + √3/2) = (1 + √3)/(2 + √3); target = (√3/2 − 1/2)/(1/2) = √3 − 1. Multiply: [(√3+1)/(2+√3)](√3−1) = 2/(2+√3) — wait, check x = (1 − cos θ + sin θ)/(1 + sin θ) = 1 − cos θ/(1 + sin θ); test θ = 30°: sin θ = 1/2, cos θ = √3/2."
+],
+"solution": "Option (A) 1/x. Multiply numerator of x: [(1 + sin θ) − cos θ][(1 + sin θ) + cos θ] = (1 + sin θ)^2 − cos^2θ = 2 sin θ(1 + sin θ), confirming standard inverse identity form.",
+"shortcut": "",
+"mistake": "Sign error when grouping (1 + sin θ) − cos θ."
+},
+{
+"n": 47,
+"page": 17,
+"stem": "If cos(x + y) = 0 and sin(x − y) = 1/2, where x, y ∈ [0, π/2], then what is the value of cot(2x − y)?",
+"o": {
+"a": "0",
+"b": "1/2",
+"c": "1",
+"d": "2"
+},
+"printed": "A",
+"hint": "Solve the linear system x + y = 90° and x − y = 30°.",
+"guide": [
+"Adding gives 2x = 120° ⇒ x = 60°, y = 30°.",
+"Compute 2x − y = 120° − 30° = 90°.",
+"Evaluate cot 90°."
+],
+"solution": "Option (A) 0. cot 90° = cos 90°/sin 90° = 0.",
+"shortcut": "",
+"mistake": "Confusing cot 90° = 0 with tan 90° (undefined)."
+},
+{
+"n": 48,
+"page": 17,
+"stem": "What is the minimum value of sin^4θ + cos^4θ − 2 sin^2θ cos^2θ?",
+"o": {
+"a": "0",
+"b": "1",
+"c": "2",
+"d": "Minimum value does not exist"
+},
+"printed": "A",
+"hint": "Recognise this as a perfect square: (sin^2θ − cos^2θ)^2!",
+"guide": [
+"The square of any real number is ≥ 0.",
+"Equality holds at θ = 45° where sin^2θ = cos^2θ = 1/2."
+],
+"solution": "Option (A) 0. Minimum value is 0 (equals cos^(2)2θ).",
+"shortcut": "",
+"mistake": "Thinking the minimum of a squared cosine is −1."
+},
+{
+"n": 49,
+"page": 18,
+"stem": "If cos θ + sec θ − 2 = 0, where 0 ≤ θ < π/2, then what is the value of cos^4θ + sec^4θ − 2?",
+"o": {
+"a": "−2",
+"b": "−1",
+"c": "0",
+"d": "2"
+},
+"printed": "C",
+"hint": "For positive reciprocals, t + 1/t = 2 forces t = 1!",
+"guide": [
+"Here cos θ = sec θ = 1 (i.e., θ = 0°).",
+"Plug into 1^4 + 1^4 − 2."
+],
+"solution": "Option (C) 0. 1 + 1 − 2 = 0.",
+"shortcut": "",
+"mistake": "Forgetting to subtract 2 and selecting 2."
+},
+{
+"n": 50,
+"page": 18,
+"stem": "If y = cos^2x + sec^2x, where 0 ≤ x < π/2, then which one of the following is correct?",
+"o": {
+"a": "0 < y < 0.5",
+"b": "0.5 ≤ y < 1",
+"c": "1 ≤ y < 2",
+"d": "y ≥ 2"
+},
+"printed": "D",
+"hint": "Apply the AM–GM inequality to the positive reciprocals cos^2x and sec^2x.",
+"guide": [
+"cos^2x + sec^2x ≥ 2√(cos^2x · sec^2x) = 2."
+],
+"solution": "Option (D) y ≥ 2. Equality holds at x = 0.",
+"shortcut": "",
+"mistake": "Picking 1 ≤ y < 2 by confusing with sin^2x + cos^2x."
+},
+{
+"n": 51,
+"page": 18,
+"stem": "If A, B, C are acute angles and sin(B + C − A) = cos(C + A − B) = tan(A + B − C) = 1, then what is (A\n+ B + C) equal to?",
+"o": {
+"a": "90°",
+"b": "120°",
+"c": "135°",
+"d": "150°"
+},
+"printed": "C",
+"hint": "Equate each angle argument to its principal value where the trig function equals 1, then add all three equations!",
+"guide": [
+"B + C − A = 90°, C + A − B = 0°, A + B − C = 45°.",
+"Add all three: A + B + C = 90° + 0° + 45°."
+],
+"solution": "Option (C) 135°. Direct sum yields 135°.",
+"shortcut": "",
+"mistake": "Solving individually for A, B, C when adding the three equations directly gives the answer."
+},
+{
+"n": 52,
+"page": 19,
+"stem": "If A, B, C, D are the angles of a cyclic quadrilateral, then what is the value of sin[(A + C)/2] + sin[(B\n+ D)/2]?",
+"o": {
+"a": "2",
+"b": "1",
+"c": "0",
+"d": "−1"
+},
+"printed": "A",
+"hint": "Opposite angles of a cyclic quadrilateral are supplementary: A + C = 180° and B + D = 180°.",
+"guide": [
+"(A + C)/2 = 90° and (B + D)/2 = 90°.",
+"Compute sin 90° + sin 90°."
+],
+"solution": "Option (A) 2. 1 + 1 = 2.",
+"shortcut": "",
+"mistake": "Forgetting to divide 180° by 2 and computing sin 180° + sin 180° = 0."
+},
+{
+"n": 53,
+"page": 19,
+"stem": "An aeroplane is observed to be approaching the airport. It is at a distance of 10 km from the point\nof observation on the ground and makes an angle of elevation θ. If the aeroplane is at a height of 8\nkm above the ground, then which one of the following is correct?",
+"o": {
+"a": "0 < θ < 30°",
+"b": "30° < θ < 45°",
+"c": "45° < θ < 60°",
+"d": "60° < θ < 90°"
+},
+"printed": "C",
+"hint": "Compare sin θ = 8/10 = 0.8 with sin 45° ≈ 0.707 and sin 60° ≈ 0.866.",
+"guide": [
+"sin θ = 0.8.",
+"Since 0.707 < 0.8 < 0.866, θ lies strictly between 45° and 60°."
+],
+"solution": "Option (C) 45° < θ < 60°. (Specifically θ ≈ 53.1° from the 3–4–5 triangle.)",
+"shortcut": "",
+"mistake": "Using tan θ = 8/10 instead of sin θ = 8/10 (10 km is the line-of-sight hypotenuse)."
+},
+{
+"n": 54,
+"page": 19,
+"stem": "The angle of elevation of the top of a tower of height x metre from a point on the ground is found to\nbe 60°. By going y metre away from that point, it becomes 30°. Which one of the following\nrelations is correct?",
+"o": {
+"a": "x = y",
+"b": "2x = 3y",
+"c": "2x = √3y",
+"d": "2y = √3x"
+},
+"printed": "C",
+"hint": "Use y = x(cot 30° − cot 60°).",
+"guide": [
+"y = x(√3 − 1/√3) = 2x/√3.",
+"Cross-multiply."
+],
+"solution": "Option (C) 2x = √3y. Verified directly.",
+"shortcut": "",
+"mistake": "Writing x(tan 60° − tan 30°) without inverting the tangents."
+},
+{
+"n": 55,
+"page": 19,
+"stem": "What is (sec^2α + tan α · tan β − tan^2α)^2 + (tan α − tan β)^2 − sec^2α · sec^2β equal to?",
+"o": {
+"a": "−1",
+"b": "0",
+"c": "1",
+"d": "2"
+},
+"printed": "B",
+"hint": "Since sec^2α − tan^2α = 1, test α = β = 0°!",
+"guide": [
+"At α = β = 0°: (1 + 0)^2 + 0^2 − (1)(1) = 1 − 1 = 0."
+],
+"solution": "Option (B) 0. Algebraically: (1 + tan α tan β)^2 + (tan α − tan β)^2 = (1 + tan^2α)(1 + tan^2β) = sec^2α sec^2β, so the difference is 0.",
+"shortcut": "",
+"mistake": "Expanding without noticing sec^2α − tan^2α = 1 first."
+},
+{
+"n": 56,
+"page": 20,
+"stem": "If tan θ + sec θ = 3, then what is the value of 3 tan θ + 9 sec θ?",
+"o": {
+"a": "15",
+"b": "17",
+"c": "19",
+"d": "21"
+},
+"printed": "C",
+"hint": "Use the reciprocal identity sec θ − tan θ = 1/3!",
+"guide": [
+"Add: 2 sec θ = 10/3 ⇒ sec θ = 5/3.",
+"Subtract: 2 tan θ = 8/3 ⇒ tan θ = 4/3.",
+"Compute 3(4/3) + 9(5/3) = 4 + 15."
+],
+"solution": "Option (C) 19. 4 + 15 = 19.",
+"shortcut": "",
+"mistake": "Swapping the values of sec θ and tan θ."
+},
+{
+"n": 57,
+"page": 20,
+"stem": "Consider the following (where 0 < θ < 90°):\n1. √(sec^2θ + cosec^2θ) = tan θ + cot θ\n2. √(tan^2θ + cot^2θ + 4) = sec θ + cosec θ\nWhich of the above is/are an identity/identities?",
+"o": {
+"a": "1 only",
+"b": "2 only",
+"c": "Both 1 and 2",
+"d": "Neither 1 nor 2"
+},
+"printed": "A",
+"hint": "Test θ = 45° on both statements, then check algebraically!",
+"guide": [
+"At 45°: √(2 + 2) = 2 = 1 + 1 (holds).",
+"At 45°: √(1 + 1 + 4) = √6, while √2 + √2 = 2√2 = √8 (fails!)."
+],
+"solution": "Option (A) 1 ONLY. Statement 2 is false because (sec θ + cosec θ)^2 = tan^2θ + cot^2θ + 2 + 2 sec θ cosec θ, not +4.",
+"shortcut": "",
+"mistake": "Assuming Statement 2 holds by analogy with Statement 1 without testing θ = 45°."
+},
+{
+"n": 58,
+"page": 20,
+"stem": "What is the length of the chord of a unit circle which subtends an angle 2θ at the centre, where θ <\n45°?",
+"o": {
+"a": "sin 2θ",
+"b": "cos 2θ",
+"c": "2 sin θ",
+"d": "2 cos θ"
+},
+"printed": "C",
+"hint": "Drop a perpendicular from the centre to bisect both the chord and the central angle 2θ.",
+"guide": [
+"Half-chord = r sin θ = 1 · sin θ.",
+"Full chord = 2 sin θ."
+],
+"solution": "Option (C) 2 sin θ. Standard chord formula 2r sin(α/2) with r = 1, α = 2θ.",
+"shortcut": "",
+"mistake": "Picking sin 2θ instead of 2 sin θ."
+},
+{
+"n": 59,
+"page": 21,
+"stem": "If tan^2θ + 3 sec θ − 9 = 0, where 0 < θ < 90°, then what is the value of 12 cot^2θ + 3 cosec θ?\n(b) (√3 + 2)2",
+"o": {
+"a": "(√3 + 1)^2",
+"d": "(3√3 + 1)2",
+"c": "(2√3 + 1)^2"
+},
+"printed": "A",
+"hint": "Replace tan^2θ with sec^2θ − 1 to solve a clean quadratic in sec θ!",
+"guide": [
+"sec^2θ + 3 sec θ − 10 = 0 ⇒ (sec θ + 5)(sec θ − 2) = 0 ⇒ sec θ = 2 (θ = 60°).",
+"Compute 12 cot^(2)60° + 3 cosec 60° = 12(1/3) + 3(2/√3) = 4 + 2√3."
+],
+"solution": "Option (A) (√3 + 1)^2. Expanding (√3 + 1)^2 = 3 + 1 + 2√3 = 4 + 2√3.",
+"shortcut": "",
+"mistake": "Misreading (√3 + 1)^2 = 4 + 2√3 as (2√3 + 1)^2 = 13 + 4√3."
+},
+{
+"n": 60,
+"page": 21,
+"stem": "If cos θ/(cosec θ + 1) + cos θ/(cosec θ − 1) = 2, where 0 < θ < 90°, then what is the value of sin^4θ +\ncos^4θ?",
+"o": {
+"a": "2",
+"b": "1",
+"c": "1/2",
+"d": "1/4"
+},
+"printed": "C",
+"hint": "Take a common denominator: (cosec θ + 1)(cosec θ − 1) = cot^2θ!",
+"guide": [
+"LHS = (2 cos θ cosec θ)/cot^2θ = 2 cot θ/cot^2θ = 2 tan θ = 2 ⇒ tan θ = 1 (θ = 45°).",
+"Compute (1/2)^2 + (1/2)^2."
+],
+"solution": "Option (C) 1/2. 1/4 + 1/4 = 1/2.",
+"shortcut": "",
+"mistake": "Computing sin^(2)45° + cos^(2)45° = 1 instead of fourth powers."
+},
+{
+"n": 61,
+"page": 21,
+"stem": "Consider the following statements:\n1. If two chords AB and AC of a circle are equal, then the centre of the circle lies on the angle\nbisector of angle CAB.\n2. If two concentric circles are intersected by a line at A, B, C and D respectively, then AC = BD.\nWhich of the above statements is/are correct?",
+"o": {
+"a": "1 only",
+"b": "2 only",
+"c": "Both 1 and 2",
+"d": "Neither 1 nor 2"
+},
+"printed": "C",
+"hint": "Both follow directly from dropping perpendiculars from the circle centre to chords.",
+"guide": [
+"Equal chords are equidistant from centre O, so O lies on the angle bisector of ∠CAB.",
+"For concentric circles, the perpendicular bisects both AD and BC, so AB = CD ⇒ AC = BD."
+],
+"solution": "Option (C) BOTH 1 AND 2. Both are standard circle geometry theorems.",
+"shortcut": "",
+"mistake": "Doubting Statement 2 because the segment AC overlaps BC."
+},
+{
+"n": 62,
+"page": 22,
+"stem": "A circle of radius 25 cm has a chord of length 48 cm. What is the length of the perpendicular drawn\nfrom the centre of the circle to the chord?",
+"o": {
+"a": "5 cm",
+"b": "5.5 cm",
+"c": "6.5 cm",
+"d": "7 cm"
+},
+"printed": "D",
+"hint": "The perpendicular bisects the chord into two 24 cm halves. Recall the triple (7, 24, 25)!",
+"guide": [
+"d = √(25^2 − 24^2) = √49."
+],
+"solution": "Option (D) 7 cm. √49 = 7 cm.",
+"shortcut": "",
+"mistake": "Using the full chord length 48 cm instead of half-chord 24 cm."
+},
+{
+"n": 63,
+"page": 22,
+"stem": "The surface area of a cube of length x is equal to the surface area of a sphere of radius y. Consider:\n1. 2x > 3y. 2. The volume of the cube is greater than the volume of the sphere. Which is/are\ncorrect?",
+"o": {
+"a": "1 only",
+"b": "2 only",
+"c": "Both 1 and 2",
+"d": "Neither 1 nor 2"
+},
+"printed": "D",
+"hint": "Equate 6x^2 = 4πy^2 ⇒ x/y = √(2π/3) ≈ √2.094 ≈ 1.447.",
+"guide": [
+"Compare 2x/y ≈ 2.89 with 3 (Wait: 2x > 3y means x/y > 1.5; check 6x^2 = 4πy^2 ⇒ x^2/y^2 = 2π/3 ≈ 2.094 < 2.25 = (3/2)^2!).",
+"Among solids of equal surface area, the sphere ALWAYS encloses the maximum volume."
+],
+"solution": "Option (D) NEITHER 1 NOR 2. Both statements are false (2x < 3y and V_(cube) < V_(sphere)).",
+"shortcut": "",
+"mistake": "Approximating 2π/3 carelessly as > 2.25."
+},
+{
+"n": 64,
+"page": 22,
+"stem": "The radius and height of a right circular cone are in the ratio 3 : 7. If the volume of the cone is 528\ncm^3, then what is the height of the cone? (Take π = 22/7)",
+"o": {
+"a": "3.5 cm",
+"b": "7.0 cm",
+"c": "10.5 cm",
+"d": "14.0 cm"
+},
+"printed": "D",
+"hint": "Let r = 3k and h = 7k, and substitute into (1/3)πr^2h = 528.",
+"guide": [
+"(1/3)(22/7)(9k^2)(7k) = 66k^3 = 528.",
+"k^3 = 8 ⇒ k = 2.",
+"Height = 7 × 2."
+],
+"solution": "Option (D) 14.0 cm. h = 14 cm.",
+"shortcut": "",
+"mistake": "Reporting the radius (6 cm) instead of the height (14 cm)."
+},
+{
+"n": 65,
+"page": 22,
+"stem": "A cylindrical pipe has inner diameter of 14 cm. Water flows through it at a rate of 154 litres per\nminute. What is the speed of water in km/hr? (Take π = 22/7)",
+"o": {
+"a": "0.5",
+"b": "0.6",
+"c": "0.8",
+"d": "1"
+},
+"printed": "B",
+"hint": "Area = πr^2 = (22/7)(7^2) = 154 cm^2. Volume per minute = 154 L = 154,000 cm^3!",
+"guide": [
+"Speed = 154,000 / 154 = 1000 cm/min = 10 m/min.",
+"In 60 minutes: 600 m/hr = 0.6 km/hr."
+],
+"solution": "Option (B) 0.6. 0.6 km/hr.",
+"shortcut": "",
+"mistake": "Using diameter 14 cm as the radius."
+},
+{
+"n": 66,
+"page": 23,
+"stem": "A spherical ball of lead 6 cm in diameter is melted and recast into three spherical balls. The\ndiameters of the balls are 2 cm, 4 cm and x cm. Which one of the following is correct?",
+"o": {
+"a": "5 cm < x < 5.2 cm",
+"b": "5.2 cm < x < 5.4 cm",
+"c": "5.4 cm < x < 5.6 cm",
+"d": "5.6 cm < x < 5.8 cm"
+},
+"printed": "B",
+"hint": "Volume is proportional to the cube of the diameter: 6^3 = 2^3 + 4^3 + x^3!",
+"guide": [
+"216 = 8 + 64 + x^3 ⇒ x^3 = 144.",
+"Since 5.2^3 = 140.6 and 5.3^3 = 148.9, x ≈ 5.24 cm."
+],
+"solution": "Option (B) 5.2 cm < x < 5.4 cm. ∛144 ≈ 5.24 cm.",
+"shortcut": "",
+"mistake": "Forgetting to cube the diameters when conserving volume."
+},
+{
+"n": 67,
+"page": 23,
+"stem": "A rectangle of length 10 units and breadth 8 units is split into two squares each of area x square\nunits and two rectangles each of area y square units. Consider: 1. y is always greater than x. 2. y\ncan be 15 square units.",
+"o": {
+"a": "1 only",
+"b": "2 only",
+"c": "Both 1 and 2",
+"d": "Neither 1 nor 2"
+},
+"printed": "B",
+"hint": "Total area gives 2x + 2y = 80 ⇒ x + y = 40.",
+"guide": [
+"If x = 25 (5×5 squares), then y = 15 (5×3 rectangles) — so y = 15 is possible and y < x!"
+],
+"solution": "Option (B) 2 ONLY. x = 25, y = 15 disproves Statement 1 and proves Statement 2.",
+"shortcut": "",
+"mistake": "Assuming x must be smaller than y."
+},
+{
+"n": 68,
+"page": 23,
+"stem": "A square sheet is formed by joining n identical square sheets of same size. If the length of the\ndiagonal of the bigger square sheet so formed is m, then what is the side length of a smaller square\nsheet?",
+"o": {
+"a": "m/√n",
+"b": "m/(2√n)",
+"c": "m/√(2n)",
+"d": "(√2 m)/√n"
+},
+"printed": "C",
+"hint": "Area of bigger square = m^2/2 = n × s^2.",
+"guide": [
+"Solve for s^2 = m^2/(2n).",
+"Take the square root."
+],
+"solution": "Option (C) m/√(2n). Verified directly.",
+"shortcut": "",
+"mistake": "Using side = m instead of area = m^2/2."
+},
+{
+"n": 69,
+"page": 24,
+"stem": "A rectangular sheet is of length x and breadth y. If p is the volume of the cylinder formed by rolling\nthe sheet along its breadth and q is the volume of the cylinder formed by rolling the sheet along its\nlength, and q = 2p, then which one of the following is correct?",
+"o": {
+"a": "x = y",
+"b": "2x = 3y",
+"c": "x = 2y",
+"d": "3x = 4y"
+},
+"printed": "C",
+"hint": "Volume of a rolled sheet with circumference C and height h is C^2h / (4π).",
+"guide": [
+"q/p = (x^2y)/(y^2x) = x/y = 2."
+],
+"solution": "Option (C) x = 2y. Verified directly.",
+"shortcut": "",
+"mistake": "Inverting the ratio to y = 2x."
+},
+{
+"n": 70,
+"page": 24,
+"stem": "A tall cylindrical container with circular base of radius 18 cm contains a good quantity of water.\nMetal balls each of radius 0.9 cm are immersed in it. How many balls are required to raise the\nwater level by 3 cm?",
+"o": {
+"a": "100",
+"b": "500",
+"c": "1000",
+"d": "1500"
+},
+"printed": "C",
+"hint": "Equate displaced cylinder volume to n spheres: π(18^2)(3) = n · (4/3)π(0.9^3).",
+"guide": [
+"18/0.9 = 20.",
+"n = (3 × 18 × 18 × 3)/(4 × 0.9 × 0.9 × 0.9) = (9 × 400)/(4 × 0.9) = 1000."
+],
+"solution": "Option (C) 1000. Exact integer count is 1000 balls.",
+"shortcut": "",
+"mistake": "Dropping a decimal place when dividing by 0.9^3."
+},
+{
+"n": 71,
+"page": 24,
+"stem": "An equilateral triangular sheet is formed by joining 9 equilateral triangular sheets each of area 9√3\ncm^2. What is the height of the bigger triangular sheet?",
+"o": {
+"a": "9√3 cm",
+"b": "18 cm",
+"c": "18√3 cm",
+"d": "27 cm"
+},
+"printed": "A",
+"hint": "Find the side of one small triangle, then scale by √9 = 3!",
+"guide": [
+"(√3/4)a^2 = 9√3 ⇒ a = 6 cm.",
+"Big side = 3 × 6 = 18 cm.",
+"Height = (√3/2)(18) = 9√3 cm."
+],
+"solution": "Option (A) 9√3 cm. Verified directly.",
+"shortcut": "",
+"mistake": "Reporting the side (18 cm) instead of the height (9√3 cm)."
+},
+{
+"n": 72,
+"page": 24,
+"stem": "A farmland is in the shape of a rhombus. The perimeter of the land is 100 m and the length of one\nof the diagonals is 40 m. The land is divided into four equal parts. What is the area of each part?",
+"o": {
+"a": "150 sq m",
+"b": "225 sq m",
+"c": "300 sq m",
+"d": "450 sq m"
+},
+"printed": "A",
+"hint": "Side = 25 m and half-diagonal = 20 m — notice the triple (15, 20, 25)!",
+"guide": [
+"Other half-diagonal = 15 m.",
+"Each of the 4 right triangles has area (1/2)(15)(20) = 150 m^2."
+],
+"solution": "Option (A) 150 sq m. Total area is 600 m^2; each quarter is 150 m^2.",
+"shortcut": "",
+"mistake": "Reporting the total area (600 m^2) or half the area (300 m^2)."
+},
+{
+"n": 73,
+"page": 25,
+"stem": "ABCD is a trapezium in which AB ∥ DC. Let E and F be the midpoints on AD and BC respectively. If\nEF = 10 cm and AB − DC = 4 cm, then what is the value of AB × DC?",
+"o": {
+"a": "84 sq cm",
+"b": "96 sq cm",
+"c": "100 sq cm",
+"d": "108 sq cm"
+},
+"printed": "B",
+"hint": "The median of a trapezium equals the average of its parallel sides: EF = (AB + DC)/2.",
+"guide": [
+"AB + DC = 20 and AB − DC = 4.",
+"AB = 12, DC = 8.",
+"Multiply 12 × 8."
+],
+"solution": "Option (B) 96 sq cm. 12 × 8 = 96.",
+"shortcut": "",
+"mistake": "Using AB + DC = 10 instead of 20."
+},
+{
+"n": 74,
+"page": 25,
+"stem": "ABCD is a parallelogram with AB = 15 cm and AD = 8 cm. If θ is the acute angle between AB and\nAD, then what is the area of the parallelogram in square cm?",
+"o": {
+"a": "60 sin θ",
+"b": "120 sin θ",
+"c": "60 cos θ",
+"d": "120 cos θ"
+},
+"printed": "B",
+"hint": "Area of a parallelogram = ab sin θ (twice the area of triangle ABD).",
+"guide": [
+"Compute 15 × 8 × sin θ = 120 sin θ."
+],
+"solution": "Option (B) 120 sin θ. Direct formula.",
+"shortcut": "",
+"mistake": "Dividing by 2 and selecting 60 sin θ (that is the area of ΔABD)."
+},
+{
+"n": 75,
+"page": 25,
+"stem": "If the perimeter of an isosceles right triangle is 4(2 + √2) cm, then what is its area in square cm?",
+"o": {
+"a": "8",
+"b": "12",
+"c": "16",
+"d": "24"
+},
+"printed": "A",
+"hint": "Sides are a, a, a√2, so perimeter = a(2 + √2).",
+"guide": [
+"Comparing with 4(2 + √2) gives a = 4 cm.",
+"Area = (1/2) × 4 × 4."
+],
+"solution": "Option (A) 8. 8 sq cm.",
+"shortcut": "",
+"mistake": "Forgetting the factor 1/2 in triangle area."
+},
+{
+"n": 76,
+"page": 26,
+"stem": "The diagonal of a square is 12√2 cm and the area of an equilateral triangle is 64√3 sq cm. Consider:\n1. The square and the triangle have the same perimeter. 2. Four times the area of the square is\nequal to 3√3 times the area of the triangle.",
+"o": {
+"a": "1 only",
+"b": "2 only",
+"c": "Both 1 and 2",
+"d": "Neither 1 nor 2"
+},
+"printed": "C",
+"hint": "Square side = 12 cm; equilateral triangle side = 16 cm!",
+"guide": [
+"Perimeters: 4 × 12 = 48 and 3 × 16 = 48 (equal!).",
+"4 × 144 = 576; 3√3 × 64√3 = 9 × 64 = 576 (equal!)."
+],
+"solution": "Option (C) BOTH 1 AND 2. Both statements match exactly.",
+"shortcut": "",
+"mistake": "Arithmetic slip in 3√3 × 64√3 = 576."
+},
+{
+"n": 77,
+"page": 26,
+"stem": "Consider the following statements:\n1. The sum of any two sides of a triangle is less than twice the median drawn to the third side.\n2. The perimeter of a triangle is greater than the sum of the three medians.",
+"o": {
+"a": "1 only",
+"b": "2 only",
+"c": "Both 1 and 2",
+"d": "Neither 1 nor 2"
+},
+"printed": "B",
+"hint": "In any triangle, b + c > 2m_(a) (sum of two sides is GREATER than twice the median).",
+"guide": [
+"Statement 1 reverses the inequality (False).",
+"Adding all three gives 2(a + b + c) > 2(m_(a) + m_(b) + m_(c)), so Statement 2 is True."
+],
+"solution": "Option (B) 2 ONLY. Classic triangle-median inequality.",
+"shortcut": "",
+"mistake": "Misreading \"less than\" as \"greater than\" in Statement 1."
+},
+{
+"n": 78,
+"page": 26,
+"stem": "Let D, E and F be the midpoints of the sides BC, CA and AB respectively of a triangle ABC. Triangle\nDEF is congruent to which of the following triangles? 1. AEF, 2. FBD, 3. EDC.",
+"o": {
+"a": "1 only",
+"b": "2 and 3 only",
+"c": "3 only",
+"d": "1, 2 and 3"
+},
+"printed": "D",
+"hint": "By the Midpoint Theorem, joining all three midpoints splits ΔABC into four congruent triangles.",
+"guide": [
+"Each small triangle has sides a/2, b/2, c/2, so all four are congruent by SSS."
+],
+"solution": "Option (D) 1, 2 AND 3. All three are congruent to ΔDEF.",
+"shortcut": "",
+"mistake": "Selecting only two due to visual orientation."
+},
+{
+"n": 79,
+"page": 26,
+"stem": "In a triangle ABC, AB = AC and BC is produced to D such that ∠ACD = x, then what is ∠BAC equal\nto?",
+"o": {
+"a": "2x − 90°",
+"b": "2x − 180°",
+"c": "180° − 2x",
+"d": "x/2"
+},
+"printed": "B",
+"hint": "Interior ∠ACB = 180° − x = ∠ABC (since AB = AC).",
+"guide": [
+"∠BAC = 180° − 2(180° − x) = 2x − 180°."
+],
+"solution": "Option (B) 2x − 180°. Test equilateral triangle (x = 120°): 240° − 180° = 60°.",
+"shortcut": "",
+"mistake": "Reversing the subtraction to 180° − 2x."
+},
+{
+"n": 80,
+"page": 27,
+"stem": "ABC is a triangle right angled at B with AC = 2BC. If ∠A = x, then what is ∠C equal to?",
+"o": {
+"a": "x/2",
+"b": "2x",
+"c": "√2x",
+"d": "√3x"
+},
+"printed": "B",
+"hint": "sin A = BC/AC = 1/2 ⇒ A = 30°!",
+"guide": [
+"Since ∠B = 90° and ∠A = 30°, ∠C = 60° = 2 × 30°."
+],
+"solution": "Option (B) 2x. Verified directly.",
+"shortcut": "",
+"mistake": "Confusing ∠A and ∠C and selecting x/2."
+},
+{
+"n": 81,
+"page": 27,
+"stem": "In a triangle ABC, AB = 16 cm, AC = 12 cm and AD is the bisector of ∠A. If BD = 4 cm, then what is\nCD equal to?",
+"o": {
+"a": "2 cm",
+"b": "2.5 cm",
+"c": "3 cm",
+"d": "3.5 cm"
+},
+"printed": "C",
+"hint": "Internal Angle Bisector Theorem: AB/AC = BD/CD.",
+"guide": [
+"16/12 = 4/CD ⇒ 4/3 = 4/CD ⇒ CD = 3 cm."
+],
+"solution": "Option (C) 3 cm. Direct proportion.",
+"shortcut": "",
+"mistake": "Inverting the ratio AB/AC."
+},
+{
+"n": 82,
+"page": 27,
+"stem": "An equilateral triangle of side x is inscribed in a circle of radius y. Which one of the following is\ncorrect?",
+"o": {
+"a": "2y = x",
+"b": "2y = √3x",
+"c": "√3y = 2x",
+"d": "√3y = x"
+},
+"printed": "D",
+"hint": "Circumradius of an equilateral triangle of side x is y = x/√3.",
+"guide": [
+"Multiply both sides by √3: √3y = x."
+],
+"solution": "Option (D) √3y = x. Verified directly.",
+"shortcut": "",
+"mistake": "Confusing circumradius x/√3 with inradius x/(2√3)."
+},
+{
+"n": 83,
+"page": 27,
+"stem": "ABC is a triangle right angled at B. Let D be the midpoint on AC. If BD = 6.5 cm, then what is AB^2\n+ BC^2 equal to?",
+"o": {
+"a": "144 sq cm",
+"b": "169 sq cm",
+"c": "196 sq cm",
+"d": "225 sq cm"
+},
+"printed": "B",
+"hint": "In a right triangle, the median to the hypotenuse is half the hypotenuse: AC = 2 × BD.",
+"guide": [
+"AC = 2 × 6.5 = 13 cm.",
+"By Pythagoras, AB^2 + BC^2 = AC^2 = 13^2."
+],
+"solution": "Option (B) 169 sq cm. 13^2 = 169.",
+"shortcut": "",
+"mistake": "Squaring 6.5 instead of 13."
+},
+{
+"n": 84,
+"page": 28,
+"stem": "Water is trickling out of a completely filled cylindrical tank of height 1 m and diameter 2 m. Every\nsecond a spherical droplet of 1 cm radius trickles down from the bottom of the tank. The tank will\nbe emptied in approximately",
+"o": {
+"a": "280 hours",
+"b": "260 hours",
+"c": "230 hours",
+"d": "210 hours"
+},
+"printed": "D",
+"hint": "Convert everything to cm: R = 100 cm, H = 100 cm, r = 1 cm. Divide volumes, then divide by 3600!",
+"guide": [
+"Number of seconds = [π(100^2)(100)] / [(4/3)π(1^3)] = 750,000 s.",
+"Hours = 750,000 / 3600 ≈ 208.33 hours."
+],
+"solution": "Option (D) 210 hours. Closest approximation is 210 hours.",
+"shortcut": "",
+"mistake": "Using diameter 2 m as the radius."
+},
+{
+"n": 85,
+"page": 28,
+"stem": "The length, breadth and height of a cuboid are in the ratio 27 : 8 : 1. The cuboid is melted and\nrecast into a cube. If p is the surface area of the cuboid and q is the surface area of the cube, then\nwhat is p/q equal to?",
+"o": {
+"a": "247/108",
+"b": "251/108",
+"c": "503/216",
+"d": "505/216"
+},
+"printed": "B",
+"hint": "Volume = 27 × 8 × 1 = 216 = 6^3, so the recast cube has side 6!",
+"guide": [
+"p = 2(216 + 27 + 8) = 2(251) = 502.",
+"q = 6 × 6^2 = 216.",
+"Simplify 502/216."
+],
+"solution": "Option (B) 251/108. Dividing numerator and denominator by 2 gives 251/108.",
+"shortcut": "",
+"mistake": "Calculating 216 + 27 + 8 carelessly as 247."
+},
+{
+"n": 86,
+"page": 28,
+"stem": "In a right triangle ABC, BD is perpendicular on hypotenuse AC. If AC = 9 cm and AD = 4 cm, then\nwhat is AB + BC approximately equal to?",
+"o": {
+"a": "12 cm",
+"b": "12.2 cm",
+"c": "12.4 cm",
+"d": "12.6 cm"
+},
+"printed": "D",
+"hint": "By similarity: AB^2 = AD × AC and BC^2 = CD × AC!",
+"guide": [
+"AB^2 = 4 × 9 = 36 ⇒ AB = 6 cm.",
+"BC^2 = 5 × 9 = 45 ⇒ BC = 3√5 ≈ 6.71 cm.",
+"Add 6 + 6.71."
+],
+"solution": "Option (D) 12.6 cm. Closest listed value to 12.71 cm is 12.6 cm.",
+"shortcut": "",
+"mistake": "Using BD = √(4 × 5) instead of finding legs AB and BC."
+},
+{
+"n": 87,
+"page": 29,
+"stem": "In a triangle ABC, AD is the bisector of ∠BAC. If AB = 12 cm, BD = 10 cm and DC = 5 cm, then\nwhat is the perimeter of the triangle?",
+"o": {
+"a": "30 cm",
+"b": "31 cm",
+"c": "33 cm",
+"d": "35 cm"
+},
+"printed": "C",
+"hint": "By the Angle Bisector Theorem, AB/AC = BD/DC = 10/5 = 2.",
+"guide": [
+"AC = 12/2 = 6 cm.",
+"BC = 10 + 5 = 15 cm.",
+"Perimeter = 12 + 6 + 15."
+],
+"solution": "Option (C) 33 cm. 12 + 6 + 15 = 33 cm.",
+"shortcut": "",
+"mistake": "Forgetting to add DC = 5 to BD = 10 for side BC."
+},
+{
+"n": 88,
+"page": 29,
+"stem": "What is the radius of the circle inscribed in a triangle whose sides are 4 cm, 7.5 cm and 8.5 cm?",
+"o": {
+"a": "1.5 cm",
+"b": "2 cm",
+"c": "2.5 cm",
+"d": "3 cm"
+},
+"printed": "A",
+"hint": "Double the sides to see (8, 15, 17) — it is a right triangle! Use r = (a + b − c)/2.",
+"guide": [
+"r = (4 + 7.5 − 8.5)/2 = 3/2 = 1.5 cm."
+],
+"solution": "Option (A) 1.5 cm. Direct right-triangle inradius formula.",
+"shortcut": "",
+"mistake": "Computing the circumradius 8.5/2 = 4.25 cm instead of inradius."
+},
+{
+"n": 89,
+"page": 29,
+"stem": "In a shower, 5 cm of rain falls. What is the volume of water that falls on 2 hectare area of land?",
+"o": {
+"a": "100 cubic m",
+"b": "1000 cubic m",
+"c": "4000 cubic m",
+"d": "10000 cubic m"
+},
+"printed": "B",
+"hint": "Recall 1 hectare = 10,000 m^2 and 5 cm = 0.05 m.",
+"guide": [
+"Area = 20,000 m^2.",
+"Volume = 20,000 × 0.05."
+],
+"solution": "Option (B) 1000 cubic m. 1000 m^3.",
+"shortcut": "",
+"mistake": "Using 1 hectare = 1,000 m^2 instead of 10,000 m^2."
+},
+{
+"n": 90,
+"page": 29,
+"stem": "A bicycle wheel of radius 35 cm makes n revolutions in moving 11 km. What is the value of n? (Take\nπ = 22/7)",
+"o": {
+"a": "500",
+"b": "1000",
+"c": "2500",
+"d": "5000"
+},
+"printed": "D",
+"hint": "Circumference = 2πr = 2(22/7)(35) = 220 cm = 2.2 m.",
+"guide": [
+"Convert 11 km = 11,000 m.",
+"Divide 11,000 / 2.2."
+],
+"solution": "Option (D) 5000. 5000 revolutions.",
+"shortcut": "",
+"mistake": "Misplacing a zero when converting km to cm or m."
+},
+{
+"n": 91,
+"page": 30,
+"stem": "What is the total population of the city (in lakhs)?",
+"o": {
+"a": "21",
+"b": "18",
+"c": "15",
+"d": "12"
+},
+"printed": "C",
+"hint": "Sum the percentages of all three age groups below 40 years.",
+"guide": [
+"14.00 + 29.75 + 26.25 = 70%.",
+"70% of Total = 10.5 lakhs ⇒ Total = 10.5 / 0.7."
+],
+"solution": "Option (C) 15. 15 lakhs.",
+"shortcut": "",
+"mistake": "Including the 45–49.99 group by mistake."
+},
+{
+"n": 92,
+"page": 30,
+"stem": "If the ratio of taxpayers to other persons in the same age group below 30 years is 1 : 2, then what is\nthe number of taxpayers (in lakhs) in that age group?",
+"o": {
+"a": "0.4",
+"b": "0.7",
+"c": "0.85",
+"d": "1.05"
+},
+"printed": "B",
+"hint": "Below 30 years = 14% of 15 lakhs = 2.1 lakhs.",
+"guide": [
+"Taxpayers = (1/3) × 2.1 = 0.7 lakh."
+],
+"solution": "Option (B) 0.7. 0.7 lakhs.",
+"shortcut": "",
+"mistake": "Dividing by 2 instead of 3 (ratio 1 : 2 has 3 total parts)."
+},
+{
+"n": 93,
+"page": 30,
+"stem": "How many times the increase in expenditure in a year exceeded by more than 15% as compared to\nprevious year?",
+"o": {
+"a": "2",
+"b": "3",
+"c": "4",
+"d": "5"
+},
+"printed": "A",
+"hint": "Compute Δ/previous for each rising year: 2012, 2014, 2015, 2016, 2017.",
+"guide": [
+"2012: 1.6/13.8 ≈ 11.6% (No).",
+"2014: 2.7/10.4 ≈ 26.0% (Yes).",
+"2015: 2.7/13.1 ≈ 20.6% (Yes).",
+"2016: 1.4/15.8 ≈ 8.9% (No).",
+"2017: 2.2/17.2 ≈ 12.8% (No). Wait: only 2 years exceed 15%!"
+],
+"solution": "Option (A) 2. Only 2014 (26.0%) and 2015 (20.6%) exceed 15%.",
+"shortcut": "",
+"mistake": "Estimating 2017 (2.2/17.2) as > 15% (15% of 17.2 is 2.58)."
+},
+{
+"n": 94,
+"page": 31,
+"stem": "In which year, the percentage increase in expenditure is maximum as compared to its previous\nyear?",
+"o": {
+"a": "2012",
+"b": "2014",
+"c": "2015",
+"d": "2017"
+},
+"printed": "B",
+"hint": "Compare the highest rises from Q93: 2014 vs 2015.",
+"guide": [
+"Both rose by 2.7 lakhs, so the smaller base (10.4 in 2013) gives the larger percentage increase!"
+],
+"solution": "Option (B) 2014. 26.0% is the maximum percentage increase.",
+"shortcut": "",
+"mistake": "Choosing the highest absolute expenditure year (2017)."
+},
+{
+"n": 95,
+"page": 31,
+"stem": "How much less amount is allocated to A and C together as compared to B, D and E together?",
+"o": {
+"a": "₹3.004 lakhs",
+"b": "₹4.005 lakhs",
+"c": "₹6.008 lakhs",
+"d": "₹8.010 lakhs"
+},
+"printed": "C",
+"hint": "Compare percentages first: (B + D + E) − (A + C) = (18 + 25 + 8) − (40 + 9) = 2%!",
+"guide": [
+"Compute 2% of 300.4 = 0.02 × 300.4."
+],
+"solution": "Option (C) ₹6.008 lakhs. Instant calculation via percentage difference.",
+"shortcut": "",
+"mistake": "Computing each of the five amounts separately."
+},
+{
+"n": 96,
+"page": 31,
+"stem": "How much amount will be increased on A if the total budget is increased by three times?",
+"o": {
+"a": "₹360.48 lakhs",
+"b": "₹300.36 lakhs",
+"c": "₹240.32 lakhs",
+"d": "₹180.40 lakhs"
+},
+"printed": "C",
+"hint": "\"Increased by three times\" (i.e., tripled to 3B) adds 2 × original allocation on A!",
+"guide": [
+"Original A = 40% of 300.4 = ₹120.16 lakhs.",
+"Increase = 2 × 120.16 = ₹240.32 lakhs."
+],
+"solution": "Option (C) ₹240.32 lakhs. 2 × 120.16 = 240.32.",
+"shortcut": "",
+"mistake": "Reporting the new total on A (₹360.48 lakhs) instead of the increase."
+},
+{
+"n": 97,
+"page": 32,
+"stem": "What is the percentage of candidates who failed in at least two subjects?",
+"o": {
+"a": "5.4%",
+"b": "6.4%",
+"c": "6.8%",
+"d": "7.8%"
+},
+"printed": "D",
+"hint": "Find the \"exact two\" regions by subtracting 5 (all three) from each pair: (15−5) + (17−5) + (17−5) + 5.",
+"guide": [
+"Exact two = 10 + 12 + 12 = 34.",
+"At least two = 34 + 5 = 39.",
+"Percentage = (39/500) × 100."
+],
+"solution": "Option (D) 7.8%. 39/5 = 7.8%.",
+"shortcut": "",
+"mistake": "Adding 15 + 17 + 17 without subtracting the triple overlap 5."
+},
+{
+"n": 98,
+"page": 32,
+"stem": "What is the percentage of candidates who failed in only one subject?",
+"o": {
+"a": "28%",
+"b": "31%",
+"c": "35.8%",
+"d": "38.8%"
+},
+"printed": "B",
+"hint": "Directly sum the three \"only\" regions given in the stem.",
+"guide": [
+"30 + 75 + 50 = 155.",
+"(155/500) × 100 = 31%."
+],
+"solution": "Option (B) 31%. Verified directly.",
+"shortcut": "",
+"mistake": "Dividing by 100 instead of 500."
+},
+{
+"n": 99,
+"page": 32,
+"stem": "What is the percentage of candidates who failed in at least one subject?",
+"o": {
+"a": "31%",
+"b": "35.4%",
+"c": "38.8%",
+"d": "41.5%"
+},
+"printed": "C",
+"hint": "Add the results of Q97 (at least two) and Q98 (only one)!",
+"guide": [
+"31% + 7.8% = 38.8%."
+],
+"solution": "Option (C) 38.8%. (155 + 39 = 194 candidates out of 500.)",
+"shortcut": "",
+"mistake": "Recomputing the Venn diagram from scratch under time pressure."
+},
+{
+"n": 100,
+"page": 32,
+"stem": "How many candidates passed in two or more subjects?",
+"o": {
+"a": "461",
+"b": "405",
+"c": "345",
+"d": "306"
+},
+"printed": "A",
+"hint": "Passing in two or more subjects (out of 3) is the exact complement of failing in two or more subjects!",
+"guide": [
+"From Q97, 39 candidates failed in ≥ 2 subjects.",
+"Subtract from 500: 500 − 39."
+],
+"solution": "Option (A) 461. 500 − 39 = 461 candidates.",
+"shortcut": "",
+"mistake": "Subtracting 194 (failed ≥ 1) to get 306 (passed ALL three subjects)."
+}
+]

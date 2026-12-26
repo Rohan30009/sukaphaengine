@@ -1,0 +1,670 @@
+{
+ "schemaVersion": 1,
+ "status": "proposed; not validated",
+ "competencies": [
+  {
+   "competency_id": "HIS-X010",
+   "name": "Sangam Age — Cheras, Cholas, Pandyas, Polity, Trade & Literature",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M010",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Sangam Age — Cheras, Cholas, Pandyas, Polity, Trade & Literature."
+  },
+  {
+   "competency_id": "HIS-X021",
+   "name": "Rise of the Marathas, Shivaji, Ashtapradhan, Peshwas & Regional States",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M021",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Rise of the Marathas, Shivaji, Ashtapradhan, Peshwas & Regional States."
+  },
+  {
+   "competency_id": "HIS-X037",
+   "name": "Indian Temple Architecture (Nagara, Dravida, Vesara), Stupas, Caves & Rock-Cut Art",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M037",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Indian Temple Architecture (Nagara, Dravida, Vesara), Stupas, Caves & Rock-Cut Art."
+  },
+  {
+   "competency_id": "HIS-X038",
+   "name": "Indo-Islamic & Mughal Architecture, Sculpture Schools & Indian Paintings",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M038",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Indo-Islamic & Mughal Architecture, Sculpture Schools & Indian Paintings."
+  },
+  {
+   "competency_id": "HIS-X039",
+   "name": "Indian Literature, Scripts, Classical Languages & Epigraphy",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M039",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Indian Literature, Scripts, Classical Languages & Epigraphy."
+  },
+  {
+   "competency_id": "HIS-X040",
+   "name": "Hindustani & Carnatic Music, Classical & Folk Dances, Theatre & Puppetry",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M040",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Hindustani & Carnatic Music, Classical & Folk Dances, Theatre & Puppetry."
+  },
+  {
+   "competency_id": "HIS-X041",
+   "name": "Six Orthodox Schools of Indian Philosophy (Shad-Darshana) & Hindu Law",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M041",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Six Orthodox Schools of Indian Philosophy (Shad-Darshana) & Hindu Law."
+  },
+  {
+   "competency_id": "HIS-X042",
+   "name": "UNESCO World Heritage Sites, Intangible Cultural Heritage & Cultural Institutions",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M042",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about UNESCO World Heritage Sites, Intangible Cultural Heritage & Cultural Institutions."
+  },
+  {
+   "competency_id": "HIS-X043",
+   "name": "Pragjyotisha, Kamarupa — Varman, Mlechchha (Salastambha) & Pala Dynasties",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M043",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Pragjyotisha, Kamarupa — Varman, Mlechchha (Salastambha) & Pala Dynasties."
+  },
+  {
+   "competency_id": "HIS-X044",
+   "name": "Ahom Kingdom — Sukapha to Rudra Singha, Paik/Khel System & Military History (Saraighat)",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M044",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Ahom Kingdom — Sukapha to Rudra Singha, Paik/Khel System & Military History (Saraighat)."
+  },
+  {
+   "competency_id": "HIS-X045",
+   "name": "Chutia, Kachari (Dimasa), Koch & Contemporary Northeast Kingdoms",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M045",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Chutia, Kachari (Dimasa), Koch & Contemporary Northeast Kingdoms."
+  },
+  {
+   "competency_id": "HIS-X046",
+   "name": "Neo-Vaishnavite Movement (Sankardeva, Madhavdeva), Sattras & Assamese Literature",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M046",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Neo-Vaishnavite Movement (Sankardeva, Madhavdeva), Sattras & Assamese Literature."
+  },
+  {
+   "competency_id": "HIS-X047",
+   "name": "Moamoria Rebellion, Burmese Invasions, Treaty of Yandabo (1826) & British Administration",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M047",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Moamoria Rebellion, Burmese Invasions, Treaty of Yandabo (1826) & British Administration."
+  },
+  {
+   "competency_id": "HIS-X048",
+   "name": "Assam in 1857, Peasant Uprisings (Phulaguri, Patharughat) & Freedom Movement",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M048",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Assam in 1857, Peasant Uprisings (Phulaguri, Patharughat) & Freedom Movement."
+  },
+  {
+   "competency_id": "HIS-X049",
+   "name": "Important Personalities, Monuments (Moidams, Rang Ghar, Talatal Ghar) & Buranjis",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M049",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Important Personalities, Monuments (Moidams, Rang Ghar, Talatal Ghar) & Buranjis."
+  },
+  {
+   "competency_id": "HIS-X050",
+   "name": "Assam & Northeast Festivals, Dances (Sattriya, Bihu), Textiles & Tribes",
+   "subject": "history",
+   "v1_microtopic_id": "HIS-M050",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Assam & Northeast Festivals, Dances (Sattriya, Bihu), Textiles & Tribes."
+  },
+  {
+   "competency_id": "POL-X004",
+   "name": "Company Rule Acts (1773–1858)",
+   "subject": "polity",
+   "v1_microtopic_id": "POL-M004",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Company Rule Acts (1773–1858)."
+  },
+  {
+   "competency_id": "POL-X005",
+   "name": "Crown Rule Acts (1861–1947)",
+   "subject": "polity",
+   "v1_microtopic_id": "POL-M005",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Crown Rule Acts (1861–1947)."
+  },
+  {
+   "competency_id": "POL-X010",
+   "name": "National Symbols, Flag Code & Protocol",
+   "subject": "polity",
+   "v1_microtopic_id": "POL-M010",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about National Symbols, Flag Code & Protocol."
+  },
+  {
+   "competency_id": "POL-X058",
+   "name": "CAG, UPSC, SPSC & Joint PSC",
+   "subject": "polity",
+   "v1_microtopic_id": "POL-M058",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about CAG, UPSC, SPSC & Joint PSC."
+  },
+  {
+   "competency_id": "POL-X059",
+   "name": "NCST, NCSC, NCBC & Special Officer for Linguistic Minorities",
+   "subject": "polity",
+   "v1_microtopic_id": "POL-M059",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about NCST, NCSC, NCBC & Special Officer for Linguistic Minorities."
+  },
+  {
+   "competency_id": "POL-X060",
+   "name": "NHRC, SHRC, CVC, CBI, Lokpal & CIC/RTI",
+   "subject": "polity",
+   "v1_microtopic_id": "POL-M060",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about NHRC, SHRC, CVC, CBI, Lokpal & CIC/RTI."
+  },
+  {
+   "competency_id": "POL-X061",
+   "name": "NITI Aayog, Law Commission & Other Regulatory Bodies",
+   "subject": "polity",
+   "v1_microtopic_id": "POL-M061",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about NITI Aayog, Law Commission & Other Regulatory Bodies."
+  },
+  {
+   "competency_id": "POL-X062",
+   "name": "Criminal Laws, Preventive Detention & Internal Security Governance",
+   "subject": "polity",
+   "v1_microtopic_id": "POL-M062",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Criminal Laws, Preventive Detention & Internal Security Governance."
+  },
+  {
+   "competency_id": "POL-X063",
+   "name": "Public Policy, E-Governance & Welfare Schemes",
+   "subject": "polity",
+   "v1_microtopic_id": "POL-M063",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Public Policy, E-Governance & Welfare Schemes."
+  },
+  {
+   "competency_id": "POL-X065",
+   "name": "Assam Executive, Legislature & Chief Ministers",
+   "subject": "polity",
+   "v1_microtopic_id": "POL-M065",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Assam Executive, Legislature & Chief Ministers."
+  },
+  {
+   "competency_id": "POL-X066",
+   "name": "Assam Sixth Schedule, Autonomous Councils & ILP",
+   "subject": "polity",
+   "v1_microtopic_id": "POL-M066",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Assam Sixth Schedule, Autonomous Councils & ILP."
+  },
+  {
+   "competency_id": "POL-X067",
+   "name": "Assam Local Governance, Portals & State Laws",
+   "subject": "polity",
+   "v1_microtopic_id": "POL-M067",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Assam Local Governance, Portals & State Laws."
+  },
+  {
+   "competency_id": "GEO-X013",
+   "name": "Coral Reefs, Marine Resources & Sea-Level Dynamics",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M013",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Coral Reefs, Marine Resources & Sea-Level Dynamics."
+  },
+  {
+   "competency_id": "GEO-X014",
+   "name": "Latitudes, Longitudes, Time Zones, Earth Motions & Borders",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M014",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Latitudes, Longitudes, Time Zones, Earth Motions & Borders."
+  },
+  {
+   "competency_id": "GEO-X015",
+   "name": "World Mountains, Plateaus, Plains, Deserts & Grasslands",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M015",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about World Mountains, Plateaus, Plains, Deserts & Grasslands."
+  },
+  {
+   "competency_id": "GEO-X016",
+   "name": "World Rivers, Lakes, Seas, Straits, Canals & Islands",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M016",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about World Rivers, Lakes, Seas, Straits, Canals & Islands."
+  },
+  {
+   "competency_id": "GEO-X017",
+   "name": "Countries, Capitals, Geopolitical Boundaries & Continents",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M017",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Countries, Capitals, Geopolitical Boundaries & Continents."
+  },
+  {
+   "competency_id": "GEO-X026",
+   "name": "Indian Cropping Seasons, Major Crops & Agro-Climatic Regions",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M026",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Indian Cropping Seasons, Major Crops & Agro-Climatic Regions."
+  },
+  {
+   "competency_id": "GEO-X027",
+   "name": "Irrigation Systems, Canals, Micro-Irrigation & Land Degradation",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M027",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Irrigation Systems, Canals, Micro-Irrigation & Land Degradation."
+  },
+  {
+   "competency_id": "GEO-X028",
+   "name": "Metallic, Non-Metallic & Critical Minerals of India & World",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M028",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Metallic, Non-Metallic & Critical Minerals of India & World."
+  },
+  {
+   "competency_id": "GEO-X029",
+   "name": "Energy Resources: Coal, Petroleum, Natural Gas, Nuclear & Renewables",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M029",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Energy Resources: Coal, Petroleum, Natural Gas, Nuclear & Renewables."
+  },
+  {
+   "competency_id": "GEO-X030",
+   "name": "Industrial Regions, Manufacturing & Transport Networks",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M030",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Industrial Regions, Manufacturing & Transport Networks."
+  },
+  {
+   "competency_id": "GEO-X031",
+   "name": "Population Distribution, Growth, Census 2011 Trends & Migration",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M031",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Population Distribution, Growth, Census 2011 Trends & Migration."
+  },
+  {
+   "competency_id": "GEO-X032",
+   "name": "Human Settlements, Urbanisation & World/Indian Tribes",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M032",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Human Settlements, Urbanisation & World/Indian Tribes."
+  },
+  {
+   "competency_id": "GEO-X033",
+   "name": "Physiography, Geology & Seismic Hazards of Assam & Northeast",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M033",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Physiography, Geology & Seismic Hazards of Assam & Northeast."
+  },
+  {
+   "competency_id": "GEO-X034",
+   "name": "Brahmaputra & Barak River Systems, Tributaries, Majuli & Floods",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M034",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Brahmaputra & Barak River Systems, Tributaries, Majuli & Floods."
+  },
+  {
+   "competency_id": "GEO-X035",
+   "name": "Climate, Soils, Forests & Biodiversity of Assam & Northeast",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M035",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Climate, Soils, Forests & Biodiversity of Assam & Northeast."
+  },
+  {
+   "competency_id": "GEO-X036",
+   "name": "Agriculture, Tea, Handloom & Plantation Economy of Assam",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M036",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Agriculture, Tea, Handloom & Plantation Economy of Assam."
+  },
+  {
+   "competency_id": "GEO-X037",
+   "name": "Minerals, Oil, Coal, Energy & Industries of Assam & Northeast",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M037",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Minerals, Oil, Coal, Energy & Industries of Assam & Northeast."
+  },
+  {
+   "competency_id": "GEO-X038",
+   "name": "Population, Tribes, Districts, Boundaries & Human Geography of Assam",
+   "subject": "geography",
+   "v1_microtopic_id": "GEO-M038",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Population, Tribes, Districts, Boundaries & Human Geography of Assam."
+  },
+  {
+   "competency_id": "ECO-X002",
+   "name": "Economic Systems: Capitalist, Socialist & Mixed Economy",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M002",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Economic Systems: Capitalist, Socialist & Mixed Economy."
+  },
+  {
+   "competency_id": "ECO-X019",
+   "name": "Cryptocurrency, Blockchain, NFTs & CBDC (Digital Rupee)",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M019",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Cryptocurrency, Blockchain, NFTs & CBDC (Digital Rupee)."
+  },
+  {
+   "competency_id": "ECO-X031",
+   "name": "Business Cycles & Economic Recovery Shapes",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M031",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Business Cycles & Economic Recovery Shapes."
+  },
+  {
+   "competency_id": "ECO-X032",
+   "name": "Money Market Instruments (T-Bills, CP, CD, Call Money)",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M032",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Money Market Instruments (T-Bills, CP, CD, Call Money)."
+  },
+  {
+   "competency_id": "ECO-X033",
+   "name": "Capital Market, Equities, Bonds, G-Secs & Sovereign Gold Bonds",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M033",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Capital Market, Equities, Bonds, G-Secs & Sovereign Gold Bonds."
+  },
+  {
+   "competency_id": "ECO-X034",
+   "name": "SEBI, Mutual Funds, Derivatives & FSDC",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M034",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about SEBI, Mutual Funds, Derivatives & FSDC."
+  },
+  {
+   "competency_id": "ECO-X035",
+   "name": "Insurance Sector, IRDAI & Pension Reforms (PFRDA, NPS, EPFO)",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M035",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Insurance Sector, IRDAI & Pension Reforms (PFRDA, NPS, EPFO)."
+  },
+  {
+   "competency_id": "ECO-X049",
+   "name": "IMF, World Bank Group & Bretton Woods Institutions",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M049",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about IMF, World Bank Group & Bretton Woods Institutions."
+  },
+  {
+   "competency_id": "ECO-X051",
+   "name": "Multilateral Banks (ADB, NDB, AIIB), G20 & Regional FTAs",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M051",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Multilateral Banks (ADB, NDB, AIIB), G20 & Regional FTAs."
+  },
+  {
+   "competency_id": "ECO-X056",
+   "name": "Demographics, Census Indicators & Age-Sex Pyramid",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M056",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Demographics, Census Indicators & Age-Sex Pyramid."
+  },
+  {
+   "competency_id": "ECO-X067",
+   "name": "Flagship Union Welfare Schemes: Health, Housing, Sanitation & Education",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M067",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Flagship Union Welfare Schemes: Health, Housing, Sanitation & Education."
+  },
+  {
+   "competency_id": "ECO-X068",
+   "name": "Assam Macro Economy, GSDP, Sectoral Structure & Demographics",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M068",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Assam Macro Economy, GSDP, Sectoral Structure & Demographics."
+  },
+  {
+   "competency_id": "ECO-X069",
+   "name": "Assam Agriculture, Tea, Bamboo, Sericulture & Allied Sectors",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M069",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Assam Agriculture, Tea, Bamboo, Sericulture & Allied Sectors."
+  },
+  {
+   "competency_id": "ECO-X070",
+   "name": "Assam Petroleum, Gas Cracker, Power, Waterways & Connectivity",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M070",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Assam Petroleum, Gas Cracker, Power, Waterways & Connectivity."
+  },
+  {
+   "competency_id": "ECO-X071",
+   "name": "Assam State Finances, Budget, Taxation & Planning",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M071",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Assam State Finances, Budget, Taxation & Planning."
+  },
+  {
+   "competency_id": "ECO-X072",
+   "name": "Assam Flagship Welfare, Livelihood & Entrepreneurship Schemes",
+   "subject": "economy",
+   "v1_microtopic_id": "ECO-M072",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Assam Flagship Welfare, Livelihood & Entrepreneurship Schemes."
+  },
+  {
+   "competency_id": "ENV-X027",
+   "name": "Assam's National Parks, Wildlife Sanctuaries, Tiger & Elephant Reserves",
+   "subject": "environment",
+   "v1_microtopic_id": "ENV-M027",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Assam's National Parks, Wildlife Sanctuaries, Tiger & Elephant Reserves."
+  },
+  {
+   "competency_id": "SCI-X011",
+   "name": "Atomic Structure, Radioactivity, Fission, Fusion & Nuclear Reactors",
+   "subject": "science",
+   "v1_microtopic_id": "SCI-M011",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Atomic Structure, Radioactivity, Fission, Fusion & Nuclear Reactors."
+  },
+  {
+   "competency_id": "SCI-X021",
+   "name": "Genetics, DNA/RNA, Mendelian Inheritance & Evolution",
+   "subject": "science",
+   "v1_microtopic_id": "SCI-M021",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Genetics, DNA/RNA, Mendelian Inheritance & Evolution."
+  },
+  {
+   "competency_id": "SCI-X028",
+   "name": "Recombinant DNA, CRISPR, GM Crops, Cloning & Stem Cells",
+   "subject": "science",
+   "v1_microtopic_id": "SCI-M028",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Recombinant DNA, CRISPR, GM Crops, Cloning & Stem Cells."
+  },
+  {
+   "competency_id": "SCI-X029",
+   "name": "Vaccines, Bioremediation, Bioinformatics & Indian Biotech Missions",
+   "subject": "science",
+   "v1_microtopic_id": "SCI-M029",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Vaccines, Bioremediation, Bioinformatics & Indian Biotech Missions."
+  },
+  {
+   "competency_id": "SCI-X031",
+   "name": "Computers, Hardware, Software, Networking, Cybersecurity & Semiconductors",
+   "subject": "science",
+   "v1_microtopic_id": "SCI-M031",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Computers, Hardware, Software, Networking, Cybersecurity & Semiconductors."
+  },
+  {
+   "competency_id": "SCI-X032",
+   "name": "AI, Quantum Computing, 5G/6G, Blockchain, Robotics & Defence Tech (DRDO)",
+   "subject": "science",
+   "v1_microtopic_id": "SCI-M032",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about AI, Quantum Computing, 5G/6G, Blockchain, Robotics & Defence Tech (DRDO)."
+  },
+  {
+   "competency_id": "CA-X001",
+   "name": "Sports & Championships",
+   "subject": "current",
+   "v1_microtopic_id": "CA-M001",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Sports & Championships."
+  },
+  {
+   "competency_id": "CA-X002",
+   "name": "General Knowledge & Static Misc",
+   "subject": "current",
+   "v1_microtopic_id": "CA-M002",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about General Knowledge & Static Misc."
+  },
+  {
+   "competency_id": "CA-X003",
+   "name": "International Organisations & Indices",
+   "subject": "current",
+   "v1_microtopic_id": "CA-M003",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about International Organisations & Indices."
+  },
+  {
+   "competency_id": "CA-X004",
+   "name": "Awards, Honours & Personalities",
+   "subject": "current",
+   "v1_microtopic_id": "CA-M004",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Awards, Honours & Personalities."
+  },
+  {
+   "competency_id": "CA-X005",
+   "name": "International Relations & Summits",
+   "subject": "current",
+   "v1_microtopic_id": "CA-M005",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about International Relations & Summits."
+  },
+  {
+   "competency_id": "CA-X006",
+   "name": "Government Schemes & Policies",
+   "subject": "current",
+   "v1_microtopic_id": "CA-M006",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Government Schemes & Policies."
+  },
+  {
+   "competency_id": "CA-X007",
+   "name": "Defence & Military Exercises",
+   "subject": "current",
+   "v1_microtopic_id": "CA-M007",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Defence & Military Exercises."
+  },
+  {
+   "competency_id": "CA-X008",
+   "name": "National News, Days & Books",
+   "subject": "current",
+   "v1_microtopic_id": "CA-M008",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about National News, Days & Books."
+  },
+  {
+   "competency_id": "CA-X009",
+   "name": "Indian Agriculture & Allied News",
+   "subject": "current",
+   "v1_microtopic_id": "CA-M009",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Indian Agriculture & Allied News."
+  },
+  {
+   "competency_id": "CA-X010",
+   "name": "Assam Current Affairs & NE",
+   "subject": "current",
+   "v1_microtopic_id": "CA-M010",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Assam Current Affairs & NE."
+  },
+  {
+   "competency_id": "APT-X007",
+   "name": "Percentages and ratios",
+   "subject": "aptitude",
+   "v1_microtopic_id": "APT-M007",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Percentages and ratios."
+  },
+  {
+   "competency_id": "APT-X009",
+   "name": "Linear equations",
+   "subject": "aptitude",
+   "v1_microtopic_id": "APT-M009",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Linear equations."
+  },
+  {
+   "competency_id": "APT-X011",
+   "name": "Counting and probability",
+   "subject": "aptitude",
+   "v1_microtopic_id": "APT-M011",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Counting and probability."
+  },
+  {
+   "competency_id": "APT-X013",
+   "name": "Emotional intelligence, behaviour and personality",
+   "subject": "aptitude",
+   "v1_microtopic_id": "APT-M013",
+   "status": "proposed_extension",
+   "learning_outcome": "Recall, distinguish and apply facts and concepts about Emotional intelligence, behaviour and personality."
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "Algebra|Quadratic equation comparison|": {
+  "topicId": "MATH-T013",
+  "competencyId": "MATH-C0045",
+  "confidence": 0.8
+ },
+ "Arithmetic|Age problems|": {
+  "topicId": "MATH-T010",
+  "competencyId": "MATH-C0038",
+  "confidence": 0.7
+ },
+ "Arithmetic|Averages|": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0088",
+  "confidence": 0.6
+ },
+ "Arithmetic|Boats and streams|": {
+  "topicId": "MATH-T006",
+  "competencyId": "MATH-C0025",
+  "confidence": 0.8
+ },
+ "Arithmetic|Consecutive integers|": {
+  "topicId": "MATH-T010",
+  "competencyId": "MATH-C0038",
+  "confidence": 0.6
+ },
+ "Arithmetic|Mixture replacement|": {
+  "topicId": "MATH-T005",
+  "competencyId": "MATH-C0019",
+  "confidence": 0.5
+ },
+ "Arithmetic|Mixtures and ratios|": {
+  "topicId": "MATH-T005",
+  "competencyId": "MATH-C0019",
+  "confidence": 0.7
+ },
+ "Arithmetic|Mixtures|": {
+  "topicId": "MATH-T005",
+  "competencyId": "MATH-C0019",
+  "confidence": 0.6
+ },
+ "Arithmetic|Partnership|": {
+  "topicId": "MATH-T005",
+  "competencyId": "MATH-C0019",
+  "confidence": 0.7
+ },
+ "Arithmetic|Profit and discount|": {
+  "topicId": "MATH-T008",
+  "competencyId": "MATH-C0032",
+  "confidence": 0.9
+ },
+ "Arithmetic|Profit, loss and discount|": {
+  "topicId": "MATH-T008",
+  "competencyId": "MATH-C0032",
+  "confidence": 0.9
+ },
+ "Arithmetic|Simple and compound interest|": {
+  "topicId": "MATH-T008",
+  "competencyId": "MATH-C0031",
+  "confidence": 0.8
+ },
+ "Arithmetic|Simple interest|": {
+  "topicId": "MATH-T008",
+  "competencyId": "MATH-C0030",
+  "confidence": 0.9
+ },
+ "Arithmetic|Successive percentages|": {
+  "topicId": "MATH-T007",
+  "competencyId": "MATH-C0029",
+  "confidence": 0.9
+ },
+ "Arithmetic|Time and work with periodic leave|": {
+  "topicId": "MATH-T006",
+  "competencyId": "MATH-C0026",
+  "confidence": 0.8
+ },
+ "Arithmetic|Time and work|": {
+  "topicId": "MATH-T006",
+  "competencyId": "MATH-C0026",
+  "confidence": 0.9
+ },
+ "Arithmetic|Time, speed and distance|": {
+  "topicId": "MATH-T006",
+  "competencyId": "MATH-C0024",
+  "confidence": 0.8
+ },
+ "Data interpretation|Bar and pie chart integration|": {
+  "topicId": "DILR-T028",
+  "competencyId": "DILR-C0112",
+  "confidence": 0.8
+ },
+ "Data interpretation|Bar chart and ratio table|": {
+  "topicId": "DILR-T028",
+  "competencyId": "DILR-C0112",
+  "confidence": 0.7
+ },
+ "Data interpretation|Caselet: proportions and percentages|": {
+  "topicId": "DILR-T029",
+  "competencyId": "DILR-C0113",
+  "confidence": 0.8
+ },
+ "Data interpretation|Discount and marked-price caselet|": {
+  "topicId": "DILR-T029",
+  "competencyId": "DILR-C0113",
+  "confidence": 0.7
+ },
+ "Data interpretation|Grouped bar chart|": {
+  "topicId": "DILR-T028",
+  "competencyId": "DILR-C0110",
+  "confidence": 0.9
+ },
+ "Data interpretation|Line graph and percentage table|": {
+  "topicId": "DILR-T028",
+  "competencyId": "DILR-C0112",
+  "confidence": 0.8
+ },
+ "Data interpretation|Percentage table|": {
+  "topicId": "DILR-T027",
+  "competencyId": "DILR-C0107",
+  "confidence": 0.7
+ },
+ "Data interpretation|Tabular ratios and percentages|": {
+  "topicId": "DILR-T027",
+  "competencyId": "DILR-C0107",
+  "confidence": 0.8
+ },
+ "Data interpretation|Venn diagram counts|": {
+  "topicId": "DILR-T029",
+  "competencyId": "DILR-C0115",
+  "confidence": 0.8
+ },
+ "Data sufficiency|Age problems|": {
+  "topicId": "DILR-T026",
+  "competencyId": "DILR-C0104",
+  "confidence": 0.5
+ },
+ "Data sufficiency|Averages and percentage|": {
+  "topicId": "DILR-T026",
+  "competencyId": "DILR-C0104",
+  "confidence": 0.5
+ },
+ "Data sufficiency|Consecutive even numbers|": {
+  "topicId": "DILR-T026",
+  "competencyId": "DILR-C0104",
+  "confidence": 0.5
+ },
+ "Data sufficiency|Income, expenditure and savings|": {
+  "topicId": "DILR-T026",
+  "competencyId": "DILR-C0104",
+  "confidence": 0.5
+ },
+ "Grammar|Error spotting|": {
+  "topicId": "ENG-T010",
+  "competencyId": "ENG-C0035",
+  "confidence": 0.4
+ },
+ "Grammar|Phrase replacement|": {
+  "topicId": "ENG-T011",
+  "competencyId": "ENG-C0038",
+  "confidence": 0.7
+ },
+ "Grammar|Sentence error identification|": {
+  "topicId": "ENG-T010",
+  "competencyId": "ENG-C0037",
+  "confidence": 0.4
+ },
+ "Logical reasoning|Alphabetical analogy|": {
+  "topicId": "DILR-T001",
+  "competencyId": "DILR-C0002",
+  "confidence": 0.6
+ },
+ "Logical reasoning|Alphabetical pair counting|": {
+  "topicId": "DILR-T005",
+  "competencyId": "DILR-C0018",
+  "confidence": 0.7
+ },
+ "Logical reasoning|Digit pair counting|": {
+  "topicId": "DILR-T005",
+  "competencyId": "DILR-C0018",
+  "confidence": 0.6
+ },
+ "Logical reasoning|Digit transformations|": {
+  "topicId": "DILR-T012",
+  "competencyId": "DILR-C0047",
+  "confidence": 0.4
+ },
+ "Logical reasoning|Letter transformation|": {
+  "topicId": "DILR-T005",
+  "competencyId": "DILR-C0018",
+  "confidence": 0.6
+ },
+ "Logical reasoning|Syllogism and possibility|": {
+  "topicId": "DILR-T007",
+  "competencyId": "DILR-C0026",
+  "confidence": 0.9
+ },
+ "Mensuration|Area of plane figures|": {
+  "topicId": "MATH-T024",
+  "competencyId": "MATH-C0079",
+  "confidence": 0.6
+ },
+ "Mensuration|Cylinder volume|": {
+  "topicId": "MATH-T025",
+  "competencyId": "MATH-C0083",
+  "confidence": 0.9
+ },
+ "Mensuration|Rectangle and equilateral triangle|": {
+  "topicId": "MATH-T024",
+  "competencyId": "MATH-C0076",
+  "confidence": 0.6
+ },
+ "Number series|Missing term: alternating differences|": {
+  "topicId": "DILR-T003",
+  "competencyId": "DILR-C0009",
+  "confidence": 0.9
+ },
+ "Number series|Missing term: arithmetic differences|": {
+  "topicId": "DILR-T003",
+  "competencyId": "DILR-C0009",
+  "confidence": 0.9
+ },
+ "Number series|Missing term: consecutive products|": {
+  "topicId": "DILR-T003",
+  "competencyId": "DILR-C0009",
+  "confidence": 0.9
+ },
+ "Number series|Wrong-number series|": {
+  "topicId": "DILR-T003",
+  "competencyId": "DILR-C0009",
+  "confidence": 0.8
+ },
+ "Reading comprehension|Inference and factual statements|": {
+  "topicId": "ENG-T001",
+  "competencyId": "ENG-C0003",
+  "confidence": 0.7
+ },
+ "Reading comprehension|Statement and inference|": {
+  "topicId": "ENG-T001",
+  "competencyId": "ENG-C0003",
+  "confidence": 0.8
+ },
+ "Reading comprehension|Vocabulary and contextual fill|": {
+  "topicId": "ENG-T001",
+  "competencyId": "ENG-C0005",
+  "confidence": 0.6
+ },
+ "Reading comprehension|Vocabulary in context|": {
+  "topicId": "ENG-T001",
+  "competencyId": "ENG-C0005",
+  "confidence": 0.7
+ },
+ "Reasoning puzzles|Box stacking and color assignment|": {
+  "topicId": "DILR-T017",
+  "competencyId": "DILR-C0066",
+  "confidence": 0.8
+ },
+ "Reasoning puzzles|Box stacking|": {
+  "topicId": "DILR-T017",
+  "competencyId": "DILR-C0066",
+  "confidence": 0.9
+ },
+ "Reasoning puzzles|City grouping|": {
+  "topicId": "DILR-T017",
+  "competencyId": "DILR-C0068",
+  "confidence": 0.8
+ },
+ "Reasoning puzzles|Comparative ordering|": {
+  "topicId": "DILR-T018",
+  "competencyId": "DILR-C0069",
+  "confidence": 0.7
+ },
+ "Reasoning puzzles|Department grouping|": {
+  "topicId": "DILR-T017",
+  "competencyId": "DILR-C0068",
+  "confidence": 0.9
+ },
+ "Reasoning puzzles|Designation and attribute assignment|": {
+  "topicId": "DILR-T017",
+  "competencyId": "DILR-C0068",
+  "confidence": 0.8
+ },
+ "Reasoning puzzles|Designation hierarchy|": {
+  "topicId": "DILR-T017",
+  "competencyId": "DILR-C0068",
+  "confidence": 0.6
+ },
+ "Reasoning puzzles|Family relationships|": {
+  "topicId": "DILR-T020",
+  "competencyId": "DILR-C0080",
+  "confidence": 0.8
+ },
+ "Reasoning puzzles|Floor and color arrangement|": {
+  "topicId": "DILR-T017",
+  "competencyId": "DILR-C0065",
+  "confidence": 0.9
+ },
+ "Reasoning puzzles|Floor-flat and city assignment|": {
+  "topicId": "DILR-T017",
+  "competencyId": "DILR-C0065",
+  "confidence": 0.7
+ },
+ "Reasoning puzzles|Floor-flat and fruit arrangement|": {
+  "topicId": "DILR-T017",
+  "competencyId": "DILR-C0065",
+  "confidence": 0.7
+ },
+ "Reasoning puzzles|Grouping and color assignment|": {
+  "topicId": "DILR-T017",
+  "competencyId": "DILR-C0068",
+  "confidence": 0.8
+ },
+ "Reasoning puzzles|Mixed-direction circular seating|": {
+  "topicId": "DILR-T016",
+  "competencyId": "DILR-C0062",
+  "confidence": 0.9
+ },
+ "Reasoning puzzles|Month scheduling|": {
+  "topicId": "DILR-T017",
+  "competencyId": "DILR-C0067",
+  "confidence": 0.9
+ },
+ "Reasoning puzzles|Month-based scheduling|": {
+  "topicId": "DILR-T017",
+  "competencyId": "DILR-C0067",
+  "confidence": 0.9
+ },
+ "Reasoning puzzles|Parallel seating arrangement|": {
+  "topicId": "DILR-T016",
+  "competencyId": "DILR-C0061",
+  "confidence": 0.8
+ },
+ "Verbal ability|Paragraph sequencing|": {
+  "topicId": "ENG-T004",
+  "competencyId": "ENG-C0014",
+  "confidence": 0.8
+ },
+ "Verbal ability|Sentence connectors|": {
+  "topicId": "ENG-T023",
+  "competencyId": "ENG-C0075",
+  "confidence": 0.6
+ },
+ "Verbal ability|Sentence sequencing|": {
+  "topicId": "ENG-T004",
+  "competencyId": "ENG-C0014",
+  "confidence": 0.8
+ },
+ "Verbal ability|Word rearrangement|": {
+  "topicId": "ENG-T003",
+  "competencyId": "ENG-C0009",
+  "confidence": 0.6
+ },
+ "Vocabulary|Cloze passage: connectors|": {
+  "topicId": "ENG-T003",
+  "competencyId": "ENG-C0010",
+  "confidence": 0.5
+ },
+ "Vocabulary|Cloze passage|": {
+  "topicId": "ENG-T003",
+  "competencyId": "ENG-C0009",
+  "confidence": 0.8
+ },
+ "Vocabulary|Double fillers|": {
+  "topicId": "ENG-T012",
+  "competencyId": "ENG-C0043",
+  "confidence": 0.8
+ },
+ "Vocabulary|Phrasal verb usage|": {
+  "topicId": "ENG-T015",
+  "competencyId": "ENG-C0052",
+  "confidence": 0.8
+ }
+}

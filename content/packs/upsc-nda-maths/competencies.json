@@ -1,0 +1,1157 @@
+{
+ "Mathematics|Binomial theorem|Conjugate expansion": {
+  "topicId": "MATH-T032",
+  "competencyId": "MATH-C0107",
+  "confidence": 0.7
+ },
+ "Mathematics|Binomial theorem|Conjugate reciprocal": {
+  "topicId": "MATH-T032",
+  "competencyId": "MATH-C0107",
+  "confidence": 0.7
+ },
+ "Mathematics|Binomial theorem|Conjugate reciprocal bounds": {
+  "topicId": "MATH-T032",
+  "competencyId": "MATH-C0107",
+  "confidence": 0.7
+ },
+ "Mathematics|Binomial theorem|Fractional part": {
+  "topicId": "MATH-T032",
+  "competencyId": "MATH-C0107",
+  "confidence": 0.7
+ },
+ "Mathematics|Binomial theorem|Integer part of surd power": {
+  "topicId": "MATH-T032",
+  "competencyId": "MATH-C0107",
+  "confidence": 0.7
+ },
+ "Mathematics|Binomial theorem|Laurent coefficient": {
+  "topicId": "MATH-T032",
+  "competencyId": "MATH-C0108",
+  "confidence": 0.7
+ },
+ "Mathematics|Binomial theorem|Number of terms and maximum coefficient": {
+  "topicId": "MATH-T032",
+  "competencyId": "MATH-C0108",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Absolute value derivative": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0124",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Algebraic limits": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0123",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Area between curves": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0131",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Area under a curve": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0131",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Area under even curve": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0131",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Composite continuity and derivative": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0124",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Constrained area maximum": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0127",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Cusp derivative": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0124",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Decreasing intervals": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0127",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Definite integral reflection": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0130",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Definite integral symmetry": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0130",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Definite rational integral": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0130",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Derivative of geometric sum": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0125",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Derivative of logarithmic absolute value": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0125",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Differentiability and continuity": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0124",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Differentiability of absolute value": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0124",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Differentiable additive functions": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0124",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Existence of implicit real solution": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0126",
+  "confidence": 0.6
+ },
+ "Mathematics|Calculus|Exponential integration": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0128",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Exponential limits": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0123",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Exponential standard limit": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0123",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Extrema on open intervals": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0127",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Greatest integer function": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0123",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Implicit differentiation": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0126",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Improper integral and reflection": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0130",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Improper integral and symmetry": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0130",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Increasing intervals": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0127",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Integration by partial fractions": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0129",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Inverse sine substitution": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0128",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Logarithmic differentiation": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0126",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Logarithmic differentiation and FTC": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0126",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Monotonicity from derivative": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0127",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Monotonicity of trigonometric functions": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0127",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Odd-function integration": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0130",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|One-sided limits": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0123",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Piecewise continuity and derivatives": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0124",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Piecewise differentiability": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0124",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Product continuity and derivative": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0124",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Radical limit at infinity": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0123",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Recovering curve and area": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0131",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Stationary points": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0127",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Symmetry of area": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0131",
+  "confidence": 0.7
+ },
+ "Mathematics|Calculus|Trigonometric limit": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0123",
+  "confidence": 0.7
+ },
+ "Mathematics|Combinatorics|Binomial coefficient inequality": {
+  "topicId": "MATH-T031",
+  "competencyId": "MATH-C0106",
+  "confidence": 0.7
+ },
+ "Mathematics|Combinatorics|Complement counting": {
+  "topicId": "MATH-T031",
+  "competencyId": "MATH-C0104",
+  "confidence": 0.7
+ },
+ "Mathematics|Combinatorics|Counting functions": {
+  "topicId": "MATH-T031",
+  "competencyId": "MATH-C0104",
+  "confidence": 0.7
+ },
+ "Mathematics|Combinatorics|Digit permutations": {
+  "topicId": "MATH-T031",
+  "competencyId": "MATH-C0105",
+  "confidence": 0.7
+ },
+ "Mathematics|Combinatorics|Factor triples": {
+  "topicId": "MATH-T031",
+  "competencyId": "MATH-C0104",
+  "confidence": 0.7
+ },
+ "Mathematics|Combinatorics|Nested combinations": {
+  "topicId": "MATH-T031",
+  "competencyId": "MATH-C0106",
+  "confidence": 0.7
+ },
+ "Mathematics|Combinatorics|Pair counting": {
+  "topicId": "MATH-T031",
+  "competencyId": "MATH-C0106",
+  "confidence": 0.7
+ },
+ "Mathematics|Complex numbers|Cube roots": {
+  "topicId": "MATH-T029",
+  "competencyId": "MATH-C0148",
+  "confidence": 0.7
+ },
+ "Mathematics|Complex numbers|De Moivre and modulus": {
+  "topicId": "MATH-T029",
+  "competencyId": "MATH-C0098",
+  "confidence": 0.7
+ },
+ "Mathematics|Complex numbers|Modulus and conjugate": {
+  "topicId": "MATH-T029",
+  "competencyId": "MATH-C0096",
+  "confidence": 0.7
+ },
+ "Mathematics|Complex numbers|Modulus locus": {
+  "topicId": "MATH-T029",
+  "competencyId": "MATH-C0097",
+  "confidence": 0.7
+ },
+ "Mathematics|Complex numbers|Ordering": {
+  "topicId": "MATH-T029",
+  "competencyId": "MATH-C0096",
+  "confidence": 0.7
+ },
+ "Mathematics|Complex numbers|Polynomial reduction": {
+  "topicId": "MATH-T029",
+  "competencyId": "MATH-C0096",
+  "confidence": 0.7
+ },
+ "Mathematics|Complex numbers|Powers of imaginary unit": {
+  "topicId": "MATH-T029",
+  "competencyId": "MATH-C0096",
+  "confidence": 0.7
+ },
+ "Mathematics|Complex numbers|Roots on the unit circle": {
+  "topicId": "MATH-T029",
+  "competencyId": "MATH-C0098",
+  "confidence": 0.7
+ },
+ "Mathematics|Conic sections|Coincident foci": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0118",
+  "confidence": 0.7
+ },
+ "Mathematics|Conic sections|Eccentricity": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0118",
+  "confidence": 0.7
+ },
+ "Mathematics|Conic sections|Ellipse focal distance": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0118",
+  "confidence": 0.7
+ },
+ "Mathematics|Conic sections|Parabola eccentricity": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0118",
+  "confidence": 0.7
+ },
+ "Mathematics|Coordinate geometry|Angle between lines": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0116",
+  "confidence": 0.7
+ },
+ "Mathematics|Coordinate geometry|Circle diameter": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0117",
+  "confidence": 0.7
+ },
+ "Mathematics|Coordinate geometry|Circle tangent to two lines": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0117",
+  "confidence": 0.7
+ },
+ "Mathematics|Coordinate geometry|Circle through three points": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0117",
+  "confidence": 0.7
+ },
+ "Mathematics|Coordinate geometry|Collinearity and midpoint": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0114",
+  "confidence": 0.7
+ },
+ "Mathematics|Coordinate geometry|Curve intersections": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0117",
+  "confidence": 0.6
+ },
+ "Mathematics|Coordinate geometry|Intercept form": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0115",
+  "confidence": 0.7
+ },
+ "Mathematics|Coordinate geometry|Intercept midpoint": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0115",
+  "confidence": 0.7
+ },
+ "Mathematics|Coordinate geometry|Line inclination": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0115",
+  "confidence": 0.7
+ },
+ "Mathematics|Coordinate geometry|Locus from triangle angles": {
+  "topicId": "MATH-T023",
+  "competencyId": "MATH-C0075",
+  "confidence": 0.6
+ },
+ "Mathematics|Coordinate geometry|Midline of parallel lines": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0116",
+  "confidence": 0.7
+ },
+ "Mathematics|Coordinate geometry|Reflection in a line": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0116",
+  "confidence": 0.7
+ },
+ "Mathematics|Coordinate geometry|Section formula": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0114",
+  "confidence": 0.7
+ },
+ "Mathematics|Coordinate geometry|Square diagonals": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0114",
+  "confidence": 0.7
+ },
+ "Mathematics|Coordinate geometry|Vertical line": {
+  "topicId": "MATH-T033",
+  "competencyId": "MATH-C0115",
+  "confidence": 0.7
+ },
+ "Mathematics|Differential equations|Constant derivative": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0155",
+  "confidence": 0.7
+ },
+ "Mathematics|Differential equations|Degree after parameter elimination": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0154",
+  "confidence": 0.7
+ },
+ "Mathematics|Differential equations|Eliminating a slope parameter": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0154",
+  "confidence": 0.7
+ },
+ "Mathematics|Differential equations|Recognizing an exact derivative": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0132",
+  "confidence": 0.7
+ },
+ "Mathematics|Differential equations|Second derivative from first-order equation": {
+  "topicId": "MATH-T035",
+  "competencyId": "MATH-C0153",
+  "confidence": 0.7
+ },
+ "Mathematics|Differential equations|Separation of variables": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0132",
+  "confidence": 0.7
+ },
+ "Mathematics|Differential equations|Separation with substitution": {
+  "topicId": "MATH-T036",
+  "competencyId": "MATH-C0132",
+  "confidence": 0.7
+ },
+ "Mathematics|Linear inequalities|Feasible region": {
+  "topicId": "MATH-T015",
+  "competencyId": "MATH-C0053",
+  "confidence": 0.7
+ },
+ "Mathematics|Logarithms|Exponential equation": {
+  "topicId": "MATH-T009",
+  "competencyId": "MATH-C0035",
+  "confidence": 0.7
+ },
+ "Mathematics|Logarithms|Reciprocal logarithms": {
+  "topicId": "MATH-T009",
+  "competencyId": "MATH-C0035",
+  "confidence": 0.7
+ },
+ "Mathematics|Logarithms|Variable-base domain": {
+  "topicId": "MATH-T009",
+  "competencyId": "MATH-C0035",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Adjugate determinant": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0093",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Adjugate identity": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0094",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Cancellation and invertibility": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0094",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Commutator transpose": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0092",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Cube-root identities": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0093",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Dependent rows": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0093",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Determinant inequality": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0093",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Determinant of product": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0093",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Determinant quotient": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0093",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Determinant sum": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0093",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Differentiating determinant": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0093",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Double adjugate": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0094",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Inverse and adjugate": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0094",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Inverse determinant": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0094",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Polynomial matrix identity": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0092",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Product determinant": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0093",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Rotation matrix and transpose": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0092",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Row operations": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0093",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Symmetric and skew-symmetric matrices": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0092",
+  "confidence": 0.7
+ },
+ "Mathematics|Matrices and determinants|Vandermonde system": {
+  "topicId": "MATH-T028",
+  "competencyId": "MATH-C0095",
+  "confidence": 0.7
+ },
+ "Mathematics|Number systems|Binary LCM": {
+  "topicId": "MATH-T001",
+  "competencyId": "MATH-C0158",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Bayes theorem": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0135",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Binomial distribution parameters": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0137",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Binomial parameters": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0137",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Complement of dice sums": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0133",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Conditional probability": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0134",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Conditional probability and independence": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0134",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Consistency of joint probabilities": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0167",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|De Morgan laws": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0167",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Dice sum counting": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0133",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Dice sum enumeration": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0133",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Dice upper-tail counting": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0133",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Digit exclusion": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0133",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Divisibility by four": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0133",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Divisibility by six": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0133",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Divisibility by three": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0133",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Even digit arrangements": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0133",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Geometric mean": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0088",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Harmonic mean": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0088",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Inclusion-exclusion and independence": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0167",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Joint order statistics": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0133",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Median order statistic": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0133",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Mutually exclusive exhaustive events": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0167",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Odds and independent trials": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0134",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Order statistics of a random subset": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0133",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Union and intersection bounds": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0167",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Weighted event probabilities": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0167",
+  "confidence": 0.7
+ },
+ "Mathematics|Probability|Weighted probability ratio": {
+  "topicId": "MATH-T037",
+  "competencyId": "MATH-C0167",
+  "confidence": 0.7
+ },
+ "Mathematics|Quadratic equations|Completing the square": {
+  "topicId": "MATH-T013",
+  "competencyId": "MATH-C0045",
+  "confidence": 0.7
+ },
+ "Mathematics|Quadratic equations|Invariant root multisets": {
+  "topicId": "MATH-T013",
+  "competencyId": "MATH-C0047",
+  "confidence": 0.7
+ },
+ "Mathematics|Quadratic equations|Power-sum recurrence": {
+  "topicId": "MATH-T013",
+  "competencyId": "MATH-C0047",
+  "confidence": 0.7
+ },
+ "Mathematics|Quadratic equations|Radical equations": {
+  "topicId": "MATH-T013",
+  "competencyId": "MATH-C0045",
+  "confidence": 0.7
+ },
+ "Mathematics|Quadratic equations|Sum of roots": {
+  "topicId": "MATH-T013",
+  "competencyId": "MATH-C0047",
+  "confidence": 0.7
+ },
+ "Mathematics|Quadratic equations|Vieta and means": {
+  "topicId": "MATH-T013",
+  "competencyId": "MATH-C0047",
+  "confidence": 0.7
+ },
+ "Mathematics|Quadratic equations|Vieta and rational root expressions": {
+  "topicId": "MATH-T013",
+  "competencyId": "MATH-C0047",
+  "confidence": 0.7
+ },
+ "Mathematics|Relations and functions|Bijective involution": {
+  "topicId": "MATH-T034",
+  "competencyId": "MATH-C0121",
+  "confidence": 0.7
+ },
+ "Mathematics|Relations and functions|Domain range codomain": {
+  "topicId": "MATH-T034",
+  "competencyId": "MATH-C0119",
+  "confidence": 0.7
+ },
+ "Mathematics|Relations and functions|Floor function evaluation": {
+  "topicId": "MATH-T034",
+  "competencyId": "MATH-C0122",
+  "confidence": 0.7
+ },
+ "Mathematics|Relations and functions|Function definition": {
+  "topicId": "MATH-T034",
+  "competencyId": "MATH-C0119",
+  "confidence": 0.7
+ },
+ "Mathematics|Relations and functions|Functional equation": {
+  "topicId": "MATH-T034",
+  "competencyId": "MATH-C0119",
+  "confidence": 0.6
+ },
+ "Mathematics|Relations and functions|Functional equation with powers": {
+  "topicId": "MATH-T034",
+  "competencyId": "MATH-C0119",
+  "confidence": 0.6
+ },
+ "Mathematics|Relations and functions|Reflexivity and transitivity": {
+  "topicId": "MATH-T034",
+  "competencyId": "MATH-C0164",
+  "confidence": 0.7
+ },
+ "Mathematics|Relations and functions|Symmetry and transitivity": {
+  "topicId": "MATH-T034",
+  "competencyId": "MATH-C0164",
+  "confidence": 0.7
+ },
+ "Mathematics|Sequences and series|AP and cubic identity": {
+  "topicId": "MATH-T030",
+  "competencyId": "MATH-C0100",
+  "confidence": 0.7
+ },
+ "Mathematics|Sequences and series|AP partial sums": {
+  "topicId": "MATH-T030",
+  "competencyId": "MATH-C0100",
+  "confidence": 0.7
+ },
+ "Mathematics|Sequences and series|AP term from partial sum": {
+  "topicId": "MATH-T030",
+  "competencyId": "MATH-C0100",
+  "confidence": 0.7
+ },
+ "Mathematics|Sequences and series|Arithmetic and geometric progressions": {
+  "topicId": "MATH-T030",
+  "competencyId": "MATH-C0101",
+  "confidence": 0.7
+ },
+ "Mathematics|Sequences and series|Geometric progression": {
+  "topicId": "MATH-T030",
+  "competencyId": "MATH-C0101",
+  "confidence": 0.7
+ },
+ "Mathematics|Sequences and series|Harmonic progression": {
+  "topicId": "MATH-T030",
+  "competencyId": "MATH-C0149",
+  "confidence": 0.7
+ },
+ "Mathematics|Sequences and series|Terms equidistant in AP": {
+  "topicId": "MATH-T030",
+  "competencyId": "MATH-C0100",
+  "confidence": 0.7
+ },
+ "Mathematics|Sets|Cartesian product recovery": {
+  "topicId": "MATH-T016",
+  "competencyId": "MATH-C0169",
+  "confidence": 0.7
+ },
+ "Mathematics|Sets|Disjoint union cancellation": {
+  "topicId": "MATH-T016",
+  "competencyId": "MATH-C0056",
+  "confidence": 0.7
+ },
+ "Mathematics|Sets|Membership versus inclusion": {
+  "topicId": "MATH-T016",
+  "competencyId": "MATH-C0055",
+  "confidence": 0.7
+ },
+ "Mathematics|Sets|Minimum intersection": {
+  "topicId": "MATH-T016",
+  "competencyId": "MATH-C0056",
+  "confidence": 0.7
+ },
+ "Mathematics|Sets|Set algebra": {
+  "topicId": "MATH-T016",
+  "competencyId": "MATH-C0159",
+  "confidence": 0.7
+ },
+ "Mathematics|Sets|Subset counting": {
+  "topicId": "MATH-T016",
+  "competencyId": "MATH-C0056",
+  "confidence": 0.7
+ },
+ "Mathematics|Statistics|Coefficient of variation": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0146",
+  "confidence": 0.7
+ },
+ "Mathematics|Statistics|Grouped mean deviation": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0166",
+  "confidence": 0.7
+ },
+ "Mathematics|Statistics|Grouped standard deviation": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0147",
+  "confidence": 0.7
+ },
+ "Mathematics|Statistics|Mean and linear sums": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0088",
+  "confidence": 0.7
+ },
+ "Mathematics|Statistics|Regression coefficient": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0157",
+  "confidence": 0.7
+ },
+ "Mathematics|Statistics|Regression coefficients and correlation": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0157",
+  "confidence": 0.7
+ },
+ "Mathematics|Statistics|Regression with zero correlation": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0157",
+  "confidence": 0.7
+ },
+ "Mathematics|Statistics|Standard deviation transformation": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0146",
+  "confidence": 0.7
+ },
+ "Mathematics|Statistics|Standard deviation under scaling": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0146",
+  "confidence": 0.7
+ },
+ "Mathematics|Statistics|Variance of affine transformation": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0146",
+  "confidence": 0.7
+ },
+ "Mathematics|Statistics|Variance under scaling and translation": {
+  "topicId": "MATH-T027",
+  "competencyId": "MATH-C0146",
+  "confidence": 0.7
+ },
+ "Mathematics|Three-dimensional geometry|Concentric spheres": {
+  "topicId": "MATH-T039",
+  "competencyId": "MATH-C0152",
+  "confidence": 0.7
+ },
+ "Mathematics|Three-dimensional geometry|Direction cosines": {
+  "topicId": "MATH-T039",
+  "competencyId": "MATH-C0142",
+  "confidence": 0.7
+ },
+ "Mathematics|Three-dimensional geometry|Line normal to plane": {
+  "topicId": "MATH-T039",
+  "competencyId": "MATH-C0144",
+  "confidence": 0.7
+ },
+ "Mathematics|Three-dimensional geometry|Line parallel to plane": {
+  "topicId": "MATH-T039",
+  "competencyId": "MATH-C0145",
+  "confidence": 0.7
+ },
+ "Mathematics|Three-dimensional geometry|Median lengths": {
+  "topicId": "MATH-T039",
+  "competencyId": "MATH-C0142",
+  "confidence": 0.7
+ },
+ "Mathematics|Three-dimensional geometry|Parallel and perpendicular vectors": {
+  "topicId": "MATH-T038",
+  "competencyId": "MATH-C0138",
+  "confidence": 0.7
+ },
+ "Mathematics|Three-dimensional geometry|Plane through a point normal to a line": {
+  "topicId": "MATH-T039",
+  "competencyId": "MATH-C0144",
+  "confidence": 0.7
+ },
+ "Mathematics|Three-dimensional geometry|Reflection across a plane": {
+  "topicId": "MATH-T039",
+  "competencyId": "MATH-C0144",
+  "confidence": 0.7
+ },
+ "Mathematics|Three-dimensional geometry|Sphere radius": {
+  "topicId": "MATH-T039",
+  "competencyId": "MATH-C0152",
+  "confidence": 0.7
+ },
+ "Mathematics|Three-dimensional geometry|Squared distances": {
+  "topicId": "MATH-T039",
+  "competencyId": "MATH-C0142",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Chord length": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0151",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Complementary angles": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0059",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Compound-angle identity": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0112",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Cosine rule": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0151",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Cotangent product": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0112",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Exact angle values": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0058",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Half-angle identity": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0112",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Half-angle substitution": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0112",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Harmonic expression maximum": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0112",
+  "confidence": 0.6
+ },
+ "Mathematics|Trigonometry|Heights and distances": {
+  "topicId": "MATH-T018",
+  "competencyId": "MATH-C0062",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Inverse tangent": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0150",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Inverse tangent and double angle": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0150",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Inverse trigonometric identities": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0150",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Periodicity": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0111",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Product maximum": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0112",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Product-to-sum": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0112",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Quadrant and double angle": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0112",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Sine and cosine rules": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0151",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Sine rule": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0151",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Sine rule and special angles": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0151",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Sum and difference": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0112",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Tangent addition": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0112",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Tangent subtraction": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0112",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Tangent sum identity": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0112",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Triangle identities": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0151",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Trigonometric equation": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0113",
+  "confidence": 0.7
+ },
+ "Mathematics|Trigonometry|Triple-angle identity": {
+  "topicId": "MATH-T017",
+  "competencyId": "MATH-C0112",
+  "confidence": 0.7
+ },
+ "Mathematics|Vectors|Angle with coordinate axis": {
+  "topicId": "MATH-T038",
+  "competencyId": "MATH-C0139",
+  "confidence": 0.7
+ },
+ "Mathematics|Vectors|Area of parallelogram": {
+  "topicId": "MATH-T038",
+  "competencyId": "MATH-C0140",
+  "confidence": 0.7
+ },
+ "Mathematics|Vectors|Cross-product orthogonality": {
+  "topicId": "MATH-T038",
+  "competencyId": "MATH-C0140",
+  "confidence": 0.7
+ },
+ "Mathematics|Vectors|Dot product and angle": {
+  "topicId": "MATH-T038",
+  "competencyId": "MATH-C0139",
+  "confidence": 0.7
+ },
+ "Mathematics|Vectors|Expansion in orthonormal basis": {
+  "topicId": "MATH-T038",
+  "competencyId": "MATH-C0138",
+  "confidence": 0.7
+ },
+ "Mathematics|Vectors|Magnitude in orthonormal basis": {
+  "topicId": "MATH-T038",
+  "competencyId": "MATH-C0138",
+  "confidence": 0.7
+ },
+ "Mathematics|Vectors|Norm of vector sum": {
+  "topicId": "MATH-T038",
+  "competencyId": "MATH-C0138",
+  "confidence": 0.7
+ },
+ "Mathematics|Vectors|Scalar projection": {
+  "topicId": "MATH-T038",
+  "competencyId": "MATH-C0139",
+  "confidence": 0.7
+ },
+ "Mathematics|Vectors|Scalar triple products": {
+  "topicId": "MATH-T038",
+  "competencyId": "MATH-C0141",
+  "confidence": 0.7
+ },
+ "Mathematics|Vectors|Triangle area via cross product": {
+  "topicId": "MATH-T038",
+  "competencyId": "MATH-C0140",
+  "confidence": 0.7
+ },
+ "Mathematics|Vectors|Types of vector operations": {
+  "topicId": "MATH-T038",
+  "competencyId": "MATH-C0141",
+  "confidence": 0.7
+ },
+ "Mathematics|Vectors|Unit normal vector": {
+  "topicId": "MATH-T038",
+  "competencyId": "MATH-C0140",
+  "confidence": 0.7
+ }
+}

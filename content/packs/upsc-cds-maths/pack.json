@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "id": "upsc-cds-maths",
+ "authority": "UPSC",
+ "exam": "CDSE Maths",
+ "title": "UPSC CDSE Maths",
+ "examId": "upsc-cds-maths",
+ "runner": "focused",
+ "marking": {
+  "correct": [
+   1,
+   1
+  ],
+  "wrong": [
+   1,
+   3
+  ],
+  "label": "+1 / −0.33"
+ },
+ "sections": [
+  {
+   "id": "mathematics",
+   "name": "Elementary Mathematics",
+   "subjectId": "mathematics",
+   "questions": 100,
+   "marks": 100,
+   "minutes": 120
+  }
+ ],
+ "verification": "Answers are from our own worked solutions, not an official UPSC key.",
+ "papers": [
+  {
+   "id": "UPSC_CDS_2025_II_MATH_A",
+   "title": "CDS (II) 2025 · Elementary Mathematics · Series A",
+   "year": 2025,
+   "session": "II",
+   "booklet": "A"
+  },
+  {
+   "id": "UPSC_CDS_2023_II_MATH_A",
+   "title": "CDS (II) 2023 · Elementary Mathematics · Series A",
+   "year": 2023,
+   "session": "II",
+   "booklet": "A"
+  },
+  {
+   "id": "UPSC_CDS_2022_I_MATH_A",
+   "title": "CDS (I) 2022 · Elementary Mathematics · Series A",
+   "year": 2022,
+   "session": "I",
+   "booklet": "A"
+  },
+  {
+   "id": "UPSC_CDS_2021_I_MATH_A",
+   "title": "CDS (I) 2021 · Elementary Mathematics · Series A",
+   "year": 2021,
+   "session": "I",
+   "booklet": "A"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diagnostics Test | Sukapha Studies</title>
+  <style>:root{--green:#1b4332;--green-mid:#2d6a4f;--green-soft:#eef5f1;--charcoal:#1f2933;--muted:#52606d;--border:#d9e2ec;--bg:#f8faf9;--white:#fff;--danger:#9b2226;--danger-soft:#fdf2f2;--warn:#b06d00;--warn-soft:#fff8eb}*{box-sizing:border-box}body{background:var(--bg);color:var(--charcoal);margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;line-height:1.5}header{background:var(--white);border-bottom:1px solid var(--border);z-index:20;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:12px 24px;display:flex;position:sticky;top:0}.brand{color:var(--charcoal);align-items:center;gap:10px;text-decoration:none;display:flex}.brand img{object-fit:cover;border-radius:6px;width:34px;height:34px}.brand strong{color:var(--green);font-size:1.05rem}.header-actions{flex-wrap:wrap;align-items:center;gap:8px;display:flex}.btn{border:1px solid var(--green);background:var(--green);color:var(--white);cursor:pointer;border-radius:6px;justify-content:center;align-items:center;gap:6px;padding:10px 18px;font-size:.92rem;font-weight:600;text-decoration:none;display:inline-flex}.btn:hover{background:var(--green-mid)}.btn-outline{background:var(--white);color:var(--green)}.btn-outline:hover{background:var(--green-soft)}.btn-danger-outline{background:var(--white);color:var(--danger);border-color:var(--danger)}.btn-danger-outline:hover{background:var(--danger-soft)}.btn-sm{padding:6px 12px;font-size:.82rem}main{max-width:1120px;margin:24px auto;padding:0 16px 48px}.card{background:var(--white);border:1px solid var(--border);border-radius:8px;margin-bottom:20px;padding:24px}.hidden{display:none!important}.grid-4{grid-template-columns:repeat(4,1fr);gap:12px;display:grid}.grid-3{grid-template-columns:repeat(3,1fr);gap:14px;display:grid}.grid-2{grid-template-columns:repeat(2,1fr);gap:16px;display:grid}@media (width<=820px){.grid-4,.grid-3,.grid-2{grid-template-columns:1fr}.runner-layout{grid-template-columns:1fr!important}}.selector-card{border:2px solid var(--border);background:var(--white);border-radius:10px;flex-direction:column;justify-content:space-between;padding:22px;transition:border-color .15s,box-shadow .15s;display:flex}.selector-card:hover{border-color:var(--green);box-shadow:0 4px 16px #1b433214}.selector-pill{background:var(--green-soft);color:var(--green);border-radius:999px;margin-bottom:10px;padding:3px 10px;font-size:.75rem;font-weight:700;display:inline-block}.meta-chips{flex-wrap:wrap;gap:8px;margin:12px 0 18px;display:flex}.chip{background:var(--bg);border:1px solid var(--border);color:var(--charcoal);border-radius:6px;padding:4px 10px;font-size:.8rem;font-weight:500}.kpi{border:1px solid var(--border);background:var(--bg);border-radius:6px;padding:14px}.kpi-label{text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-size:.76rem}.kpi-val{color:var(--green);margin-top:4px;font-size:1.45rem;font-weight:700}.kpi-sub{color:var(--muted);margin-top:3px;font-size:.78rem}.runner-layout{grid-template-columns:1fr 290px;align-items:start;gap:18px;display:grid}.timer-pill{font-variant-numeric:tabular-nums;background:var(--green-soft);color:var(--green);border:1px solid #b7e4c7;border-radius:6px;padding:6px 12px;font-size:.98rem;font-weight:700}.timer-pill.low{background:var(--danger-soft);color:var(--danger);border-color:#f1c0c0}.q-text{white-space:pre-line;margin:10px 0 16px;font-size:1.02rem;font-weight:600}.option-item{border:1px solid var(--border);cursor:pointer;border-radius:6px;align-items:flex-start;gap:10px;margin-bottom:10px;padding:12px 14px;display:flex}.option-item:hover{background:var(--bg)}.option-item.selected{border-color:var(--green);background:var(--green-soft)}.conf-row{flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;display:flex}.conf-btn{border:1px solid var(--border);background:var(--white);color:var(--muted);cursor:pointer;border-radius:999px;padding:5px 10px;font-size:.8rem}.conf-btn.active{background:var(--charcoal);color:var(--white);border-color:var(--charcoal)}.palette-group-title{color:var(--muted);margin:10px 0 6px;font-size:.75rem;font-weight:700}.palette-grid{grid-template-columns:repeat(5,1fr);gap:6px;display:grid}.pal-btn{border:1px solid var(--border);background:var(--white);cursor:pointer;color:var(--charcoal);border-radius:4px;padding:6px 0;font-size:.8rem;font-weight:600}.pal-btn.answered{background:var(--green);color:var(--white);border-color:var(--green)}.pal-btn.flagged{background:var(--warn-soft);border-color:var(--warn);color:var(--warn)}.pal-btn.current{outline:2px solid var(--charcoal);outline-offset:1px}.bar-row{margin-bottom:10px}.bar-meta{justify-content:space-between;gap:8px;margin-bottom:4px;font-size:.84rem;display:flex}.bar-track{background:#e9ecef;border-radius:999px;height:8px;overflow:hidden}.bar-fill{background:var(--green);height:100%}.tab-row{flex-wrap:wrap;gap:8px;margin-bottom:14px;display:flex}.accordion-item{border:1px solid var(--border);border-radius:6px;margin-bottom:8px;overflow:hidden}.accordion-head{background:var(--bg);cursor:pointer;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;font-size:.9rem;font-weight:600;display:flex}.accordion-body{border-top:1px solid var(--border);background:var(--white);padding:14px;font-size:.9rem}.badge{white-space:nowrap;border-radius:999px;padding:2px 8px;font-size:.75rem;font-weight:700}.b-ok{background:var(--green-soft);color:var(--green)}.b-warn{background:var(--warn-soft);color:var(--warn)}.b-err{background:var(--danger-soft);color:var(--danger)}.blueprint-day{border:1px solid var(--border);cursor:pointer;border-radius:6px;align-items:flex-start;gap:10px;margin-bottom:8px;padding:10px 12px;font-size:.88rem;display:flex}.offer-box{border:2px solid var(--green);background:#f4f9f6}.motto{color:var(--green);margin:0 0 12px;font-size:1rem;font-weight:700}.modal-backdrop{z-index:50;background:#0f172a80;justify-content:center;align-items:center;padding:16px;display:flex;position:fixed;inset:0}.modal{background:var(--white);border:1px solid var(--border);border-radius:8px;width:100%;max-width:440px;padding:22px}table.metric-tbl{border-collapse:collapse;width:100%;font-size:.86rem}table.metric-tbl th,table.metric-tbl td{border:1px solid var(--border);text-align:left;padding:8px 10px}table.metric-tbl th{background:var(--green-soft);color:var(--green);font-weight:700}@media print{.no-print,header{display:none!important}body{color:#000;background:#fff}.card{break-inside:avoid;box-shadow:none;border:1px solid #ccc}.accordion-body{display:block!important}@page{size:A4 portrait;margin:12mm}}.owl-emblem{width:150px;max-width:100%;height:auto;margin:4px auto 0;display:block}#view-selector>.card{text-align:center}.cartoon-card img{width:min(100%,420px);height:auto;margin:auto;display:block}.academic-group,.plan-task{border:1px solid var(--border);overflow-wrap:anywhere;border-radius:9px;min-width:0;margin:10px 0;padding:12px}.academic-group summary{cursor:pointer;color:var(--green)}.academic-finding,.plan-concept{border-top:1px solid var(--border);padding:12px 0}.academic-finding p,.plan-concept p,.plan-task p{margin:6px 0;font-size:.85rem;line-height:1.5}.plan-concept h4,.resource-panel h4{color:var(--green);margin:0 0 6px;font-size:.9rem}.plan-check{color:var(--green);align-items:start;gap:8px;font-weight:700;display:flex}.plan-check input{accent-color:var(--green);flex-shrink:0;margin-top:4px}.muted{color:var(--muted);font-size:.87rem}.notice{background:var(--green-soft);border-radius:6px;padding:10px}.plan-task li{margin:4px 0;font-size:.85rem}.plan-task .btn{white-space:normal;text-align:left;max-width:100%;margin:5px 4px 4px 0}.resource-panel{background:var(--bg);border:1px solid var(--border);border-radius:6px;margin:10px 0;padding:10px}.practice-question{border-top:1px solid var(--border);padding:8px 0}.practice-question button{display:block}@media print{#view-report .card,.academic-group,.plan-task{break-inside:auto}.plan-concept{break-inside:avoid}.cartoon-card img{max-width:250px}.resource-panel{display:none}details:not([open])>.academic-finding{display:block}}@media (width<=600px){.owl-emblem{width:130px}.metric-tbl th,.metric-tbl td{padding:5px 4px;font-size:.72rem}.plan-task{padding:9px}.plan-task .btn{width:100%}}</style>
+  <script type="module" crossorigin src="./assets/diagnostic-s5x7_gxA.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BnyTyFZV.js">
+  <link rel="modulepreload" crossorigin href="./assets/jsx-runtime-Bw-NiJ2T.js">
+  <link rel="stylesheet" crossorigin href="./assets/translation-03-oO3aM.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="brand">
+      <img src="./assets/logo-82b0li16.jpg" alt="Sukapha Studies Logo" />
+      <div>
+        <strong>Sukapha Studies</strong>
+        <div id="header-subtitle" style="font-size:0.75rem;color:var(--muted);">Diagnostics Test Center</div>
+      </div>
+    </a>
+    <div class="header-actions no-print">
+      <span id="header-timer" class="timer-pill hidden">00:00</span>
+      <button id="btn-header-refresh" class="btn btn-danger-outline btn-sm hidden" title="Reset and start a new attempt">Refresh / Start New</button>
+      <button id="btn-switch-test" class="btn btn-outline btn-sm hidden">Switch Test</button>
+      <a href="index.html" class="btn btn-outline btn-sm">Back to Portal</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- VIEW 1: SELECTOR SCREEN -->
+    <section id="view-selector">
+      <div class="card">
+        <h1 style="margin:0 0 6px;color:var(--green);font-size:1.55rem;">Choose Your Diagnostic Test</h1>
+        <img class="owl-emblem" src="./assets/fighting-owl-HGVUtXpA.webp" width="450" height="600" alt="Fighting Wise Owl Technologies emblem" />
+      </div>
+      <div class="grid-2">
+        <div class="selector-card">
+          <div>
+            <span class="selector-pill">ADRE Grade III &amp; IV</span>
+            <h2 style="margin:0 0 6px;color:var(--charcoal);">ADRE Diagnostic Test</h2>
+            <p style="margin:0;font-size:0.9rem;color:var(--muted);">
+              Full baseline diagnostic covering Assam &amp; National 2026 Current Affairs, History/Polity, Quant, Reasoning, English &amp; Reading Comprehension.
+            </p>
+            <div class="meta-chips">
+              <span class="chip">55 Questions</span>
+              <span class="chip">57 Marks</span>
+              <span class="chip">40 Minutes</span>
+              <span class="chip">No Negative Marking</span>
+            </div>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button id="btn-select-adre" class="btn">Start ADRE Diagnostic</button>
+            <button id="btn-last-adre" class="btn btn-outline hidden">View Last Report</button>
+          </div>
+        </div>
+
+        <div class="selector-card">
+          <div>
+            <span class="selector-pill">APSC CCE Prelims</span>
+            <h2 style="margin:0 0 6px;color:var(--charcoal);">APSC Diagnostic Test</h2>
+            <p style="margin:0;font-size:0.9rem;color:var(--muted);">
+              Curated General Studies Paper-I mock from APSC CCE (P) 2023, 2024 &amp; 2025 papers across 6 sections with Assam vs. India &amp; difficulty analytics.
+            </p>
+            <div class="meta-chips">
+              <span class="chip">35 Questions</span>
+              <span class="chip">70 Marks</span>
+              <span class="chip">45 Minutes</span>
+              <span class="chip">+2 / &minus;0.5 Marking</span>
+            </div>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button id="btn-select-apsc" class="btn">Start APSC Diagnostic</button>
+            <button id="btn-last-apsc" class="btn btn-outline hidden">View Last Report</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: TEST RUNNER -->
+    <section id="view-runner" class="hidden">
+      <div class="runner-layout">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--border);padding-bottom:10px;">
+            <div id="q-meta" style="font-size:0.84rem;font-weight:700;color:var(--green);"></div>
+            
+          </div>
+          <div id="q-passage" class="hidden" style="margin-top:12px;padding:12px;background:var(--bg);border:1px solid var(--border);border-radius:6px;font-size:0.88rem;white-space:pre-line;"></div>
+          <div id="q-text" class="q-text"></div>
+          <div id="q-options"></div>
+          <div class="conf-row">
+            <span style="font-size:0.8rem;color:var(--muted);font-weight:600;">Confidence:</span>
+            <button type="button" class="conf-btn" data-conf="Sure">Sure</button>
+            <button type="button" class="conf-btn" data-conf="50-50">50-50</button>
+            <button type="button" class="conf-btn" data-conf="Guess">Guess</button>
+          </div>
+          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:20px;padding-top:14px;border-top:1px solid var(--border);">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button id="btn-prev" class="btn btn-outline btn-sm">Previous</button>
+              <button id="btn-clear" class="btn btn-outline btn-sm">Clear Choice</button>
+              <button id="btn-flag" class="btn btn-outline btn-sm">Flag for Review</button>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button id="btn-next" class="btn btn-sm">Next Question</button>
+              <button id="btn-open-submit" class="btn btn-sm" style="background:#0f2421;">Submit Test</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card" style="padding:16px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <strong style="font-size:0.9rem;">Question Palette</strong>
+            <span id="progress-label" style="font-size:0.82rem;color:var(--green);font-weight:700;">0 / 0</span>
+          </div>
+          <div id="palette-container"></div>
+          <div style="margin-top:14px;font-size:0.75rem;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;">
+            <span>&#9632; Green: Answered</span>
+            <span>&#9632; Amber: Flagged</span>
+            <span>&#9632; White: Unseen</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- VIEW 3: REPORT -->
+    <section id="view-report" class="hidden">
+      <div class="card" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+        <div>
+          <h2 id="report-title" style="margin:0;color:var(--green);">Diagnostic Report</h2>
+          <div id="report-meta" style="font-size:0.84rem;color:var(--muted);"></div>
+        </div>
+        <div class="no-print" style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button id="btn-print" class="btn btn-outline btn-sm">Print / Save A4 PDF</button>
+          <button id="btn-retake" class="btn btn-danger-outline btn-sm">Refresh / Start New</button>
+          <button id="btn-report-switch" class="btn btn-sm">Switch Test</button>
+        </div>
+      </div>
+
+      <!-- 1. PERFORMANCE ANALYTICS -->
+      <div class="card">
+        <h2 style="margin:0 0 14px;color:var(--green);">1. Performance Analytics Report</h2>
+        <div id="kpi-grid" class="grid-4" style="margin-bottom:20px;"></div>
+        <div class="grid-2" style="margin-bottom:20px;">
+          <div>
+            <h3 style="margin:0 0 10px;font-size:0.95rem;">Speed vs. Accuracy Matrix</h3>
+            <div id="quadrant-grid" class="grid-2" style="gap:10px;"></div>
+          </div>
+          <div>
+            <h3 style="margin:0 0 10px;font-size:0.95rem;">Subject / Sectional Breakdown</h3>
+            <div id="section-bars"></div>
+          </div>
+        </div>
+        <div id="extra-breakdowns" class="grid-2 hidden">
+          <div>
+            <h3 style="margin:0 0 8px;font-size:0.95rem;">Difficulty Breakdown (Easy / Medium / Hard)</h3>
+            <div id="difficulty-table"></div>
+          </div>
+          <div id="region-panel">
+            <h3 style="margin:0 0 8px;font-size:0.95rem;">Regional breakdown (classified questions)</h3>
+            <div id="region-table"></div>
+          </div>
+        </div>
+      </div>
+
+<div class="card"><h2 style="color:var(--green)">Your Academic Strengths and Priority Areas</h2><div id="academic-summary"></div></div>
+      <!-- 3. DYNAMIC 2-WEEK BLUEPRINT -->
+      <div class="card">
+        <h2 style="margin:0 0 6px;color:var(--green);">2. Your Personalised 14-Day Preparation Plan</h2>
+        <p id="blueprint-subtitle" style="margin:0 0 14px;font-size:0.88rem;color:var(--muted);"></p>
+        <div class="grid-2">
+          <div>
+            <h3 style="margin:0 0 8px;color:var(--green);font-size:0.96rem;">Week 1 — Concept Building and Targeted Revision</h3>
+            <div id="week1-list"></div>
+          </div>
+          <div>
+            <h3 style="margin:0 0 8px;color:var(--green);font-size:0.96rem;">Week 2 — Practice, Consolidation and Reassessment</h3>
+            <div id="week2-list"></div>
+          </div>
+        </div>
+      </div>
+
+<div class="card cartoon-card"><img src="./assets/exam-preparation-cartoon-DtUAwkU3.webp" width="840" height="1120" alt="Examination preparation cartoon" loading="lazy" /></div>
+      <!-- 2. IDENTICAL SUBSCRIPTION SECTION (BOTH ADRE & APSC) -->
+      <div class="card offer-box">
+        <h2 id="offer-headline" style="margin:0 0 8px;color:var(--charcoal);font-size:1.2rem;"></h2>
+        <p style="margin:0 0 10px;font-size:0.92rem;font-weight:700;">What the Subscription Unlocks:</p>
+        <ul id="offer-benefits" style="margin:0 0 14px;padding-left:20px;font-size:0.92rem;"></ul>
+        <p class="motto">More you sweat in peace, the less you bleed in war.</p>
+        <button id="btn-subscribe" class="btn no-print">Explore Subscription Plans</button>
+      </div>
+
+      <!-- 4. ATTACHED RECALL MODULE -->
+      <div class="card">
+        <h2 style="margin:0 0 10px;color:var(--green);">3. Attached Recall Module &amp; Solutions</h2>
+        <div id="recall-tabs" class="tab-row no-print"></div>
+        <div id="recall-list"></div>
+      </div>
+    </section>
+    <!-- Batch 18: optional read-only React comparison; legacy runner stays intact. -->
+    <details id="diagnostic-react-comparison" class="card" style="margin-top:20px;">
+      <summary style="cursor:pointer;font-weight:700;color:var(--green);">Completed attempts (React read-only comparison)</summary>
+      <div id="react-diagnostic-dashboard-root" style="margin-top:14px;"></div>
+    </details>
+  </main>
+
+  <div id="submit-modal" class="modal-backdrop hidden no-print">
+    <div class="modal">
+      <h3 style="margin:0 0 8px;">Submit Diagnostic Test?</h3>
+      <p id="submit-summary" style="margin:0 0 16px;font-size:0.92rem;color:var(--muted);"></p>
+      <div style="display:flex;justify-content:flex-end;gap:10px;">
+        <button id="btn-cancel-submit" class="btn btn-outline btn-sm">Continue Test</button>
+        <button id="btn-confirm-submit" class="btn btn-sm">Submit &amp; View Report</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="sub-modal" class="modal-backdrop hidden no-print">
+    <div class="modal">
+      <h3 style="margin:0 0 8px;color:var(--green);">Sukapha Studies Subscription</h3>
+      <p style="margin:0 0 14px;font-size:0.92rem;color:var(--muted);">Subscription checkout is launching soon. Keep your diagnostic report printed or saved in this browser to unlock your tailored plan first.</p>
+      <button id="btn-close-sub" class="btn btn-sm">Close</button>
+    </div>
+  </div>
+
+  <script src="js/subject-registry.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/diagnostic-plan.js"></script>
+  <script src="js/diagnostic-engine.js"></script>
+<script src="./js/translation-ui.js"></script>
+</body>
+</html>

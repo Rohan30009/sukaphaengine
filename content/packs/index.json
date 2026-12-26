@@ -1,0 +1,8 @@
+{
+ "schema": 1,
+ "packs": [
+  "upsc-cds-maths",
+  "upsc-nda-maths",
+  "sbi-po-prelims"
+ ]
+}

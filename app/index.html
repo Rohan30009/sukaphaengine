@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0d3a33" />
+  <title>Sukapha Studies</title>
+  <link rel="icon" href="../assets/logo-82b0li16.jpg" />
+  <script type="module" crossorigin src="../assets/app-Beu80VFJ.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/modulepreload-polyfill-BnyTyFZV.js">
+  <link rel="modulepreload" crossorigin href="../assets/jsx-runtime-Bw-NiJ2T.js">
+  <link rel="stylesheet" crossorigin href="../assets/app-BvPpG7dm.css">
+</head>
+<body>
+  <div id="root"></div>
+  <!-- Shared with the old pages: the only code that touches browser storage, and the card schedule. -->
+  <script src="../js/subject-registry.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/flashcard-scheduler.js"></script>
+  <!-- The same rules the old pages use: which questions may be shown, marking, and paper order. -->
+  <script src="../js/eligibility.js"></script>
+  <script src="../js/exam-config.js"></script>
+  <script src="../js/papers.js"></script>
+  <!-- Flashcards: the old engine picks cards, reading the same data files. -->
+  <script>window.SukaphaDataBase = '../';</script>
+  <script src="../js/flashcard-engine.js"></script>
+  <script src="../data-loader.js"></script>
+</body>
+</html>
